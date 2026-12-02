@@ -1,5 +1,6 @@
 import yaml
 from collections import Counter
+from datetime import datetime
 from pathlib import Path
 import re
 from jinja2 import Environment, FileSystemLoader
@@ -253,6 +254,7 @@ def generate_html_with_jinja():
     
     # Pass data directly down to the Jinja template rendering scope
     rendered_output = template.render(
+        last_updated=datetime.now().strftime("%Y-%m-%d @ %H:%M"),
         song_catalog=song_catalog,
         course_catalog=course_catalog,
         players=player_standings,

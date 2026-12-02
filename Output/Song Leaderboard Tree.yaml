@@ -1160,6 +1160,11 @@
         Medium (Single):
           type: single
           entries:
+          - player: BDDD
+            percentage: '69.49'
+            grade: Tier13
+            award: null
+            date: '2026-12-02 18:32:49'
           - player: JILL
             percentage: '67.46'
             grade: Tier14
@@ -1169,10 +1174,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '97.46'
-            grade: Tier04
-            award: OneW3
-            date: '2026-11-09 18:36:04'
+            percentage: '98.00'
+            grade: Tier03
+            award: FullComboW2
+            date: '2026-12-02 18:32:49'
           - player: LONE
             percentage: '91.47'
             grade: Tier07
@@ -1506,9 +1511,18 @@
             date: '2026-11-09 17:46:58'
     - song_title: LOVE SO GROOVY (CLUB 2P VER.)
       difficulties_single:
+      - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Medium (Single):
+          type: single
+          entries:
+          - player: BDDD
+            percentage: '69.19'
+            grade: Tier13
+            award: null
+            date: '2026-12-02 18:30:59'
         Hard (Single):
           type: single
           entries:
@@ -14191,6 +14205,11 @@
             grade: Tier06
             award: null
             date: '2019-03-10 06:56:32'
+          - player: Ennui
+            percentage: '92.56'
+            grade: Tier06
+            award: null
+            date: '2026-12-02 18:14:42'
           - player: GMcGregz
             percentage: '86.95'
             grade: Tier08
@@ -27979,6 +27998,11 @@
             grade: Tier08
             award: null
             date: '2012-01-07 15:48:38'
+          - player: Ennui
+            percentage: '75.32'
+            grade: Tier12
+            award: null
+            date: '2026-12-02 18:23:34'
     - song_title: Infection
       difficulties_single:
       - Medium
@@ -28835,6 +28859,11 @@
             grade: Tier06
             award: null
             date: '2011-12-17 00:43:26'
+          - player: Ennui
+            percentage: '92.50'
+            grade: Tier06
+            award: FullComboW3
+            date: '2026-12-02 18:20:42'
           - player: MXI
             percentage: '81.99'
             grade: Tier10
@@ -28903,6 +28932,11 @@
             grade: Tier06
             award: FullComboW3
             date: '2012-12-08 22:30:45'
+          - player: Ennui
+            percentage: '88.11'
+            grade: Tier08
+            award: FullComboW3
+            date: '2026-12-02 18:17:40'
           - player: JILL
             percentage: '83.53'
             grade: Tier09
@@ -36496,6 +36530,19 @@
             date: '2012-09-11 18:05:40'
   - folder_name: In The Groove Rebirth
     songs:
+    - song_title: Dead Souls
+      difficulties_single:
+      - Hard
+      difficulties_double: []
+      leaderboards:
+        Hard (Single):
+          type: single
+          entries:
+          - player: Ennui
+            percentage: '84.59'
+            grade: Tier09
+            award: null
+            date: '2026-12-02 18:27:28'
     - song_title: Dr. Doolittle
       difficulties_single:
       - Hard

@@ -2855,6 +2855,16 @@
     date: '2011-05-11 21:20:58'
     position: 1
   - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: GAMBOL
+    difficulty: Hard
+    type: single
+    percentage: '98.00'
+    grade: Tier03
+    award: FullComboW2
+    date: '2026-12-02 18:32:49'
+    position: 1
+  - section: Dance Dance Revolution
     folder: Dance Dance Revolution Ultramixes
     song: RIDE ON THE LIGHT HI GREAT MIX
     difficulty: Hard
@@ -3853,16 +3863,6 @@
     grade: Tier04
     award: FullComboW3
     date: '2011-03-21 20:37:02'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 2nd Mix
-    song: GAMBOL
-    difficulty: Hard
-    type: single
-    percentage: '97.46'
-    grade: Tier04
-    award: OneW3
-    date: '2026-11-09 18:36:04'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 6th Mix
@@ -22716,7 +22716,7 @@
   initials:
   - JILL
   total_scores: 877
-  top_scores: 303
+  top_scores: 302
   song_scores:
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
@@ -24117,7 +24117,7 @@
     grade: Tier09
     award: null
     date: '2013-08-09 13:48:51'
-    position: 7
+    position: 8
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: dream of love
@@ -24257,7 +24257,7 @@
     grade: Tier09
     award: null
     date: '2012-12-08 22:30:45'
-    position: 3
+    position: 4
   - section: In The Groove
     folder: In The Groove
     song: While Tha Rekkid Spinz
@@ -27127,7 +27127,7 @@
     grade: Tier12
     award: null
     date: '2011-10-01 15:44:34'
-    position: 4
+    position: 5
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: love
@@ -29687,7 +29687,7 @@
     grade: Tier14
     award: null
     date: '2011-03-13 14:15:16'
-    position: 1
+    position: 2
   - section: In The Groove
     folder: In The Groove
     song: Walking on Fire
@@ -32924,7 +32924,7 @@
     grade: Tier10
     award: null
     date: '2011-08-22 18:38:46'
-    position: 3
+    position: 4
   - section: In The Groove
     folder: In The Groove 2
     song: Pick Me Up & Tango
@@ -33904,7 +33904,7 @@
     grade: Tier11
     award: null
     date: '2012-01-30 23:37:12'
-    position: 4
+    position: 5
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 4th Mix
     song: PINK DINOSAUR
@@ -42591,8 +42591,8 @@
 - player_name: Ennui
   initials:
   - ENUI
-  total_scores: 209
-  top_scores: 33
+  total_scores: 214
+  top_scores: 34
   song_scores:
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
@@ -43324,6 +43324,26 @@
     award: null
     date: '2013-05-05 19:52:14'
     position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 8th Mix
+    song: A Stupid Barber
+    difficulty: Hard
+    type: single
+    percentage: '92.56'
+    grade: Tier06
+    award: null
+    date: '2026-12-02 18:14:42'
+    position: 6
+  - section: In The Groove
+    folder: In The Groove
+    song: PA Theme
+    difficulty: Hard
+    type: single
+    percentage: '92.50'
+    grade: Tier06
+    award: FullComboW3
+    date: '2026-12-02 18:20:42'
+    position: 3
   - section: In The Groove
     folder: In The Groove 3
     song: Wham Bam Boogie
@@ -43725,6 +43745,16 @@
     date: '2011-01-16 22:11:29'
     position: 2
   - section: In The Groove
+    folder: In The Groove
+    song: Perfect
+    difficulty: Hard
+    type: single
+    percentage: '88.11'
+    grade: Tier08
+    award: FullComboW3
+    date: '2026-12-02 18:17:40'
+    position: 3
+  - section: In The Groove
     folder: In The Groove Rebirth
     song: Indulgence
     difficulty: Medium
@@ -43984,6 +44014,16 @@
     award: null
     date: '2011-05-02 22:06:12'
     position: 2
+  - section: In The Groove
+    folder: In The Groove Rebirth
+    song: Dead Souls
+    difficulty: Hard
+    type: single
+    percentage: '84.59'
+    grade: Tier09
+    award: null
+    date: '2026-12-02 18:27:28'
+    position: 1
   - section: In The Groove
     folder: In The Groove 2
     song: Habanera 1
@@ -44353,6 +44393,16 @@
     grade: Tier12
     award: null
     date: '2026-11-04 21:31:02'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove
+    song: I'll Get There Anyway
+    difficulty: Hard
+    type: single
+    percentage: '75.32'
+    grade: Tier12
+    award: null
+    date: '2026-12-02 18:23:34'
     position: 2
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution Ultramixes
@@ -46059,8 +46109,8 @@
 - player_name: BDDD
   initials:
   - BDDD
-  total_scores: 18
-  top_scores: 9
+  total_scores: 20
+  top_scores: 11
   song_scores:
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
@@ -46142,6 +46192,26 @@
     award: null
     date: '2026-11-04 19:10:14'
     position: 3
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: GAMBOL
+    difficulty: Medium
+    type: single
+    percentage: '69.49'
+    grade: Tier13
+    award: null
+    date: '2026-12-02 18:32:49'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: LOVE SO GROOVY (CLUB 2P VER.)
+    difficulty: Medium
+    type: single
+    percentage: '69.19'
+    grade: Tier13
+    award: null
+    date: '2026-12-02 18:30:59'
+    position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: TwinBee ~Generation X~
@@ -46338,7 +46408,7 @@
     grade: Tier08
     award: null
     date: '2026-11-04 19:23:02'
-    position: 6
+    position: 7
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: janejana
@@ -50535,8 +50605,8 @@
   course_scores: []
 - player_name: Sidhe
   initials:
-  - RAIN
   - SNOW
+  - RAIN
   total_scores: 10
   top_scores: 0
   song_scores:
@@ -51476,7 +51546,7 @@
     grade: Tier12
     award: null
     date: '2011-01-09 00:23:17'
-    position: 8
+    position: 9
   - section: In The Groove
     folder: In The Groove
     song: Kagami

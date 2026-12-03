@@ -2001,6 +2001,11 @@
         Easy (Single):
           type: single
           entries:
+          - player: BDDD
+            percentage: '86.95'
+            grade: Tier08
+            award: null
+            date: '2026-12-02 20:05:53'
           - player: JILL
             percentage: '78.01'
             grade: Tier11
@@ -2897,6 +2902,11 @@
         Easy (Single):
           type: single
           entries:
+          - player: BDDD
+            percentage: '69.92'
+            grade: Tier13
+            award: null
+            date: '2026-12-02 20:08:00'
           - player: JILL
             percentage: '68.35'
             grade: Tier13
@@ -5912,6 +5922,11 @@
             grade: Tier03
             award: FullComboW2
             date: '2012-01-30 23:56:22'
+          - player: MLS
+            percentage: '95.07'
+            grade: Tier05
+            award: null
+            date: '2026-12-02 21:30:04'
           - player: LONE
             percentage: '89.58'
             grade: Tier07
@@ -7249,9 +7264,18 @@
             date: '2011-02-09 21:15:56'
     - song_title: b4u
       difficulties_single:
+      - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Medium (Single):
+          type: single
+          entries:
+          - player: BDDD
+            percentage: '57.64'
+            grade: Tier16
+            award: null
+            date: '2026-12-02 20:59:08'
         Hard (Single):
           type: single
           entries:
@@ -7633,6 +7657,7 @@
     - song_title: AGAINST ALL ODDS (Definitive MIX)
       difficulties_single:
       - Easy
+      - Medium
       - Hard
       difficulties_double: []
       leaderboards:
@@ -7644,6 +7669,14 @@
             grade: Tier11
             award: null
             date: '2017-04-12 17:36:49'
+        Medium (Single):
+          type: single
+          entries:
+          - player: BDDD
+            percentage: '64.00'
+            grade: Tier14
+            award: null
+            date: '2026-12-02 20:29:18'
         Hard (Single):
           type: single
           entries:
@@ -7705,10 +7738,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '98.25'
-            grade: Tier03
-            award: OneW3
-            date: '2026-10-22 21:11:30'
+            percentage: '99.02'
+            grade: Tier02
+            award: FullComboW2
+            date: '2026-12-02 21:18:46'
           - player: Ennui
             percentage: '95.28'
             grade: Tier05
@@ -7775,6 +7808,16 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '95.61'
+            grade: Tier05
+            award: FullComboW3
+            date: '2026-12-02 20:13:42'
+          - player: Ennui
+            percentage: '87.25'
+            grade: Tier08
+            award: null
+            date: '2026-12-02 20:13:42'
           - player: LONE
             percentage: '78.12'
             grade: Tier11
@@ -7826,11 +7869,21 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '96.55'
+            grade: Tier04
+            award: FullComboW2
+            date: '2026-12-02 20:36:26'
           - player: TLOD
             percentage: '93.44'
             grade: Tier06
             award: null
             date: '2022-03-22 11:48:58'
+          - player: Ennui
+            percentage: '82.72'
+            grade: Tier10
+            award: null
+            date: '2026-12-02 20:36:26'
           - player: LONE
             percentage: '80.22'
             grade: Tier10
@@ -8558,6 +8611,16 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '92.06'
+            grade: Tier06
+            award: FullComboW3
+            date: '2026-12-02 20:18:55'
+          - player: Ennui
+            percentage: '88.30'
+            grade: Tier08
+            award: null
+            date: '2026-12-02 20:18:55'
           - player: LONE
             percentage: '73.91'
             grade: Tier12
@@ -32022,6 +32085,11 @@
             grade: Tier06
             award: FullComboW3
             date: '2013-12-12 01:39:06'
+          - player: Ennui
+            percentage: '89.58'
+            grade: Tier07
+            award: null
+            date: '2026-12-02 21:07:14'
           - player: ZEL
             percentage: '89.02'
             grade: Tier07
@@ -36679,6 +36747,7 @@
     - song_title: Dr. Doolittle
       difficulties_single:
       - Hard
+      - Challenge
       difficulties_double: []
       leaderboards:
         Hard (Single):
@@ -36689,6 +36758,19 @@
             grade: Tier05
             award: SingleDigitW3
             date: '2026-10-29 19:39:41'
+        Challenge (Single):
+          type: single
+          entries:
+          - player: Elipsis
+            percentage: '90.24'
+            grade: Tier07
+            award: null
+            date: '2026-12-02 20:44:21'
+          - player: Ennui
+            percentage: '79.92'
+            grade: Tier11
+            award: null
+            date: '2026-12-02 20:44:21'
     - song_title: Gargoyle (Original Mix)
       difficulties_single:
       - Hard
@@ -36859,6 +36941,19 @@
   folders:
   - folder_name: Maurice
     songs:
+    - song_title: Can't Nobody
+      difficulties_single:
+      - Challenge
+      difficulties_double: []
+      leaderboards:
+        Challenge (Single):
+          type: single
+          entries:
+          - player: MLS
+            percentage: '86.84'
+            grade: Tier08
+            award: null
+            date: '2026-12-02 20:48:08'
     - song_title: Electric Shock
       difficulties_single:
       - Challenge

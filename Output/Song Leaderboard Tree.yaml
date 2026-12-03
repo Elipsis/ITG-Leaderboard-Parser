@@ -133,9 +133,18 @@
             date: '2012-01-22 16:43:31'
     - song_title: HAVE YOU NEVER BEEN MELLOW
       difficulties_single:
+      - Hard
       - Challenge
       difficulties_double: []
       leaderboards:
+        Hard (Single):
+          type: single
+          entries:
+          - player: BDDD
+            percentage: '56.02'
+            grade: Tier16
+            award: null
+            date: '2026-12-02 18:52:56'
         Challenge (Single):
           type: single
           entries:
@@ -627,10 +636,19 @@
             date: '2011-05-24 16:34:03'
     - song_title: 22DUNK
       difficulties_single:
+      - Easy
       - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Easy (Single):
+          type: single
+          entries:
+          - player: BDDD
+            percentage: '55.52'
+            grade: Tier16
+            award: null
+            date: '2026-12-02 18:55:01'
         Medium (Single):
           type: single
           entries:
@@ -734,6 +752,11 @@
         Medium (Single):
           type: single
           entries:
+          - player: BDDD
+            percentage: '65.51'
+            grade: Tier14
+            award: null
+            date: '2026-12-02 18:57:11'
           - player: JILL
             percentage: '61.92'
             grade: Tier15
@@ -927,10 +950,19 @@
             date: '2014-05-28 04:50:16'
     - song_title: DEEP IN YOU
       difficulties_single:
+      - Easy
       - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Easy (Single):
+          type: single
+          entries:
+          - player: BDDD
+            percentage: '83.33'
+            grade: Tier09
+            award: null
+            date: '2026-12-02 19:18:51'
         Medium (Single):
           type: single
           entries:
@@ -1304,10 +1336,19 @@
             date: '2013-11-05 04:27:37'
     - song_title: I believe in miracles
       difficulties_single:
+      - Easy
       - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Easy (Single):
+          type: single
+          entries:
+          - player: BDDD
+            percentage: '61.49'
+            grade: Tier15
+            award: null
+            date: '2026-12-02 19:21:21'
         Medium (Single):
           type: single
           entries:
@@ -1718,6 +1759,11 @@
             grade: Tier15
             award: null
             date: '2011-01-21 21:29:13'
+          - player: BDDD
+            percentage: '51.79'
+            grade: Tier17
+            award: null
+            date: '2026-12-02 19:43:25'
         Hard (Single):
           type: single
           entries:
@@ -1792,10 +1838,19 @@
             date: '2026-11-09 18:24:01'
     - song_title: PERFECT FREE
       difficulties_single:
+      - Easy
       - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Easy (Single):
+          type: single
+          entries:
+          - player: BDDD
+            percentage: '73.02'
+            grade: Tier12
+            award: null
+            date: '2026-12-02 19:45:23'
         Medium (Single):
           type: single
           entries:
@@ -1992,6 +2047,11 @@
             grade: Tier11
             award: null
             date: '2011-01-20 00:00:09'
+          - player: BDDD
+            percentage: '77.26'
+            grade: Tier11
+            award: null
+            date: '2026-12-02 19:47:25'
           - player: JILL
             percentage: '73.29'
             grade: Tier12
@@ -5164,6 +5224,11 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '96.31'
+            grade: Tier04
+            award: null
+            date: '2026-12-02 19:25:40'
           - player: LONE
             percentage: '93.72'
             grade: Tier06
@@ -5174,6 +5239,11 @@
             grade: Tier08
             award: null
             date: '2014-05-28 04:27:46'
+          - player: Ennui
+            percentage: '86.73'
+            grade: Tier08
+            award: null
+            date: '2026-12-02 19:25:40'
           - player: MXI
             percentage: '84.40'
             grade: Tier09
@@ -6302,6 +6372,16 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '98.67'
+            grade: Tier03
+            award: FullComboW2
+            date: '2026-12-02 19:50:41'
+          - player: Ennui
+            percentage: '90.57'
+            grade: Tier07
+            award: null
+            date: '2026-12-02 19:50:41'
           - player: JILL
             percentage: '79.10'
             grade: Tier11
@@ -6320,6 +6400,16 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '99.09'
+            grade: Tier02
+            award: FullComboW2
+            date: '2026-12-02 19:28:19'
+          - player: Ennui
+            percentage: '95.16'
+            grade: Tier05
+            award: SingleDigitW3
+            date: '2026-12-02 19:28:19'
           - player: LONE
             percentage: '92.62'
             grade: Tier06
@@ -6348,6 +6438,16 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '97.36'
+            grade: Tier04
+            award: SingleDigitW3
+            date: '2026-12-02 19:52:47'
+          - player: Ennui
+            percentage: '87.89'
+            grade: Tier08
+            award: null
+            date: '2026-12-02 19:52:47'
           - player: LONE
             percentage: '86.77'
             grade: Tier08
@@ -19505,16 +19605,16 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '93.36'
+            grade: Tier06
+            award: SingleDigitW3
+            date: '2026-12-02 19:00:45'
           - player: LONE
             percentage: '88.91'
             grade: Tier08
             award: FullComboW3
             date: '2013-01-14 10:38:05'
-          - player: Elipsis
-            percentage: '88.34'
-            grade: Tier08
-            award: null
-            date: '2011-05-01 16:23:47'
           - player: JILL
             percentage: '84.08'
             grade: Tier09
@@ -19525,6 +19625,11 @@
             grade: Tier11
             award: null
             date: '2011-05-01 16:23:47'
+          - player: Ennui
+            percentage: '71.09'
+            grade: Tier13
+            award: null
+            date: '2026-12-02 19:00:45'
     - song_title: INNOCENCE OF SILENCE
       difficulties_single:
       - Easy
@@ -19768,11 +19873,21 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '98.31'
+            grade: Tier03
+            award: FullComboW2
+            date: '2026-12-02 19:03:20'
           - player: LONE
             percentage: '85.78'
             grade: Tier09
             award: null
             date: '2011-12-18 21:50:39'
+          - player: Ennui
+            percentage: '85.06'
+            grade: Tier09
+            award: null
+            date: '2026-12-02 19:03:20'
           - player: JILL
             percentage: '80.32'
             grade: Tier10
@@ -33210,16 +33325,16 @@
         Challenge (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '81.23'
+            grade: Tier10
+            award: null
+            date: '2026-12-02 19:31:22'
           - player: MLS
             percentage: '80.17'
             grade: Tier10
             award: null
             date: '2014-02-07 02:26:32'
-          - player: Elipsis
-            percentage: '77.91'
-            grade: Tier11
-            award: null
-            date: '2011-09-12 17:51:46'
     - song_title: Sweet World
       difficulties_single:
       - Beginner
@@ -36530,6 +36645,24 @@
             date: '2012-09-11 18:05:40'
   - folder_name: In The Groove Rebirth
     songs:
+    - song_title: Banana Bay
+      difficulties_single:
+      - Challenge
+      difficulties_double: []
+      leaderboards:
+        Challenge (Single):
+          type: single
+          entries:
+          - player: Elipsis
+            percentage: '81.01'
+            grade: Tier10
+            award: null
+            date: '2026-12-02 19:06:18'
+          - player: Ennui
+            percentage: '64.00'
+            grade: Tier14
+            award: null
+            date: '2026-12-02 19:06:18'
     - song_title: Dead Souls
       difficulties_single:
       - Hard

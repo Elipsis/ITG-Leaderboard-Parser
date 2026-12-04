@@ -1,8 +1,8 @@
 - player_name: Elipsis
   initials:
   - '...'
-  total_scores: 941
-  top_scores: 873
+  total_scores: 943
+  top_scores: 876
   song_scores:
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
@@ -334,6 +334,16 @@
     award: FullComboW2
     date: '2012-01-15 18:27:54'
     position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 5th Mix
+    song: '17'
+    difficulty: Hard
+    type: single
+    percentage: '99.39'
+    grade: Tier02
+    award: SingleDigitW2
+    date: '2026-12-03 21:18:47'
+    position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Planet Rock (Swordfish Radio Edit)
@@ -745,16 +755,6 @@
     date: '2026-12-02 21:18:46'
     position: 1
   - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 5th Mix
-    song: '17'
-    difficulty: Hard
-    type: single
-    percentage: '99.02'
-    grade: Tier02
-    award: OneW3
-    date: '2026-10-29 19:18:05'
-    position: 1
-  - section: Dance Dance Revolution
     folder: Dance Dance Revolution 4th Mix
     song: THE 7 JUMP
     difficulty: Hard
@@ -1125,6 +1125,16 @@
     date: '2012-01-22 17:06:25'
     position: 1
   - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 9th Mix
+    song: PEACE(^^)v
+    difficulty: Hard
+    type: single
+    percentage: '98.82'
+    grade: Tier03
+    award: FullComboW2
+    date: '2026-12-03 21:32:08'
+    position: 1
+  - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: JET WORLD
     difficulty: Hard
@@ -1263,6 +1273,16 @@
     grade: Tier03
     award: FullComboW3
     date: '2011-09-28 22:35:29'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 9th Mix
+    song: DOESN'T REALLY MATTER
+    difficulty: Hard
+    type: single
+    percentage: '98.75'
+    grade: Tier03
+    award: FullComboW2
+    date: '2026-12-03 21:21:43'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
@@ -1764,6 +1784,16 @@
     award: FullComboW2
     date: '2011-02-02 20:22:40'
     position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 9th Mix
+    song: MR.DABADA (Groove Wonder Remix)
+    difficulty: Hard
+    type: single
+    percentage: '98.50'
+    grade: Tier03
+    award: FullComboW2
+    date: '2026-12-03 21:30:05'
+    position: 1
   - section: In The Groove
     folder: In The Groove
     song: Let Me Be the One
@@ -1773,6 +1803,16 @@
     grade: Tier03
     award: FullComboW2
     date: '2026-10-22 20:42:15'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 9th Mix
+    song: Fly away
+    difficulty: Hard
+    type: single
+    percentage: '98.50'
+    grade: Tier03
+    award: FullComboW2
+    date: '2026-12-03 21:23:59'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
@@ -3215,6 +3255,16 @@
     date: '2011-05-01 15:56:24'
     position: 1
   - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 9th Mix
+    song: Star Gate Heaven
+    difficulty: Hard
+    type: single
+    percentage: '97.83'
+    grade: Tier04
+    award: SingleDigitW3
+    date: '2026-12-03 21:34:25'
+    position: 1
+  - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: STILL IN MY HEART (MOMO MIX)
     difficulty: Challenge
@@ -3955,16 +4005,6 @@
     date: '2011-11-28 19:51:26'
     position: 1
   - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 9th Mix
-    song: DOESN'T REALLY MATTER
-    difficulty: Hard
-    type: single
-    percentage: '97.40'
-    grade: Tier04
-    award: OneW3
-    date: '2026-10-29 18:52:48'
-    position: 1
-  - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: NOTHING GONNA STOP (Dance Mania Mix)
     difficulty: Hard
@@ -4523,16 +4563,6 @@
     grade: Tier04
     award: FullComboW3
     date: '2013-07-09 15:42:19'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 9th Mix
-    song: Fly away
-    difficulty: Hard
-    type: single
-    percentage: '97.06'
-    grade: Tier04
-    award: OneW3
-    date: '2026-11-06 16:54:13'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 6th Mix
@@ -8666,16 +8696,6 @@
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 9th Mix
-    song: Star Gate Heaven
-    difficulty: Hard
-    type: single
-    percentage: '84.88'
-    grade: Tier09
-    award: null
-    date: '2011-01-19 19:46:17'
-    position: 2
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 9th Mix
     song: Healing-D-Vision
     difficulty: Hard
     type: single
@@ -9539,7 +9559,7 @@
   initials:
   - LONE
   total_scores: 1324
-  top_scores: 502
+  top_scores: 499
   song_scores:
   - section: In The Groove
     folder: In The Groove 2
@@ -10680,7 +10700,7 @@
     grade: Tier06
     award: FullComboW3
     date: '2012-03-02 18:56:38'
-    position: 1
+    position: 2
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 5th Mix
     song: '17'
@@ -14050,7 +14070,7 @@
     grade: Tier08
     award: null
     date: Unknown Date
-    position: 1
+    position: 2
   - section: In The Groove
     folder: In The Groove
     song: Disconnected
@@ -17010,7 +17030,7 @@
     grade: Tier10
     award: null
     date: '2011-05-25 23:45:15'
-    position: 1
+    position: 2
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 6th Mix
     song: LOGICAL DASH
@@ -24887,7 +24907,7 @@
     grade: Tier10
     award: null
     date: Unknown Date
-    position: 2
+    position: 3
   - section: In The Groove
     folder: In The Groove
     song: Queen of Light
@@ -29607,7 +29627,7 @@
     grade: Tier13
     award: null
     date: '2014-05-26 00:04:41'
-    position: 2
+    position: 3
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: rain of sorrow
@@ -37164,7 +37184,7 @@
     grade: Tier16
     award: null
     date: '2011-04-06 19:22:06'
-    position: 3
+    position: 4
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution Ultramixes
     song: Sleepwalker
@@ -50955,8 +50975,8 @@
   course_scores: []
 - player_name: Sidhe
   initials:
-  - RAIN
   - SNOW
+  - RAIN
   total_scores: 10
   top_scores: 0
   song_scores:

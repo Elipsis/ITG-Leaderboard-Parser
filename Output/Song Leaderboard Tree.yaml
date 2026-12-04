@@ -7594,10 +7594,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '99.02'
+            percentage: '99.39'
             grade: Tier02
-            award: OneW3
-            date: '2026-10-29 19:18:05'
+            award: SingleDigitW2
+            date: '2026-12-03 21:18:47'
           - player: LONE
             percentage: '93.38'
             grade: Tier06
@@ -18840,10 +18840,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '97.40'
-            grade: Tier04
-            award: OneW3
-            date: '2026-10-29 18:52:48'
+            percentage: '98.75'
+            grade: Tier03
+            award: FullComboW2
+            date: '2026-12-03 21:21:43'
           - player: LONE
             percentage: '92.21'
             grade: Tier06
@@ -19269,10 +19269,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '97.06'
-            grade: Tier04
-            award: OneW3
-            date: '2026-11-06 16:54:13'
+            percentage: '98.50'
+            grade: Tier03
+            award: FullComboW2
+            date: '2026-12-03 21:23:59'
           - player: LONE
             percentage: '87.60'
             grade: Tier08
@@ -20004,6 +20004,11 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '98.50'
+            grade: Tier03
+            award: FullComboW2
+            date: '2026-12-03 21:30:05'
           - player: LONE
             percentage: '81.08'
             grade: Tier10
@@ -20235,6 +20240,11 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '98.82'
+            grade: Tier03
+            award: FullComboW2
+            date: '2026-12-03 21:32:08'
           - player: LONE
             percentage: '93.39'
             grade: Tier06
@@ -20642,16 +20652,16 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '97.83'
+            grade: Tier04
+            award: SingleDigitW3
+            date: '2026-12-03 21:34:25'
           - player: LONE
             percentage: '87.11'
             grade: Tier08
             award: null
             date: Unknown Date
-          - player: Elipsis
-            percentage: '84.88'
-            grade: Tier09
-            award: null
-            date: '2011-01-19 19:46:17'
           - player: JILL
             percentage: '77.63'
             grade: Tier11

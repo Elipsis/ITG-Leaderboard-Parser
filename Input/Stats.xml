@@ -18,22 +18,22 @@
 <Song Dir=''/>
 <Course/>
 <CurrentCombo>0</CurrentCombo>
-<TotalSessions>692</TotalSessions>
-<TotalSessionSeconds>75725</TotalSessionSeconds>
-<TotalGameplaySeconds>959764</TotalGameplaySeconds>
-<TotalCaloriesBurned>965899.562500</TotalCaloriesBurned>
+<TotalSessions>699</TotalSessions>
+<TotalSessionSeconds>76599</TotalSessionSeconds>
+<TotalGameplaySeconds>960302</TotalGameplaySeconds>
+<TotalCaloriesBurned>966022.750000</TotalCaloriesBurned>
 <GoalType>0</GoalType>
 <GoalCalories>0</GoalCalories>
 <GoalSeconds>0</GoalSeconds>
 <LastPlayedMachineGuid>02200529</LastPlayedMachineGuid>
 <LastPlayedDate>2026-12-03</LastPlayedDate>
-<TotalDancePoints>17357559</TotalDancePoints>
+<TotalDancePoints>17365231</TotalDancePoints>
 <NumExtraStagesPassed>0</NumExtraStagesPassed>
 <NumExtraStagesFailed>0</NumExtraStagesFailed>
-<NumToasties>972</NumToasties>
-<TotalTapsAndHolds>4279481</TotalTapsAndHolds>
-<TotalJumps>325013</TotalJumps>
-<TotalHolds>219698</TotalHolds>
+<NumToasties>975</NumToasties>
+<TotalTapsAndHolds>4281019</TotalTapsAndHolds>
+<TotalJumps>325057</TotalJumps>
+<TotalHolds>219716</TotalHolds>
 <TotalRolls>2021</TotalRolls>
 <TotalMines>59422</TotalMines>
 <TotalHands>3255</TotalHands>
@@ -41,20 +41,20 @@
 <DefaultModifiers/>
 <Unlocks/>
 <NumSongsPlayedByPlayMode>
-<Regular>15794</Regular>
+<Regular>15800</Regular>
 <Nonstop>536</Nonstop>
 <Rave>24</Rave>
 </NumSongsPlayedByPlayMode>
 <NumSongsPlayedByStyle>
 <Style Game='dance' Style='double'>335</Style>
-<Style Game='dance' Style='single'>4601</Style>
+<Style Game='dance' Style='single'>4607</Style>
 <Style Game='dance' Style='versus'>11418</Style>
 </NumSongsPlayedByStyle>
 <NumSongsPlayedByDifficulty>
 <Beginner>397</Beginner>
 <Easy>1534</Easy>
 <Medium>2355</Medium>
-<Hard>9319</Hard>
+<Hard>9325</Hard>
 <Challenge>2685</Challenge>
 <Edit>64</Edit>
 </NumSongsPlayedByDifficulty>
@@ -64,8 +64,8 @@
 <Meter3>631</Meter3>
 <Meter4>949</Meter4>
 <Meter5>983</Meter5>
-<Meter6>1396</Meter6>
-<Meter7>3966</Meter7>
+<Meter6>1398</Meter6>
+<Meter7>3970</Meter7>
 <Meter8>3425</Meter8>
 <Meter9>2483</Meter9>
 <Meter10>1069</Meter10>
@@ -73,17 +73,17 @@
 <Meter12>390</Meter12>
 <Meter13>136</Meter13>
 </NumSongsPlayedByMeter>
-<NumTotalSongsPlayed>10645</NumTotalSongsPlayed>
+<NumTotalSongsPlayed>10651</NumTotalSongsPlayed>
 <NumStagesPassedByPlayMode>
-<Regular>11840</Regular>
+<Regular>11846</Regular>
 <Nonstop>43</Nonstop>
 <Rave>19</Rave>
 </NumStagesPassedByPlayMode>
 <NumStagesPassedByGrade>
 <Tier01>7</Tier01>
-<Tier02>239</Tier02>
-<Tier03>544</Tier03>
-<Tier04>1100</Tier04>
+<Tier02>240</Tier02>
+<Tier03>548</Tier03>
+<Tier04>1101</Tier04>
 <Tier05>750</Tier05>
 <Tier06>626</Tier06>
 <Tier07>817</Tier07>
@@ -71702,20 +71702,20 @@
 <Song Dir='Songs/Dance Dance Revolution 5th Mix/17/'>
 <Steps Difficulty='Hard' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>6</NumTimesPlayed>
-<LastPlayed>2026-10-29</LastPlayed>
+<NumTimesPlayed>7</NumTimesPlayed>
+<LastPlayed>2026-12-03</LastPlayed>
 <HighGrade>Tier02</HighGrade>
 <HighScore>
 <Name>...</Name>
 <Grade>Tier02</Grade>
-<Score>46</Score>
-<PercentDP>0.990200</PercentDP>
-<SurviveSeconds>85.432602</SurviveSeconds>
+<Score>35</Score>
+<PercentDP>0.993900</PercentDP>
+<SurviveSeconds>85.242279</SurviveSeconds>
 <MaxCombo>267</MaxCombo>
-<StageAward>OneW3</StageAward>
+<StageAward>SingleDigitW2</StageAward>
 <PeakComboAward></PeakComboAward>
-<Modifiers>NoHideLights, m400, FailImmediateContinue, Overhead, Metal</Modifiers>
-<DateTime>2026-10-29 19:18:05</DateTime>
+<Modifiers>NoHideLights, m450, FailImmediateContinue, Overhead, Metal</Modifiers>
+<DateTime>2026-12-03 21:18:47</DateTime>
 <PlayerGuid>1ca745bb10cd5365</PlayerGuid>
 <MachineGuid>02200529</MachineGuid>
 <ProductID>1</ProductID>
@@ -71726,9 +71726,9 @@
 <Miss>0</Miss>
 <W5>0</W5>
 <W4>0</W4>
-<W3>1</W3>
-<W2>10</W2>
-<W1>255</W1>
+<W3>0</W3>
+<W2>8</W2>
+<W1>258</W1>
 <CheckpointHit>0</CheckpointHit>
 </TapNoteScores>
 <HoldNoteScores>
@@ -71737,11 +71737,11 @@
 <MissedHold>0</MissedHold>
 </HoldNoteScores>
 <RadarValues>
-<Stream>0.996255</Stream>
+<Stream>1.000000</Stream>
 <Voltage>1.000000</Voltage>
 <Air>1.000000</Air>
 <Freeze>0.000000</Freeze>
-<Chaos>0.990226</Chaos>
+<Chaos>0.993985</Chaos>
 <Notes>267.000000</Notes>
 <TapsAndHolds>266</TapsAndHolds>
 <Jumps>1</Jumps>
@@ -165468,20 +165468,20 @@
 </Steps>
 <Steps Difficulty='Hard' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>3</NumTimesPlayed>
-<LastPlayed>2026-10-29</LastPlayed>
-<HighGrade>Tier04</HighGrade>
+<NumTimesPlayed>4</NumTimesPlayed>
+<LastPlayed>2026-12-03</LastPlayed>
+<HighGrade>Tier03</HighGrade>
 <HighScore>
 <Name>...</Name>
-<Grade>Tier04</Grade>
-<Score>39</Score>
-<PercentDP>0.974000</PercentDP>
-<SurviveSeconds>83.901596</SurviveSeconds>
-<MaxCombo>382</MaxCombo>
-<StageAward>OneW3</StageAward>
+<Grade>Tier03</Grade>
+<Score>31</Score>
+<PercentDP>0.987500</PercentDP>
+<SurviveSeconds>83.863533</SurviveSeconds>
+<MaxCombo>483</MaxCombo>
+<StageAward>FullComboW2</StageAward>
 <PeakComboAward></PeakComboAward>
-<Modifiers>NoHideLights, m400, FailImmediateContinue, Overhead, Metal</Modifiers>
-<DateTime>2026-10-29 18:52:48</DateTime>
+<Modifiers>NoHideLights, m450, FailImmediateContinue, Overhead, Metal</Modifiers>
+<DateTime>2026-12-03 21:21:43</DateTime>
 <PlayerGuid>1ca745bb10cd5365</PlayerGuid>
 <MachineGuid>02200529</MachineGuid>
 <ProductID>1</ProductID>
@@ -165492,9 +165492,9 @@
 <Miss>0</Miss>
 <W5>0</W5>
 <W4>0</W4>
-<W3>1</W3>
-<W2>24</W2>
-<W1>181</W1>
+<W3>0</W3>
+<W2>13</W2>
+<W1>193</W1>
 <CheckpointHit>0</CheckpointHit>
 </TapNoteScores>
 <HoldNoteScores>
@@ -165503,11 +165503,11 @@
 <MissedHold>0</MissedHold>
 </HoldNoteScores>
 <RadarValues>
-<Stream>0.990741</Stream>
+<Stream>1.000000</Stream>
 <Voltage>1.000000</Voltage>
-<Air>0.900000</Air>
+<Air>1.000000</Air>
 <Freeze>1.000000</Freeze>
-<Chaos>0.974038</Chaos>
+<Chaos>0.987500</Chaos>
 <Notes>216.000000</Notes>
 <TapsAndHolds>206</TapsAndHolds>
 <Jumps>10</Jumps>
@@ -168562,20 +168562,20 @@
 </Steps>
 <Steps Difficulty='Hard' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>15</NumTimesPlayed>
-<LastPlayed>2026-11-06</LastPlayed>
-<HighGrade>Tier04</HighGrade>
+<NumTimesPlayed>16</NumTimesPlayed>
+<LastPlayed>2026-12-03</LastPlayed>
+<HighGrade>Tier03</HighGrade>
 <HighScore>
 <Name>...</Name>
-<Grade>Tier04</Grade>
-<Score>62</Score>
-<PercentDP>0.970600</PercentDP>
-<SurviveSeconds>104.184143</SurviveSeconds>
-<MaxCombo>1159</MaxCombo>
-<StageAward>OneW3</StageAward>
-<PeakComboAward>1000</PeakComboAward>
-<Modifiers>NoHideLights, m425, FailImmediateContinue, Overhead, Metal</Modifiers>
-<DateTime>2026-11-06 16:54:13</DateTime>
+<Grade>Tier03</Grade>
+<Score>50</Score>
+<PercentDP>0.985000</PercentDP>
+<SurviveSeconds>104.204834</SurviveSeconds>
+<MaxCombo>819</MaxCombo>
+<StageAward>FullComboW2</StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m450, FailImmediateContinue, Overhead, Metal</Modifiers>
+<DateTime>2026-12-03 21:23:59</DateTime>
 <PlayerGuid>1ca745bb10cd5365</PlayerGuid>
 <MachineGuid>02200529</MachineGuid>
 <ProductID>1</ProductID>
@@ -168586,9 +168586,9 @@
 <Miss>0</Miss>
 <W5>0</W5>
 <W4>0</W4>
-<W3>1</W3>
-<W2>46</W2>
-<W1>283</W1>
+<W3>0</W3>
+<W2>25</W2>
+<W1>305</W1>
 <CheckpointHit>0</CheckpointHit>
 </TapNoteScores>
 <HoldNoteScores>
@@ -168597,11 +168597,11 @@
 <MissedHold>0</MissedHold>
 </HoldNoteScores>
 <RadarValues>
-<Stream>0.994048</Stream>
+<Stream>1.000000</Stream>
 <Voltage>1.000000</Voltage>
 <Air>1.000000</Air>
 <Freeze>1.000000</Freeze>
-<Chaos>0.970659</Chaos>
+<Chaos>0.985030</Chaos>
 <Notes>336.000000</Notes>
 <TapsAndHolds>330</TapsAndHolds>
 <Jumps>6</Jumps>
@@ -173911,9 +173911,59 @@
 </Steps>
 <Steps Difficulty='Hard' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>3</NumTimesPlayed>
-<LastPlayed>2014-05-26</LastPlayed>
-<HighGrade>Tier10</HighGrade>
+<NumTimesPlayed>4</NumTimesPlayed>
+<LastPlayed>2026-12-03</LastPlayed>
+<HighGrade>Tier03</HighGrade>
+<HighScore>
+<Name>...</Name>
+<Grade>Tier03</Grade>
+<Score>46</Score>
+<PercentDP>0.985000</PercentDP>
+<SurviveSeconds>85.477684</SurviveSeconds>
+<MaxCombo>1080</MaxCombo>
+<StageAward>FullComboW2</StageAward>
+<PeakComboAward>1000</PeakComboAward>
+<Modifiers>NoHideLights, m450, FailImmediateContinue, Overhead, Metal</Modifiers>
+<DateTime>2026-12-03 21:30:05</DateTime>
+<PlayerGuid>1ca745bb10cd5365</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>0</W4>
+<W3>0</W3>
+<W2>18</W2>
+<W1>218</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>4</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>1.000000</Stream>
+<Voltage>1.000000</Voltage>
+<Air>1.000000</Air>
+<Freeze>1.000000</Freeze>
+<Chaos>0.985000</Chaos>
+<Notes>261.000000</Notes>
+<TapsAndHolds>236</TapsAndHolds>
+<Jumps>25</Jumps>
+<Holds>4</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name>LONE</Name>
 <Grade>Tier10</Grade>
@@ -175569,9 +175619,59 @@
 </Steps>
 <Steps Difficulty='Hard' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>5</NumTimesPlayed>
-<LastPlayed>2005-06-29</LastPlayed>
-<HighGrade>Tier06</HighGrade>
+<NumTimesPlayed>6</NumTimesPlayed>
+<LastPlayed>2026-12-03</LastPlayed>
+<HighGrade>Tier03</HighGrade>
+<HighScore>
+<Name>...</Name>
+<Grade>Tier03</Grade>
+<Score>26</Score>
+<PercentDP>0.988200</PercentDP>
+<SurviveSeconds>91.348663</SurviveSeconds>
+<MaxCombo>1300</MaxCombo>
+<StageAward>FullComboW2</StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m450, FailImmediateContinue, Overhead, Metal</Modifiers>
+<DateTime>2026-12-03 21:32:08</DateTime>
+<PlayerGuid>1ca745bb10cd5365</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>0</W4>
+<W3>0</W3>
+<W2>13</W2>
+<W1>206</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>2</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>1.000000</Stream>
+<Voltage>1.000000</Voltage>
+<Air>1.000000</Air>
+<Freeze>1.000000</Freeze>
+<Chaos>0.988235</Chaos>
+<Notes>220.000000</Notes>
+<TapsAndHolds>219</TapsAndHolds>
+<Jumps>1</Jumps>
+<Holds>2</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name>LONE</Name>
 <Grade>Tier06</Grade>
@@ -178506,9 +178606,59 @@
 </Steps>
 <Steps Difficulty='Hard' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>9</NumTimesPlayed>
-<LastPlayed>2004-01-06</LastPlayed>
-<HighGrade>Tier08</HighGrade>
+<NumTimesPlayed>10</NumTimesPlayed>
+<LastPlayed>2026-12-03</LastPlayed>
+<HighGrade>Tier04</HighGrade>
+<HighScore>
+<Name>...</Name>
+<Grade>Tier04</Grade>
+<Score>54</Score>
+<PercentDP>0.978300</PercentDP>
+<SurviveSeconds>90.224571</SurviveSeconds>
+<MaxCombo>1582</MaxCombo>
+<StageAward>SingleDigitW3</StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m450, FailImmediateContinue, Overhead, Metal</Modifiers>
+<DateTime>2026-12-03 21:34:25</DateTime>
+<PlayerGuid>1ca745bb10cd5365</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>0</W4>
+<W3>2</W3>
+<W2>25</W2>
+<W1>254</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>6</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.992908</Stream>
+<Voltage>1.000000</Voltage>
+<Air>1.000000</Air>
+<Freeze>1.000000</Freeze>
+<Chaos>0.978397</Chaos>
+<Notes>282.000000</Notes>
+<TapsAndHolds>281</TapsAndHolds>
+<Jumps>1</Jumps>
+<Holds>6</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name>LONE</Name>
 <Grade>Tier08</Grade>
@@ -178550,56 +178700,6 @@
 <TapsAndHolds>0</TapsAndHolds>
 <Jumps>1</Jumps>
 <Holds>5</Holds>
-<Mines>0</Mines>
-<Hands>0</Hands>
-<Rolls>0</Rolls>
-<Lifts>0</Lifts>
-<Fakes>0</Fakes>
-</RadarValues>
-<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-<Disqualified>0</Disqualified>
-</HighScore>
-<HighScore>
-<Name>...</Name>
-<Grade>Tier09</Grade>
-<Score>62290340</Score>
-<PercentDP>0.848781</PercentDP>
-<SurviveSeconds>88.626122</SurviveSeconds>
-<MaxCombo>0</MaxCombo>
-<StageAward></StageAward>
-<PeakComboAward></PeakComboAward>
-<Modifiers>2.5x, Overhead, metal</Modifiers>
-<DateTime>2011-01-19 19:46:17</DateTime>
-<PlayerGuid>1ca745bb10cd5365</PlayerGuid>
-<MachineGuid>02200529</MachineGuid>
-<ProductID>5</ProductID>
-<TapNoteScores>
-<HitMine>0</HitMine>
-<AvoidMine>0</AvoidMine>
-<CheckpointMiss>0</CheckpointMiss>
-<Miss>2</Miss>
-<W5>0</W5>
-<W4>0</W4>
-<W3>0</W3>
-<W2>0</W2>
-<W1>0</W1>
-<CheckpointHit>0</CheckpointHit>
-</TapNoteScores>
-<HoldNoteScores>
-<LetGo>0</LetGo>
-<Held>0</Held>
-<MissedHold>0</MissedHold>
-</HoldNoteScores>
-<RadarValues>
-<Stream>0.000000</Stream>
-<Voltage>0.000000</Voltage>
-<Air>0.000000</Air>
-<Freeze>0.000000</Freeze>
-<Chaos>0.000000</Chaos>
-<Notes>0.000000</Notes>
-<TapsAndHolds>0</TapsAndHolds>
-<Jumps>1</Jumps>
-<Holds>4</Holds>
 <Mines>0</Mines>
 <Hands>0</Hands>
 <Rolls>0</Rolls>
@@ -310665,6 +310765,7 @@
 <CaloriesBurned Date='2026-11-18'>64.502029</CaloriesBurned>
 <CaloriesBurned Date='2026-11-24'>324.655609</CaloriesBurned>
 <CaloriesBurned Date='2026-12-02'>1943.055786</CaloriesBurned>
+<CaloriesBurned Date='2026-12-03'>123.197258</CaloriesBurned>
 </CalorieData>
 <CoinData>
 <LastDays>

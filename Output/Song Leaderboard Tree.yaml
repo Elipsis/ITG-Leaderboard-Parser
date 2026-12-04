@@ -16358,7 +16358,6 @@
       - Easy
       - Medium
       - Hard
-      - Challenge
       difficulties_double: []
       leaderboards:
         Easy (Single):
@@ -16403,14 +16402,6 @@
           - player: JILL
             percentage: '76.88'
             grade: Tier11
-            award: null
-            date: '2012-04-25 17:49:30'
-        Challenge (Single):
-          type: single
-          entries:
-          - player: LONE
-            percentage: '59.85'
-            grade: Tier16
             award: null
             date: '2012-04-25 17:49:30'
     - song_title: Like A Virgin

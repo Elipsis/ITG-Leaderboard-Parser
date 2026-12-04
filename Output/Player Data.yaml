@@ -9538,8 +9538,8 @@
 - player_name: LONE
   initials:
   - LONE
-  total_scores: 1325
-  top_scores: 503
+  total_scores: 1324
+  top_scores: 502
   song_scores:
   - section: In The Groove
     folder: In The Groove 2
@@ -22480,16 +22480,6 @@
     grade: Tier16
     award: null
     date: '2012-02-02 23:56:47'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 8th Mix
-    song: Last Message
-    difficulty: Challenge
-    type: single
-    percentage: '59.85'
-    grade: Tier16
-    award: null
-    date: '2012-04-25 17:49:30'
     position: 1
   - section: Other
     folder: Unofficial
@@ -50965,8 +50955,8 @@
   course_scores: []
 - player_name: Sidhe
   initials:
-  - SNOW
   - RAIN
+  - SNOW
   total_scores: 10
   top_scores: 0
   song_scores:

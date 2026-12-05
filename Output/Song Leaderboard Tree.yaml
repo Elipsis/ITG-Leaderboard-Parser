@@ -5122,10 +5122,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '97.08'
-            grade: Tier04
-            award: FullComboW3
-            date: '2011-10-01 00:12:19'
+            percentage: '98.86'
+            grade: Tier03
+            award: FullComboW2
+            date: '2026-12-05 15:36:23'
           - player: CRIP
             percentage: '96.70'
             grade: Tier04
@@ -5141,6 +5141,11 @@
             grade: Tier06
             award: FullComboW3
             date: '2011-08-26 22:23:10'
+          - player: Ennui
+            percentage: '87.35'
+            grade: Tier08
+            award: null
+            date: '2026-12-05 15:36:23'
           - player: MXI
             percentage: '75.28'
             grade: Tier12
@@ -5151,6 +5156,24 @@
             grade: Tier14
             award: null
             date: '2011-08-26 22:23:10'
+    - song_title: BABY BABY GIMME YOUR LOVE
+      difficulties_single:
+      - Hard
+      difficulties_double: []
+      leaderboards:
+        Hard (Single):
+          type: single
+          entries:
+          - player: Elipsis
+            percentage: '98.40'
+            grade: Tier03
+            award: FullComboW2
+            date: '2026-12-05 15:38:33'
+          - player: Ennui
+            percentage: '94.84'
+            grade: Tier05
+            award: SingleDigitW3
+            date: '2026-12-05 15:38:33'
     - song_title: BOYS (EURO MIX)
       difficulties_single:
       - Easy
@@ -5978,6 +6001,11 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '99.19'
+            grade: Tier02
+            award: FullComboW2
+            date: '2026-12-05 16:15:09'
           - player: BMM
             percentage: '97.36'
             grade: Tier04
@@ -5988,11 +6016,6 @@
             grade: Tier04
             award: FullComboW2
             date: '2013-04-05 15:55:47'
-          - player: Elipsis
-            percentage: '94.10'
-            grade: Tier05
-            award: null
-            date: '2013-09-23 19:11:13'
           - player: LONE
             percentage: '89.17'
             grade: Tier07
@@ -6054,16 +6077,16 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '99.87'
+            grade: Tier02
+            award: SingleDigitW2
+            date: '2026-12-05 16:35:28'
           - player: BMM
             percentage: '99.74'
             grade: Tier02
             award: FullComboW2
             date: '2011-06-15 20:54:41'
-          - player: Elipsis
-            percentage: '99.68'
-            grade: Tier02
-            award: FullComboW2
-            date: '2013-04-22 18:00:36'
           - player: CRIP
             percentage: '98.47'
             grade: Tier03
@@ -7280,10 +7303,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '99.07'
+            percentage: '99.63'
             grade: Tier02
-            award: OneW3
-            date: '2026-10-25 13:48:43'
+            award: SingleDigitW2
+            date: '2026-12-05 16:12:58'
           - player: BMM
             percentage: '98.83'
             grade: Tier03
@@ -8848,6 +8871,11 @@
             grade: Tier07
             award: null
             date: '2012-11-20 20:09:52'
+          - player: Ennui
+            percentage: '83.83'
+            grade: Tier09
+            award: null
+            date: '2026-12-05 16:20:31'
           - player: JILL
             percentage: '78.29'
             grade: Tier11
@@ -9155,6 +9183,11 @@
         Easy (Single):
           type: single
           entries:
+          - player: Ennui
+            percentage: '97.83'
+            grade: Tier04
+            award: SingleDigitW2
+            date: '2026-12-05 14:35:53'
           - player: LONE
             percentage: '97.35'
             grade: Tier04
@@ -9175,6 +9208,11 @@
             grade: Tier09
             award: FullComboW3
             date: '2011-02-18 22:34:09'
+          - player: DLAU
+            percentage: '80.00'
+            grade: Tier10
+            award: null
+            date: '2026-12-05 14:35:53'
         Medium (Single):
           type: single
           entries:
@@ -10200,10 +10238,19 @@
             date: '2011-08-11 18:27:28'
     - song_title: LOOK TO THE SKY
       difficulties_single:
+      - Easy
       - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Easy (Single):
+          type: single
+          entries:
+          - player: DLAU
+            percentage: '77.12'
+            grade: Tier11
+            award: null
+            date: '2026-12-05 14:51:54'
         Medium (Single):
           type: single
           entries:
@@ -10580,6 +10627,11 @@
             grade: Tier13
             award: null
             date: '2017-05-28 10:13:06'
+          - player: DLAU
+            percentage: '59.23'
+            grade: Tier16
+            award: null
+            date: '2026-12-05 14:53:58'
         Hard (Single):
           type: single
           entries:
@@ -11198,6 +11250,11 @@
             grade: Tier09
             award: null
             date: '2011-02-25 19:21:50'
+          - player: DLAU
+            percentage: '76.79'
+            grade: Tier11
+            award: null
+            date: '2026-12-05 14:56:28'
         Hard (Single):
           type: single
           entries:
@@ -11271,6 +11328,11 @@
         Medium (Single):
           type: single
           entries:
+          - player: DLAU
+            percentage: '91.38'
+            grade: Tier07
+            award: null
+            date: '2026-12-05 15:12:48'
           - player: JILL
             percentage: '86.96'
             grade: Tier08
@@ -11308,11 +11370,16 @@
             grade: Tier04
             award: FullComboW2
             date: '2011-01-16 18:28:35'
+          - player: Ennui
+            percentage: '94.23'
+            grade: Tier05
+            award: SingleDigitW3
+            date: '2026-12-05 14:38:00'
           - player: DLAU
-            percentage: '67.05'
-            grade: Tier14
+            percentage: '68.23'
+            grade: Tier13
             award: null
-            date: '2026-10-29 19:06:07'
+            date: '2026-12-05 14:38:00'
         Hard (Single):
           type: single
           entries:
@@ -11404,6 +11471,16 @@
         Easy (Single):
           type: single
           entries:
+          - player: Ennui
+            percentage: '96.15'
+            grade: Tier04
+            award: null
+            date: '2026-12-05 14:40:11'
+          - player: DLAU
+            percentage: '87.25'
+            grade: Tier08
+            award: null
+            date: '2026-12-05 14:40:11'
           - player: MMM
             percentage: '82.64'
             grade: Tier10
@@ -11997,9 +12074,18 @@
             date: '2013-01-07 19:52:52'
     - song_title: CANDY (VOCAL)
       difficulties_single:
+      - Easy
       - Hard
       difficulties_double: []
       leaderboards:
+        Easy (Single):
+          type: single
+          entries:
+          - player: DLAU
+            percentage: '72.21'
+            grade: Tier12
+            award: null
+            date: '2026-12-05 15:10:48'
         Hard (Single):
           type: single
           entries:
@@ -12551,10 +12637,10 @@
             award: null
             date: '2011-02-12 22:21:39'
           - player: DLAU
-            percentage: '47.38'
-            grade: Tier17
+            percentage: '68.53'
+            grade: Tier13
             award: null
-            date: '2026-10-25 13:57:12'
+            date: '2026-12-05 15:25:50'
         Hard (Single):
           type: single
           entries:
@@ -14252,10 +14338,19 @@
             date: '2013-11-05 05:17:49'
     - song_title: 321 STARS
       difficulties_single:
+      - Easy
       - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Easy (Single):
+          type: single
+          entries:
+          - player: DLAU
+            percentage: '82.25'
+            grade: Tier10
+            award: null
+            date: '2026-12-05 15:41:50'
         Medium (Single):
           type: single
           entries:
@@ -14683,6 +14778,11 @@
             grade: Tier08
             award: FullComboW3
             date: '2011-02-08 20:11:29'
+          - player: DLAU
+            percentage: '82.29'
+            grade: Tier10
+            award: null
+            date: '2026-12-05 15:44:01'
         Medium (Single):
           type: single
           entries:
@@ -22360,11 +22460,21 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '98.26'
+            grade: Tier03
+            award: FullComboW2
+            date: '2026-12-05 15:19:32'
           - player: LONE
             percentage: '94.93'
             grade: Tier05
             award: FullComboW3
             date: '2012-07-15 17:54:59'
+          - player: Ennui
+            percentage: '94.33'
+            grade: Tier05
+            award: null
+            date: '2026-12-05 15:19:32'
           - player: JILL
             percentage: '79.93'
             grade: Tier11
@@ -22972,6 +23082,16 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '94.63'
+            grade: Tier05
+            award: FullComboW3
+            date: '2026-12-05 15:16:07'
+          - player: Ennui
+            percentage: '92.14'
+            grade: Tier06
+            award: null
+            date: '2026-12-05 15:16:07'
           - player: LONE
             percentage: '87.51'
             grade: Tier08
@@ -23274,6 +23394,16 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '95.89'
+            grade: Tier05
+            award: SingleDigitW3
+            date: '2026-12-05 15:01:41'
+          - player: Ennui
+            percentage: '83.15'
+            grade: Tier09
+            award: null
+            date: '2026-12-05 15:01:41'
           - player: LONE
             percentage: '77.73'
             grade: Tier11
@@ -23287,6 +23417,16 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '96.33'
+            grade: Tier04
+            award: SingleDigitW3
+            date: '2026-12-05 14:59:31'
+          - player: Ennui
+            percentage: '92.22'
+            grade: Tier06
+            award: null
+            date: '2026-12-05 14:59:31'
           - player: LONE
             percentage: '86.28'
             grade: Tier08
@@ -24583,6 +24723,11 @@
             grade: Tier02
             award: FullComboW3
             date: '2012-01-22 17:10:18'
+          - player: Ennui
+            percentage: '96.68'
+            grade: Tier04
+            award: null
+            date: '2026-12-05 14:43:43'
           - player: LONE
             percentage: '94.72'
             grade: Tier05
@@ -25774,6 +25919,16 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '96.91'
+            grade: Tier04
+            award: OneW3
+            date: '2026-12-05 14:46:14'
+          - player: Ennui
+            percentage: '90.93'
+            grade: Tier07
+            award: null
+            date: '2026-12-05 14:46:14'
           - player: LONE
             percentage: '86.04'
             grade: Tier08
@@ -25891,6 +26046,11 @@
         Hard (Single):
           type: single
           entries:
+          - player: Ennui
+            percentage: '81.69'
+            grade: Tier10
+            award: null
+            date: '2026-12-05 14:48:50'
           - player: LONE
             percentage: '65.90'
             grade: Tier14
@@ -25946,6 +26106,16 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '98.93'
+            grade: Tier03
+            award: FullComboW2
+            date: '2026-12-05 15:05:18'
+          - player: Ennui
+            percentage: '96.27'
+            grade: Tier04
+            award: SingleDigitW3
+            date: '2026-12-05 15:05:18'
           - player: LONE
             percentage: '93.96'
             grade: Tier06
@@ -27213,6 +27383,11 @@
         Medium (Single):
           type: single
           entries:
+          - player: DLAU
+            percentage: '64.47'
+            grade: Tier14
+            award: null
+            date: '2026-12-05 16:01:12'
           - player: BDDD
             percentage: '53.41'
             grade: Tier17
@@ -27624,6 +27799,11 @@
             grade: Tier11
             award: null
             date: '2011-01-30 23:02:22'
+          - player: DLAU
+            percentage: '74.65'
+            grade: Tier12
+            award: null
+            date: '2026-12-05 16:04:20'
         Hard (Single):
           type: single
           entries:
@@ -27895,10 +28075,19 @@
             date: '2013-11-29 03:09:27'
     - song_title: Hand of Time
       difficulties_single:
+      - Medium
       - Hard
       - Challenge
       difficulties_double: []
       leaderboards:
+        Medium (Single):
+          type: single
+          entries:
+          - player: DLAU
+            percentage: '59.56'
+            grade: Tier16
+            award: null
+            date: '2026-12-05 16:06:37'
         Hard (Single):
           type: single
           entries:
@@ -29392,6 +29581,11 @@
             grade: Tier09
             award: null
             date: '2020-04-11 10:23:17'
+          - player: Ennui
+            percentage: '71.62'
+            grade: Tier13
+            award: null
+            date: '2026-12-05 15:54:19'
     - song_title: Tell
       difficulties_single:
       - Medium
@@ -29848,16 +30042,16 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '98.46'
+            grade: Tier03
+            award: FullComboW2
+            date: '2026-12-05 15:57:29'
           - player: MLS
             percentage: '96.70'
             grade: Tier04
             award: FullComboW3
             date: '2013-12-22 07:49:19'
-          - player: Elipsis
-            percentage: '96.65'
-            grade: Tier04
-            award: FullComboW3
-            date: '2011-08-22 18:41:26'
           - player: BMM
             percentage: '96.15'
             grade: Tier04
@@ -29878,6 +30072,11 @@
             grade: Tier07
             award: FullComboW3
             date: '2013-04-26 17:56:44'
+          - player: Ennui
+            percentage: '89.01'
+            grade: Tier07
+            award: null
+            date: '2026-12-05 15:57:29'
           - player: JILL
             percentage: '83.74'
             grade: Tier09
@@ -34601,6 +34800,11 @@
         Hard (Single):
           type: single
           entries:
+          - player: Ennui
+            percentage: '94.54'
+            grade: Tier05
+            award: FullComboW3
+            date: '2026-12-05 16:43:28'
           - player: LONE
             percentage: '81.25'
             grade: Tier10
@@ -36772,6 +36976,19 @@
             grade: Tier11
             award: null
             date: '2026-12-02 20:44:21'
+    - song_title: EternuS
+      difficulties_single:
+      - Easy
+      difficulties_double: []
+      leaderboards:
+        Easy (Single):
+          type: single
+          entries:
+          - player: DLAU
+            percentage: '85.39'
+            grade: Tier09
+            award: null
+            date: '2026-12-05 16:33:03'
     - song_title: Gargoyle (Original Mix)
       difficulties_single:
       - Hard
@@ -36798,6 +37015,19 @@
             grade: Tier08
             award: null
             date: '2026-10-29 20:32:59'
+    - song_title: July (O-Cho 8bit Remix)
+      difficulties_single:
+      - Easy
+      difficulties_double: []
+      leaderboards:
+        Easy (Single):
+          type: single
+          entries:
+          - player: DLAU
+            percentage: '70.29'
+            grade: Tier13
+            award: null
+            date: '2026-12-05 16:50:18'
     - song_title: Lady Bug
       difficulties_single:
       - Easy
@@ -36938,6 +37168,19 @@
             grade: Tier12
             award: null
             date: '2026-11-04 21:31:02'
+    - song_title: Wish
+      difficulties_single:
+      - Challenge
+      difficulties_double: []
+      leaderboards:
+        Challenge (Single):
+          type: single
+          entries:
+          - player: Elipsis
+            percentage: '91.64'
+            grade: Tier07
+            award: null
+            date: '2026-12-05 15:22:34'
 - section_name: Other
   folders:
   - folder_name: Maurice
@@ -36977,10 +37220,10 @@
           type: single
           entries:
           - player: Ennui
-            percentage: '85.70'
-            grade: Tier09
+            percentage: '89.53'
+            grade: Tier07
             award: null
-            date: '2026-11-04 19:29:49'
+            date: '2026-12-05 16:23:27'
           - player: MLS
             percentage: '82.53'
             grade: Tier10

@@ -16069,6 +16069,11 @@
         Beginner (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '100.00'
+            grade: Tier01
+            award: FullComboW1
+            date: '2026-12-07 21:48:11'
           - player: DLAU
             percentage: '51.64'
             grade: Tier17
@@ -16077,6 +16082,11 @@
         Easy (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '100.00'
+            grade: Tier01
+            award: FullComboW1
+            date: '2026-12-07 21:52:37'
           - player: LONE
             percentage: '95.89'
             grade: Tier05

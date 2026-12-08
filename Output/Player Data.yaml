@@ -1,9 +1,29 @@
 - player_name: Elipsis
   initials:
   - '...'
-  total_scores: 953
-  top_scores: 888
+  total_scores: 955
+  top_scores: 890
   song_scores:
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 8th Mix
+    song: Kind Lady
+    difficulty: Beginner
+    type: single
+    percentage: '100.00'
+    grade: Tier01
+    award: FullComboW1
+    date: '2026-12-07 21:48:11'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 8th Mix
+    song: Kind Lady
+    difficulty: Easy
+    type: single
+    percentage: '100.00'
+    grade: Tier01
+    award: FullComboW1
+    date: '2026-12-07 21:52:37'
+    position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Kind Lady
@@ -9659,7 +9679,7 @@
   initials:
   - LONE
   total_scores: 1324
-  top_scores: 490
+  top_scores: 489
   song_scores:
   - section: In The Groove
     folder: In The Groove 2
@@ -10030,7 +10050,7 @@
     grade: Tier05
     award: FullComboW3
     date: '2013-03-27 09:25:40'
-    position: 1
+    position: 2
   - section: In The Groove
     folder: In The Groove 2
     song: Birdie
@@ -29157,7 +29177,7 @@
     grade: Tier13
     award: null
     date: '2011-02-08 19:55:44'
-    position: 4
+    position: 5
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: Blind Justice ~Torn souls Hurt Faiths~
@@ -32684,7 +32704,7 @@
     grade: Tier09
     award: null
     date: '2011-01-10 22:45:24'
-    position: 2
+    position: 3
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 5th Mix
     song: ecstasy
@@ -45806,7 +45826,7 @@
   initials:
   - DLAU
   total_scores: 42
-  top_scores: 24
+  top_scores: 23
   song_scores:
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 6th Mix
@@ -46227,7 +46247,7 @@
     grade: Tier17
     award: null
     date: '2026-10-25 13:12:17'
-    position: 1
+    position: 2
   course_scores: []
 - player_name: BDDD
   initials:
@@ -48624,7 +48644,7 @@
     grade: Tier13
     award: null
     date: '2026-11-04 21:01:15'
-    position: 5
+    position: 6
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Your Rain(RAGE MIX)
@@ -49317,7 +49337,7 @@
     grade: Tier12
     award: null
     date: '2026-11-04 21:01:15'
-    position: 3
+    position: 4
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: IN THE NAVY '99 (XXL Disaster Remix)

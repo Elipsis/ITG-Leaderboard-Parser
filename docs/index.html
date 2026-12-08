@@ -13,7 +13,7 @@
     <header>
         <h1>Mordhaus Machine Leaderboard</h1>
         <p class="text-muted">High Score Database & Player Profiles</p>
-        <p class="text-muted">Last Updated 2026-12-07 @ 21:55</p>
+        <p class="text-muted">Last Updated 2026-12-08 @ 12:41</p>
     </header>
     <div class="controls">
         <button id="btn-songs" class="tab-btn active" onclick="switchView('songs')">Song Leaderboards</button>
@@ -142010,9 +142010,9 @@
             </div>
         </div>
         <div class="statistics-controls" role="group" aria-label="Player record type">
-            <button type="button" class="active" data-profile-entity="songs" onclick="showProfileEntity('songs')">Song Scores</button>
+            <button type="button" class="active" data-profile-entity="completion" onclick="showProfileEntity('completion')">Song Completion</button>
+            <button type="button" data-profile-entity="songs" onclick="showProfileEntity('songs')">Song Scores</button>
             <button type="button" data-profile-entity="courses" onclick="showProfileEntity('courses')">Course Scores</button>
-            <button type="button" data-profile-entity="completion" onclick="showProfileEntity('completion')">Song Completion</button>
         </div>
         <div class="player-profile-breakdowns" id="playerProfileBreakdowns">
             <section>
@@ -142076,6 +142076,9 @@
 <script>
     const playerProfileData = JSON.parse(document.getElementById('player-profile-data').textContent);
     const playerProfiles = playerProfileData.profiles;
+    const playerProfileIdsByHashName = new Map(
+        playerProfiles.map((profile, playerId) => [encodeURIComponent(profile.player_name), playerId])
+    );
     const playerProfileScoreLimit = playerProfileData.score_limit;
     const playerSongCatalog = playerProfileData.song_catalog;
     const leaderboardTargets = new Map();
@@ -142087,7 +142090,7 @@
     let profileReturnView = 'songs';
     let currentPlayerProfile = null;
     let currentPlayerProfileId = null;
-    let currentProfileEntity = 'songs';
+    let currentProfileEntity = 'completion';
     let currentProfileScoreView = 'latest';
     let currentProfileScoreScope = 'all';
     let currentProfileFilters = {difficulty: null, group: null};
@@ -142159,7 +142162,7 @@
         }
     });
 
-    function openPlayerProfile(playerId, updateUrl = true, entity = 'songs') {
+    function openPlayerProfile(playerId, updateUrl = true, entity = 'completion') {
         const profile = playerProfiles[Number(playerId)];
         if (!profile) return;
 
@@ -142169,7 +142172,7 @@
         document.getElementById('playerProfileName').textContent = profile.player_name;
         document.getElementById('playerProfileInitials').textContent = profile.initials.join(', ');
         document.getElementById('completionSearch').value = '';
-        currentProfileEntity = ['songs', 'courses', 'completion'].includes(entity) ? entity : 'songs';
+        currentProfileEntity = ['songs', 'courses', 'completion'].includes(entity) ? entity : 'completion';
         currentProfileScoreView = 'latest';
         currentProfileScoreScope = 'all';
         currentCompletionStyle = 'single';
@@ -142177,7 +142180,7 @@
         switchView('player-profile');
         if (currentProfileEntity === 'completion') renderProfileCompletion();
         else renderProfileScores();
-        if (updateUrl) updateShareableHash(`#player-${Number(playerId)}-${currentProfileEntity}`);
+        if (updateUrl) updateShareableHash(`#${encodeURIComponent(profile.player_name)}-${currentProfileEntity}`);
     }
 
     function showProfileEntity(entity) {
@@ -142187,7 +142190,7 @@
         if (entity === 'completion') renderProfileCompletion();
         else renderProfileScores();
         if (currentPlayerProfileId !== null) {
-            updateShareableHash(`#player-${currentPlayerProfileId}-${entity}`);
+            updateShareableHash(`#${encodeURIComponent(currentPlayerProfile.player_name)}-${entity}`);
         }
     }
 
@@ -142624,9 +142627,10 @@
 
     function restoreLocationFromHash() {
         const hash = window.location.hash.slice(1);
-        if (hash.startsWith('player-')) {
-            const playerMatch = /^player-(\d+)(?:-(songs|courses|completion))?$/.exec(hash);
-            if (playerMatch) openPlayerProfile(playerMatch[1], false, playerMatch[2] ?? 'songs');
+        const playerMatch = /^(.*)-(songs|courses|completion)$/.exec(hash);
+        if (playerMatch) {
+            const playerId = playerProfileIdsByHashName.get(playerMatch[1]);
+            if (playerId !== undefined) openPlayerProfile(playerId, false, playerMatch[2]);
             return;
         }
         if (hash.startsWith('drawer-')) openLeaderboard(hash, false);

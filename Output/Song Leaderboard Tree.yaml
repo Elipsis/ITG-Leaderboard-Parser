@@ -6087,10 +6087,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '99.87'
-            grade: Tier02
-            award: SingleDigitW2
-            date: '2026-12-05 16:35:28'
+            percentage: '100.00'
+            grade: Tier01
+            award: FullComboW1
+            date: '2026-12-07 21:14:29'
           - player: BMM
             percentage: '99.74'
             grade: Tier02

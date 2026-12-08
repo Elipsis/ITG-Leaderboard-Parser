@@ -64,6 +64,16 @@
     award: FullComboW1
     date: '2026-12-07 20:29:42'
     position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 4th Mix
+    song: KICK THE CAN
+    difficulty: Hard
+    type: single
+    percentage: '100.00'
+    grade: Tier01
+    award: FullComboW1
+    date: '2026-12-07 21:14:29'
+    position: 1
   - section: In The Groove
     folder: In The Groove
     song: Hardcore of the North
@@ -73,16 +83,6 @@
     grade: Tier01
     award: FullComboW1
     date: '2026-10-25 18:05:13'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 4th Mix
-    song: KICK THE CAN
-    difficulty: Hard
-    type: single
-    percentage: '99.87'
-    grade: Tier02
-    award: SingleDigitW2
-    date: '2026-12-05 16:35:28'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
@@ -37618,8 +37618,8 @@
     position: 5
 - player_name: MLS
   initials:
-  - MLS
   - MONT
+  - MLS
   total_scores: 165
   top_scores: 44
   song_scores:
@@ -51395,8 +51395,8 @@
   course_scores: []
 - player_name: Sidhe
   initials:
-  - RAIN
   - SNOW
+  - RAIN
   total_scores: 10
   top_scores: 0
   song_scores:

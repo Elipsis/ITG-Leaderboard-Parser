@@ -29918,11 +29918,25 @@
             date: '2011-08-22 18:48:56'
     - song_title: Utopia
       difficulties_single:
+      - Easy
       - Medium
       - Hard
       - Challenge
       difficulties_double: []
       leaderboards:
+        Easy (Single):
+          type: single
+          entries:
+          - player: Ennui
+            percentage: '42.48'
+            grade: Tier17
+            award: null
+            date: '2026-12-05 17:06:16'
+          - player: Elipsis
+            percentage: '40.17'
+            grade: Tier17
+            award: 80PercentW3
+            date: '2026-12-05 17:06:16'
         Medium (Single):
           type: single
           entries:

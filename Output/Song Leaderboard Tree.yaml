@@ -6070,10 +6070,19 @@
             date: '2011-10-15 17:42:20'
     - song_title: KICK THE CAN
       difficulties_single:
+      - Easy
       - Hard
       difficulties_double:
       - Hard
       leaderboards:
+        Easy (Single):
+          type: single
+          entries:
+          - player: Elipsis
+            percentage: '100.00'
+            grade: Tier01
+            award: FullComboW1
+            date: '2026-12-07 20:29:42'
         Hard (Single):
           type: single
           entries:

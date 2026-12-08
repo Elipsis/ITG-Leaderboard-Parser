@@ -1,8 +1,8 @@
 - player_name: Elipsis
   initials:
   - '...'
-  total_scores: 952
-  top_scores: 887
+  total_scores: 953
+  top_scores: 888
   song_scores:
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
@@ -53,6 +53,16 @@
     grade: Tier01
     award: FullComboW1
     date: '2011-05-18 23:44:30'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 4th Mix
+    song: KICK THE CAN
+    difficulty: Easy
+    type: single
+    percentage: '100.00'
+    grade: Tier01
+    award: FullComboW1
+    date: '2026-12-07 20:29:42'
     position: 1
   - section: In The Groove
     folder: In The Groove
@@ -37608,8 +37618,8 @@
     position: 5
 - player_name: MLS
   initials:
-  - MONT
   - MLS
+  - MONT
   total_scores: 165
   top_scores: 44
   song_scores:
@@ -51385,8 +51395,8 @@
   course_scores: []
 - player_name: Sidhe
   initials:
-  - SNOW
   - RAIN
+  - SNOW
   total_scores: 10
   top_scores: 0
   song_scores:

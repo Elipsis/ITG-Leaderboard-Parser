@@ -2733,6 +2733,11 @@
         Challenge (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '98.50'
+            grade: Tier03
+            award: FullComboW2
+            date: '2026-12-09 21:11:16'
           - player: LONE
             percentage: '84.67'
             grade: Tier09
@@ -27720,13 +27725,13 @@
         Beginner (Single):
           type: single
           entries:
+          - player: Nynaeve
+            percentage: '67.38'
+            grade: Tier14
+            award: null
+            date: '2026-12-09 20:41:45'
           - player: TaiFighter
             percentage: '44.61'
-            grade: Tier17
-            award: null
-            date: '2026-11-04 21:09:29'
-          - player: Nynaeve
-            percentage: '21.53'
             grade: Tier17
             award: null
             date: '2026-11-04 21:09:29'
@@ -28061,10 +28066,10 @@
           type: single
           entries:
           - player: Nynaeve
-            percentage: '11.14'
-            grade: Tier17
+            percentage: '74.09'
+            grade: Tier12
             award: null
-            date: '2026-12-09 19:46:57'
+            date: '2026-12-09 20:44:25'
         Hard (Single):
           type: single
           entries:
@@ -30074,10 +30079,10 @@
           type: single
           entries:
           - player: Nynaeve
-            percentage: '40.33'
-            grade: Tier17
+            percentage: '71.52'
+            grade: Tier13
             award: null
-            date: '2026-12-09 19:24:38'
+            date: '2026-12-09 20:47:35'
         Easy (Single):
           type: single
           entries:

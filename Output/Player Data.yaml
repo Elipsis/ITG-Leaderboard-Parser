@@ -1,8 +1,8 @@
 - player_name: Elipsis
   initials:
   - '...'
-  total_scores: 957
-  top_scores: 892
+  total_scores: 958
+  top_scores: 893
   song_scores:
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
@@ -1843,6 +1843,16 @@
     grade: Tier03
     award: FullComboW2
     date: '2011-02-02 20:22:40'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: love
+    difficulty: Challenge
+    type: single
+    percentage: '98.50'
+    grade: Tier03
+    award: FullComboW2
+    date: '2026-12-09 21:11:16'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 9th Mix
@@ -9699,7 +9709,7 @@
   initials:
   - LONE
   total_scores: 1324
-  top_scores: 489
+  top_scores: 488
   song_scores:
   - section: In The Groove
     folder: In The Groove 2
@@ -15460,7 +15470,7 @@
     grade: Tier09
     award: null
     date: '2011-08-11 18:55:08'
-    position: 1
+    position: 2
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution Ultramixes
     song: Castles In The Sky
@@ -37658,8 +37668,8 @@
     position: 5
 - player_name: MLS
   initials:
-  - MLS
   - MONT
+  - MLS
   total_scores: 165
   top_scores: 44
   song_scores:
@@ -47861,6 +47871,83 @@
     date: '2018-05-12 17:21:47'
     position: 1
   course_scores: []
+- player_name: Nynaeve
+  initials:
+  - JENY
+  total_scores: 7
+  top_scores: 5
+  song_scores:
+  - section: In The Groove
+    folder: In The Groove
+    song: Torn
+    difficulty: Beginner
+    type: single
+    percentage: '78.18'
+    grade: Tier11
+    award: FullComboW3
+    date: '2026-12-09 20:25:05'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Flying High
+    difficulty: Beginner
+    type: single
+    percentage: '74.09'
+    grade: Tier12
+    award: null
+    date: '2026-12-09 20:44:25'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Let My Love Go Blind
+    difficulty: Beginner
+    type: single
+    percentage: '73.88'
+    grade: Tier12
+    award: null
+    date: '2026-12-09 19:50:38'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Walking on Fire
+    difficulty: Beginner
+    type: single
+    percentage: '71.52'
+    grade: Tier13
+    award: null
+    date: '2026-12-09 20:47:35'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Don't Promise Me
+    difficulty: Beginner
+    type: single
+    percentage: '67.38'
+    grade: Tier14
+    award: null
+    date: '2026-12-09 20:41:45'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: The Beginning
+    difficulty: Beginner
+    type: single
+    percentage: '65.48'
+    grade: Tier14
+    award: null
+    date: '2026-12-09 20:01:44'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 9th Mix
+    song: DOESN'T REALLY MATTER
+    difficulty: Easy
+    type: single
+    percentage: '34.32'
+    grade: Tier17
+    award: null
+    date: '2026-11-04 21:51:02'
+    position: 2
+  course_scores: []
 - player_name: LWS
   initials:
   - LWS
@@ -48676,83 +48763,6 @@
     date: '2026-11-04 22:07:20'
     position: 1
   course_scores: []
-- player_name: Nynaeve
-  initials:
-  - JENY
-  total_scores: 7
-  top_scores: 4
-  song_scores:
-  - section: In The Groove
-    folder: In The Groove
-    song: Torn
-    difficulty: Beginner
-    type: single
-    percentage: '78.18'
-    grade: Tier11
-    award: FullComboW3
-    date: '2026-12-09 20:25:05'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Let My Love Go Blind
-    difficulty: Beginner
-    type: single
-    percentage: '73.88'
-    grade: Tier12
-    award: null
-    date: '2026-12-09 19:50:38'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: The Beginning
-    difficulty: Beginner
-    type: single
-    percentage: '65.48'
-    grade: Tier14
-    award: null
-    date: '2026-12-09 20:01:44'
-    position: 2
-  - section: In The Groove
-    folder: In The Groove
-    song: Walking on Fire
-    difficulty: Beginner
-    type: single
-    percentage: '40.33'
-    grade: Tier17
-    award: null
-    date: '2026-12-09 19:24:38'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 9th Mix
-    song: DOESN'T REALLY MATTER
-    difficulty: Easy
-    type: single
-    percentage: '34.32'
-    grade: Tier17
-    award: null
-    date: '2026-11-04 21:51:02'
-    position: 2
-  - section: In The Groove
-    folder: In The Groove
-    song: Don't Promise Me
-    difficulty: Beginner
-    type: single
-    percentage: '21.53'
-    grade: Tier17
-    award: null
-    date: '2026-11-04 21:09:29'
-    position: 2
-  - section: In The Groove
-    folder: In The Groove
-    song: Flying High
-    difficulty: Beginner
-    type: single
-    percentage: '11.14'
-    grade: Tier17
-    award: null
-    date: '2026-12-09 19:46:57'
-    position: 1
-  course_scores: []
 - player_name: CLC
   initials:
   - CLC
@@ -48879,43 +48889,6 @@
     award: null
     date: '2011-01-08 19:32:32'
     position: 3
-  course_scores: []
-- player_name: TaiFighter
-  initials:
-  - TAI
-  total_scores: 3
-  top_scores: 3
-  song_scores:
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 9th Mix
-    song: GIRL IN A DAYDREAM
-    difficulty: Easy
-    type: single
-    percentage: '75.91'
-    grade: Tier12
-    award: null
-    date: '2026-11-04 21:53:18'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Don't Promise Me
-    difficulty: Beginner
-    type: single
-    percentage: '44.61'
-    grade: Tier17
-    award: null
-    date: '2026-11-04 21:09:29'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 9th Mix
-    song: DOESN'T REALLY MATTER
-    difficulty: Easy
-    type: single
-    percentage: '37.61'
-    grade: Tier17
-    award: null
-    date: '2026-11-04 21:51:02'
-    position: 1
   course_scores: []
 - player_name: NMC
   initials:
@@ -49300,6 +49273,43 @@
     grade: Tier15
     award: null
     date: Unknown Date
+    position: 1
+  course_scores: []
+- player_name: TaiFighter
+  initials:
+  - TAI
+  total_scores: 3
+  top_scores: 2
+  song_scores:
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 9th Mix
+    song: GIRL IN A DAYDREAM
+    difficulty: Easy
+    type: single
+    percentage: '75.91'
+    grade: Tier12
+    award: null
+    date: '2026-11-04 21:53:18'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Don't Promise Me
+    difficulty: Beginner
+    type: single
+    percentage: '44.61'
+    grade: Tier17
+    award: null
+    date: '2026-11-04 21:09:29'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 9th Mix
+    song: DOESN'T REALLY MATTER
+    difficulty: Easy
+    type: single
+    percentage: '37.61'
+    grade: Tier17
+    award: null
+    date: '2026-11-04 21:51:02'
     position: 1
   course_scores: []
 - player_name: RVRS
@@ -51512,8 +51522,8 @@
   course_scores: []
 - player_name: Sidhe
   initials:
-  - RAIN
   - SNOW
+  - RAIN
   total_scores: 10
   top_scores: 0
   song_scores:

@@ -1,8 +1,8 @@
 - player_name: Elipsis
   initials:
   - '...'
-  total_scores: 955
-  top_scores: 890
+  total_scores: 957
+  top_scores: 892
   song_scores:
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
@@ -8024,6 +8024,16 @@
     award: null
     date: '2012-01-15 19:36:52'
     position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: The Beginning
+    difficulty: Beginner
+    type: single
+    percentage: '90.96'
+    grade: Tier07
+    award: null
+    date: '2026-12-09 19:40:55'
+    position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 9th Mix
     song: Konoko no nanatsu no oiwaini
@@ -8163,6 +8173,16 @@
     grade: Tier07
     award: null
     date: '2026-11-09 18:06:07'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Walking on Fire
+    difficulty: Easy
+    type: single
+    percentage: '90.05'
+    grade: Tier07
+    award: null
+    date: '2026-12-09 19:43:38'
     position: 1
   - section: In The Groove
     folder: In The Groove 3
@@ -37638,8 +37658,8 @@
     position: 5
 - player_name: MLS
   initials:
-  - MONT
   - MLS
+  - MONT
   total_scores: 165
   top_scores: 44
   song_scores:
@@ -48656,6 +48676,83 @@
     date: '2026-11-04 22:07:20'
     position: 1
   course_scores: []
+- player_name: Nynaeve
+  initials:
+  - JENY
+  total_scores: 7
+  top_scores: 4
+  song_scores:
+  - section: In The Groove
+    folder: In The Groove
+    song: Torn
+    difficulty: Beginner
+    type: single
+    percentage: '78.18'
+    grade: Tier11
+    award: FullComboW3
+    date: '2026-12-09 20:25:05'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Let My Love Go Blind
+    difficulty: Beginner
+    type: single
+    percentage: '73.88'
+    grade: Tier12
+    award: null
+    date: '2026-12-09 19:50:38'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: The Beginning
+    difficulty: Beginner
+    type: single
+    percentage: '65.48'
+    grade: Tier14
+    award: null
+    date: '2026-12-09 20:01:44'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove
+    song: Walking on Fire
+    difficulty: Beginner
+    type: single
+    percentage: '40.33'
+    grade: Tier17
+    award: null
+    date: '2026-12-09 19:24:38'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 9th Mix
+    song: DOESN'T REALLY MATTER
+    difficulty: Easy
+    type: single
+    percentage: '34.32'
+    grade: Tier17
+    award: null
+    date: '2026-11-04 21:51:02'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove
+    song: Don't Promise Me
+    difficulty: Beginner
+    type: single
+    percentage: '21.53'
+    grade: Tier17
+    award: null
+    date: '2026-11-04 21:09:29'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove
+    song: Flying High
+    difficulty: Beginner
+    type: single
+    percentage: '11.14'
+    grade: Tier17
+    award: null
+    date: '2026-12-09 19:46:57'
+    position: 1
+  course_scores: []
 - player_name: CLC
   initials:
   - CLC
@@ -51574,33 +51671,6 @@
     award: null
     date: '2025-11-26 13:49:13'
     position: 3
-  course_scores: []
-- player_name: Nynaeve
-  initials:
-  - JENY
-  total_scores: 2
-  top_scores: 0
-  song_scores:
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 9th Mix
-    song: DOESN'T REALLY MATTER
-    difficulty: Easy
-    type: single
-    percentage: '34.32'
-    grade: Tier17
-    award: null
-    date: '2026-11-04 21:51:02'
-    position: 2
-  - section: In The Groove
-    folder: In The Groove
-    song: Don't Promise Me
-    difficulty: Beginner
-    type: single
-    percentage: '21.53'
-    grade: Tier17
-    award: null
-    date: '2026-11-04 21:09:29'
-    position: 2
   course_scores: []
 - player_name: NATE
   initials:

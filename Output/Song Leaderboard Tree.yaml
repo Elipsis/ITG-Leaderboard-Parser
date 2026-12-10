@@ -28052,10 +28052,19 @@
             date: '2011-08-09 20:52:20'
     - song_title: Flying High
       difficulties_single:
+      - Beginner
       - Hard
       - Challenge
       difficulties_double: []
       leaderboards:
+        Beginner (Single):
+          type: single
+          entries:
+          - player: Nynaeve
+            percentage: '11.14'
+            grade: Tier17
+            award: null
+            date: '2026-12-09 19:46:57'
         Hard (Single):
           type: single
           entries:
@@ -28799,12 +28808,21 @@
             date: '2026-10-22 20:42:15'
     - song_title: Let My Love Go Blind
       difficulties_single:
+      - Beginner
       - Easy
       - Medium
       - Hard
       - Challenge
       difficulties_double: []
       leaderboards:
+        Beginner (Single):
+          type: single
+          entries:
+          - player: Nynaeve
+            percentage: '73.88'
+            grade: Tier12
+            award: null
+            date: '2026-12-09 19:50:38'
         Easy (Single):
           type: single
           entries:
@@ -29665,12 +29683,26 @@
             date: '2012-02-15 22:32:01'
     - song_title: The Beginning
       difficulties_single:
+      - Beginner
       - Easy
       - Medium
       - Hard
       - Challenge
       difficulties_double: []
       leaderboards:
+        Beginner (Single):
+          type: single
+          entries:
+          - player: Elipsis
+            percentage: '90.96'
+            grade: Tier07
+            award: null
+            date: '2026-12-09 19:40:55'
+          - player: Nynaeve
+            percentage: '65.48'
+            grade: Tier14
+            award: null
+            date: '2026-12-09 20:01:44'
         Easy (Single):
           type: single
           entries:
@@ -29804,9 +29836,18 @@
             date: '2011-02-02 21:42:42'
     - song_title: Torn
       difficulties_single:
+      - Beginner
       - Hard
       difficulties_double: []
       leaderboards:
+        Beginner (Single):
+          type: single
+          entries:
+          - player: Nynaeve
+            percentage: '78.18'
+            grade: Tier11
+            award: FullComboW3
+            date: '2026-12-09 20:25:05'
         Hard (Single):
           type: single
           entries:
@@ -30023,10 +30064,28 @@
             date: '2011-01-24 20:32:39'
     - song_title: Walking on Fire
       difficulties_single:
+      - Beginner
+      - Easy
       - Hard
       - Challenge
       difficulties_double: []
       leaderboards:
+        Beginner (Single):
+          type: single
+          entries:
+          - player: Nynaeve
+            percentage: '40.33'
+            grade: Tier17
+            award: null
+            date: '2026-12-09 19:24:38'
+        Easy (Single):
+          type: single
+          entries:
+          - player: Elipsis
+            percentage: '90.05'
+            grade: Tier07
+            award: null
+            date: '2026-12-09 19:43:38'
         Hard (Single):
           type: single
           entries:

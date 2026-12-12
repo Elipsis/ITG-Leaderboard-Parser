@@ -546,6 +546,9 @@ def associate_songs_to_folders(score_list, folder_list):
             matching_folder.add_song(Song(score.song))
             associations = associations + 1
 
+    for folder in folder_list:
+        folder.songs.sort(key=lambda song: song.name.casefold())
+
     return associations
 
 def associate_courses_to_packs(score_list, pack_list):

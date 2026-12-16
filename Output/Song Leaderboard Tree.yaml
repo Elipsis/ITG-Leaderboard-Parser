@@ -93,6 +93,11 @@
             grade: Tier05
             award: FullComboW3
             date: '2013-03-16 05:09:58'
+          - player: OWL
+            percentage: '83.56'
+            grade: Tier09
+            award: null
+            date: '2026-12-15 22:45:08'
           - player: MXI
             percentage: '82.16'
             grade: Tier10
@@ -1708,10 +1713,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '98.10'
+            percentage: '98.57'
             grade: Tier03
             award: FullComboW2
-            date: '2013-04-05 13:54:04'
+            date: '2026-12-15 23:59:03'
           - player: BMM
             percentage: '97.81'
             grade: Tier04
@@ -1737,6 +1742,11 @@
             grade: Tier11
             award: null
             date: Unknown Date
+          - player: OWL
+            percentage: '66.66'
+            grade: Tier14
+            award: null
+            date: '2026-12-15 23:59:03'
     - song_title: Into the world
       difficulties_single:
       - Hard
@@ -1932,10 +1942,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '97.96'
-            grade: Tier04
-            award: OneW3
-            date: '2026-11-09 17:48:55'
+            percentage: '98.07'
+            grade: Tier03
+            award: FullComboW2
+            date: '2026-12-15 18:20:46'
     - song_title: LUV TO ME (disco mix)
       difficulties_single:
       - Medium
@@ -4562,6 +4572,11 @@
             grade: Tier03
             award: OneW3
             date: '2026-10-25 13:36:30'
+          - player: Ennui
+            percentage: '94.56'
+            grade: Tier05
+            award: null
+            date: '2026-12-15 19:00:48'
           - player: LONE
             percentage: '74.72'
             grade: Tier12
@@ -5099,6 +5114,11 @@
             grade: Tier08
             award: FullComboW3
             date: '2011-10-14 23:58:19'
+          - player: GMcGregz
+            percentage: '79.20'
+            grade: Tier11
+            award: null
+            date: '2026-12-15 18:46:32'
           - player: JILL
             percentage: '77.53'
             grade: Tier11
@@ -5341,9 +5361,18 @@
             date: '2011-08-23 22:29:15'
     - song_title: cafe
       difficulties_single:
+      - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Medium (Single):
+          type: single
+          entries:
+          - player: BDDD
+            percentage: '70.99'
+            grade: Tier13
+            award: null
+            date: '2026-12-15 18:39:20'
         Hard (Single):
           type: single
           entries:
@@ -5369,10 +5398,19 @@
             date: '2011-09-19 20:14:57'
     - song_title: CAN'T STOP FALLIN' IN LOVE
       difficulties_single:
+      - Medium
       - Hard
       difficulties_double:
       - Hard
       leaderboards:
+        Medium (Single):
+          type: single
+          entries:
+          - player: BDDD
+            percentage: '67.91'
+            grade: Tier14
+            award: null
+            date: '2026-12-15 18:41:18'
         Hard (Single):
           type: single
           entries:
@@ -5422,10 +5460,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '95.54'
+            percentage: '95.77'
             grade: Tier05
-            award: FullComboW3
-            date: '2013-05-20 16:03:35'
+            award: SingleDigitW3
+            date: '2026-12-15 19:46:44'
           - player: BMM
             percentage: '95.00'
             grade: Tier05
@@ -5436,6 +5474,11 @@
             grade: Tier05
             award: null
             date: '2013-04-22 17:20:15'
+          - player: Ennui
+            percentage: '87.14'
+            grade: Tier08
+            award: null
+            date: '2026-12-15 19:46:44'
           - player: LONE
             percentage: '83.15'
             grade: Tier09
@@ -5499,9 +5542,27 @@
             date: '2011-09-23 20:20:17'
     - song_title: CONGA FEELING
       difficulties_single:
+      - Easy
+      - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Easy (Single):
+          type: single
+          entries:
+          - player: QLCL
+            percentage: '81.24'
+            grade: Tier10
+            award: FullComboW3
+            date: '2026-12-15 19:15:01'
+        Medium (Single):
+          type: single
+          entries:
+          - player: BDDD
+            percentage: '59.31'
+            grade: Tier16
+            award: null
+            date: '2026-12-15 19:15:01'
         Hard (Single):
           type: single
           entries:
@@ -5763,9 +5824,18 @@
             date: '2013-04-26 18:03:42'
     - song_title: EAT YOU UP
       difficulties_single:
+      - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Medium (Single):
+          type: single
+          entries:
+          - player: BDDD
+            percentage: '71.75'
+            grade: Tier13
+            award: null
+            date: '2026-12-15 18:43:17'
         Hard (Single):
           type: single
           entries:
@@ -6312,6 +6382,11 @@
             grade: Tier08
             award: null
             date: '2011-08-23 22:35:07'
+          - player: OWL
+            percentage: '88.11'
+            grade: Tier08
+            award: null
+            date: '2026-12-16 00:04:48'
           - player: JILL
             percentage: '77.83'
             grade: Tier11
@@ -7936,6 +8011,11 @@
             grade: Tier09
             award: null
             date: '2012-11-20 19:57:54'
+          - player: GMcGregz
+            percentage: '77.68'
+            grade: Tier11
+            award: null
+            date: '2026-12-15 22:57:33'
           - player: JILL
             percentage: '66.09'
             grade: Tier14
@@ -8593,6 +8673,11 @@
             grade: Tier15
             award: null
             date: '2018-05-12 19:23:28'
+          - player: AFN
+            percentage: '30.98'
+            grade: Tier17
+            award: null
+            date: '2026-12-15 23:42:44'
         Medium (Single):
           type: single
           entries:
@@ -8629,6 +8714,11 @@
             grade: Tier12
             award: null
             date: '2013-04-14 18:02:07'
+          - player: OWL
+            percentage: '59.80'
+            grade: Tier16
+            award: null
+            date: '2026-12-15 23:42:44'
     - song_title: NO LIMIT (RM Remix)
       difficulties_single:
       - Medium
@@ -8962,6 +9052,11 @@
             grade: Tier13
             award: null
             date: '2012-11-07 21:49:32'
+          - player: OWL
+            percentage: '63.12'
+            grade: Tier15
+            award: null
+            date: '2026-12-15 23:46:51'
     - song_title: STILL IN MY HEART
       difficulties_single:
       - Hard
@@ -9385,6 +9480,16 @@
             grade: Tier09
             award: null
             date: '2011-02-06 03:02:31'
+          - player: OWL
+            percentage: '26.70'
+            grade: Tier17
+            award: null
+            date: '2026-12-15 23:05:06'
+          - player: AFN
+            percentage: '5.36'
+            grade: Tier17
+            award: null
+            date: '2026-12-15 23:05:06'
         Medium (Single):
           type: single
           entries:
@@ -9460,6 +9565,11 @@
             grade: Tier12
             award: null
             date: '2011-03-27 19:26:46'
+          - player: BDDD
+            percentage: '59.39'
+            grade: Tier16
+            award: null
+            date: '2026-12-15 18:14:07'
         Hard (Single):
           type: single
           entries:
@@ -9478,6 +9588,11 @@
             grade: Tier07
             award: null
             date: '2013-05-18 19:43:07'
+          - player: Ennui
+            percentage: '88.69'
+            grade: Tier08
+            award: FullComboW3
+            date: '2026-12-15 18:14:07'
           - player: JILL
             percentage: '76.27'
             grade: Tier11
@@ -9485,10 +9600,19 @@
             date: '2013-01-07 20:09:15'
     - song_title: Do It Right
       difficulties_single:
+      - Beginner
       - Easy
       - Hard
       difficulties_double: []
       leaderboards:
+        Beginner (Single):
+          type: single
+          entries:
+          - player: ARTE
+            percentage: '20.65'
+            grade: Tier17
+            award: null
+            date: '2026-12-15 21:16:09'
         Easy (Single):
           type: single
           entries:
@@ -9696,6 +9820,11 @@
             grade: Tier05
             award: null
             date: '2013-05-18 19:51:02'
+          - player: Ennui
+            percentage: '92.41'
+            grade: Tier06
+            award: null
+            date: '2026-12-15 18:16:28'
           - player: JILL
             percentage: '81.06'
             grade: Tier10
@@ -9708,10 +9837,19 @@
             date: '2011-04-06 18:15:47'
     - song_title: FLASH IN THE NIGHT
       difficulties_single:
+      - Easy
       - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Easy (Single):
+          type: single
+          entries:
+          - player: QLCL
+            percentage: '84.67'
+            grade: Tier09
+            award: null
+            date: '2026-12-15 20:42:50'
         Medium (Single):
           type: single
           entries:
@@ -9720,6 +9858,11 @@
             grade: Tier09
             award: null
             date: '2011-05-16 17:10:38'
+          - player: BDDD
+            percentage: '79.79'
+            grade: Tier11
+            award: null
+            date: '2026-12-15 20:42:50'
         Hard (Single):
           type: single
           entries:
@@ -9851,6 +9994,11 @@
             grade: Tier06
             award: null
             date: '2020-01-02 14:47:50'
+          - player: GMcGregz
+            percentage: '71.84'
+            grade: Tier13
+            award: null
+            date: '2026-12-15 20:16:36'
         Hard (Double):
           type: double
           entries:
@@ -10201,6 +10349,16 @@
             grade: Tier09
             award: null
             date: '2011-02-06 02:48:49'
+          - player: QLCL
+            percentage: '78.62'
+            grade: Tier11
+            award: null
+            date: '2026-12-15 21:42:22'
+          - player: BDDD
+            percentage: '68.35'
+            grade: Tier13
+            award: null
+            date: '2026-12-15 21:42:22'
         Hard (Single):
           type: single
           entries:
@@ -10257,6 +10415,11 @@
             grade: Tier09
             award: null
             date: '2011-11-02 21:28:36'
+          - player: GMcGregz
+            percentage: '84.38'
+            grade: Tier09
+            award: null
+            date: '2026-12-15 21:57:36'
     - song_title: I'M IN THE MOOD FOR DANCING
       difficulties_single:
       - Easy
@@ -10279,6 +10442,11 @@
             grade: Tier03
             award: FullComboW3
             date: '2012-01-24 22:24:32'
+          - player: Ennui
+            percentage: '91.30'
+            grade: Tier07
+            award: null
+            date: '2026-12-15 18:18:34'
           - player: LONE
             percentage: '87.45'
             grade: Tier08
@@ -10385,9 +10553,18 @@
             date: '2011-08-22 20:36:45'
     - song_title: Let the beat hit em! (CLASSIC R&B STYLE)
       difficulties_single:
+      - Beginner
       - Hard
       difficulties_double: []
       leaderboards:
+        Beginner (Single):
+          type: single
+          entries:
+          - player: ARTE
+            percentage: '32.30'
+            grade: Tier17
+            award: null
+            date: '2026-12-15 22:27:59'
         Hard (Single):
           type: single
           entries:
@@ -10403,10 +10580,38 @@
             date: '2011-08-29 16:26:08'
     - song_title: LET'S GROOVE
       difficulties_single:
+      - Beginner
+      - Easy
       - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Beginner (Single):
+          type: single
+          entries:
+          - player: ARTE
+            percentage: '58.15'
+            grade: Tier16
+            award: null
+            date: '2026-12-15 22:30:06'
+        Easy (Single):
+          type: single
+          entries:
+          - player: KEY
+            percentage: '57.14'
+            grade: Tier16
+            award: null
+            date: '2026-12-15 21:18:54'
+          - player: AFN
+            percentage: '32.76'
+            grade: Tier17
+            award: null
+            date: '2026-12-15 22:01:02'
+          - player: FOXY
+            percentage: '10.47'
+            grade: Tier17
+            award: null
+            date: '2026-12-15 22:01:02'
         Medium (Single):
           type: single
           entries:
@@ -11041,10 +11246,19 @@
             date: Unknown Date
     - song_title: Sandstorm
       difficulties_single:
+      - Easy
       - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Easy (Single):
+          type: single
+          entries:
+          - player: QLCL
+            percentage: '78.61'
+            grade: Tier11
+            award: null
+            date: '2026-12-15 20:44:55'
         Medium (Single):
           type: single
           entries:
@@ -11063,6 +11277,11 @@
             grade: Tier09
             award: null
             date: '2011-08-21 22:47:48'
+          - player: BDDD
+            percentage: '73.33'
+            grade: Tier12
+            award: null
+            date: '2026-12-15 20:44:55'
         Hard (Single):
           type: single
           entries:
@@ -11108,9 +11327,27 @@
             date: '2014-01-09 02:02:57'
     - song_title: Share My Love
       difficulties_single:
+      - Beginner
+      - Easy
       - Hard
       difficulties_double: []
       leaderboards:
+        Beginner (Single):
+          type: single
+          entries:
+          - player: ARTE
+            percentage: '15.77'
+            grade: Tier17
+            award: null
+            date: '2026-12-15 22:24:20'
+        Easy (Single):
+          type: single
+          entries:
+          - player: AFN
+            percentage: '9.67'
+            grade: Tier17
+            award: null
+            date: '2026-12-15 22:24:20'
         Hard (Single):
           type: single
           entries:
@@ -11189,6 +11426,7 @@
     - song_title: SOMEWHERE OVER THE RAINBOW
       difficulties_single:
       - Easy
+      - Medium
       - Hard
       difficulties_double: []
       leaderboards:
@@ -11210,6 +11448,19 @@
             grade: Tier13
             award: null
             date: '2017-05-03 14:37:55'
+        Medium (Single):
+          type: single
+          entries:
+          - player: QLCL
+            percentage: '81.68'
+            grade: Tier10
+            award: null
+            date: '2026-12-15 20:47:01'
+          - player: BDDD
+            percentage: '69.75'
+            grade: Tier13
+            award: null
+            date: '2026-12-15 20:47:01'
         Hard (Single):
           type: single
           entries:
@@ -11978,6 +12229,11 @@
             grade: Tier04
             award: FullComboW2
             date: '2013-08-12 14:54:03'
+          - player: Elipsis
+            percentage: '95.98'
+            grade: Tier05
+            award: SingleDigitW3
+            date: '2026-12-15 18:26:12'
           - player: LONE
             percentage: '84.24'
             grade: Tier09
@@ -13099,6 +13355,11 @@
             grade: Tier03
             award: FullComboW2
             date: '2011-02-16 18:45:24'
+          - player: GMcGregz
+            percentage: '85.98'
+            grade: Tier09
+            award: null
+            date: '2026-12-15 18:49:14'
           - player: JILL
             percentage: '82.76'
             grade: Tier10
@@ -13429,6 +13690,11 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '97.92'
+            grade: Tier04
+            award: FullComboW2
+            date: '2026-12-15 18:24:09'
           - player: JILL
             percentage: '73.07'
             grade: Tier12
@@ -14001,6 +14267,11 @@
             grade: Tier08
             award: null
             date: '2013-03-24 06:09:50'
+          - player: GMcGregz
+            percentage: '76.57'
+            grade: Tier11
+            award: null
+            date: '2026-12-15 19:24:35'
           - player: JILL
             percentage: '73.66'
             grade: Tier12
@@ -14034,6 +14305,11 @@
             grade: Tier05
             award: FullComboW3
             date: '2011-11-17 22:58:42'
+          - player: GMcGregz
+            percentage: '86.98'
+            grade: Tier08
+            award: null
+            date: '2026-12-15 18:51:13'
           - player: JILL
             percentage: '84.79'
             grade: Tier09
@@ -14487,6 +14763,11 @@
             grade: Tier05
             award: FullComboW3
             date: '2013-03-27 09:32:58'
+          - player: QLCL
+            percentage: '86.07'
+            grade: Tier08
+            award: null
+            date: '2026-12-15 19:54:55'
           - player: MXI
             percentage: '83.21'
             grade: Tier09
@@ -14500,6 +14781,11 @@
             grade: Tier10
             award: null
             date: '2011-01-25 22:26:35'
+          - player: BDDD
+            percentage: '68.95'
+            grade: Tier13
+            award: null
+            date: '2026-12-15 19:54:55'
           - player: JILL
             percentage: '63.13'
             grade: Tier15
@@ -14848,6 +15134,11 @@
         Easy (Single):
           type: single
           entries:
+          - player: QLCL
+            percentage: '70.98'
+            grade: Tier13
+            award: null
+            date: '2026-12-15 19:57:12'
           - player: M
             percentage: '47.46'
             grade: Tier17
@@ -14866,6 +15157,11 @@
             grade: Tier13
             award: null
             date: '2011-02-02 20:22:40'
+          - player: BDDD
+            percentage: '64.71'
+            grade: Tier14
+            award: null
+            date: '2026-12-15 19:57:12'
         Hard (Single):
           type: single
           entries:
@@ -15034,11 +15330,21 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '99.06'
+            grade: Tier02
+            award: FullComboW2
+            date: '2026-12-15 19:27:16'
           - player: LONE
             percentage: '94.84'
             grade: Tier05
             award: FullComboW3
             date: '2013-10-02 17:55:35'
+          - player: GMcGregz
+            percentage: '80.24'
+            grade: Tier10
+            award: null
+            date: '2026-12-15 19:27:16'
           - player: JILL
             percentage: '76.65'
             grade: Tier11
@@ -16263,6 +16569,11 @@
             grade: Tier13
             award: null
             date: '2026-11-04 21:01:15'
+          - player: KEY
+            percentage: '42.85'
+            grade: Tier17
+            award: null
+            date: '2026-12-15 21:52:00'
         Medium (Single):
           type: single
           entries:
@@ -16314,6 +16625,11 @@
             grade: Tier07
             award: FullComboW3
             date: Unknown Date
+          - player: GMcGregz
+            percentage: '87.58'
+            grade: Tier08
+            award: null
+            date: '2026-12-15 21:52:00'
           - player: MXI
             percentage: '81.44'
             grade: Tier10
@@ -16670,6 +16986,16 @@
             grade: Tier11
             award: null
             date: '2011-02-05 16:00:57'
+          - player: QLCL
+            percentage: '65.45'
+            grade: Tier14
+            award: null
+            date: '2026-12-15 19:59:34'
+          - player: BDDD
+            percentage: '58.09'
+            grade: Tier16
+            award: null
+            date: '2026-12-15 19:59:34'
         Hard (Single):
           type: single
           entries:
@@ -17959,10 +18285,19 @@
             date: '2011-09-24 19:24:52'
     - song_title: The legend of MAX
       difficulties_single:
+      - Easy
       - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Easy (Single):
+          type: single
+          entries:
+          - player: Elipsis
+            percentage: '40.45'
+            grade: Tier17
+            award: null
+            date: '2026-12-15 20:32:34'
         Medium (Single):
           type: single
           entries:
@@ -18639,6 +18974,11 @@
             grade: Tier04
             award: FullComboW3
             date: '2012-01-24 22:21:16'
+          - player: Ennui
+            percentage: '90.62'
+            grade: Tier07
+            award: FullComboW3
+            date: '2026-12-15 20:50:08'
           - player: LONE
             percentage: '89.08'
             grade: Tier07
@@ -18654,6 +18994,11 @@
             grade: Tier12
             award: null
             date: '2012-01-24 22:21:16'
+          - player: GMcGregz
+            percentage: '70.14'
+            grade: Tier13
+            award: null
+            date: '2026-12-15 20:50:08'
     - song_title: aa
       difficulties_single:
       - Easy
@@ -19606,11 +19951,21 @@
         Hard (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '98.65'
+            grade: Tier03
+            award: FullComboW2
+            date: '2026-12-15 20:39:29'
           - player: MLS
             percentage: '96.95'
             grade: Tier04
             award: null
             date: '2014-09-07 03:49:10'
+          - player: Ennui
+            percentage: '78.60'
+            grade: Tier11
+            award: null
+            date: '2026-12-15 20:39:29'
           - player: LONE
             percentage: '77.57'
             grade: Tier11
@@ -20358,10 +20713,19 @@
             date: '2011-02-09 21:23:43'
     - song_title: Morning Glory
       difficulties_single:
+      - Easy
       - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Easy (Single):
+          type: single
+          entries:
+          - player: QLCL
+            percentage: '79.41'
+            grade: Tier11
+            award: null
+            date: '2026-12-15 19:18:22'
         Medium (Single):
           type: single
           entries:
@@ -20370,6 +20734,11 @@
             grade: Tier08
             award: null
             date: '2011-07-04 16:48:12'
+          - player: BDDD
+            percentage: '72.76'
+            grade: Tier12
+            award: null
+            date: '2026-12-15 19:18:22'
         Hard (Single):
           type: single
           entries:
@@ -20388,16 +20757,21 @@
             grade: Tier09
             award: null
             date: Unknown Date
+          - player: GMcGregz
+            percentage: '77.82'
+            grade: Tier11
+            award: null
+            date: '2026-12-15 20:53:32'
           - player: MXI
             percentage: '76.21'
             grade: Tier11
             award: null
             date: '2012-11-20 18:17:42'
-          - player: GMcGregz
-            percentage: '63.73'
-            grade: Tier15
+          - player: Ennui
+            percentage: '75.03'
+            grade: Tier12
             award: null
-            date: Unknown Date
+            date: '2026-12-15 20:53:32'
     - song_title: MR.DABADA (Groove Wonder Remix)
       difficulties_single:
       - Hard
@@ -20460,6 +20834,11 @@
             grade: Tier13
             award: null
             date: '2011-02-23 18:14:32'
+          - player: QLCL
+            percentage: '69.03'
+            grade: Tier13
+            award: null
+            date: '2026-12-15 19:20:53'
         Hard (Single):
           type: single
           entries:
@@ -26551,6 +26930,11 @@
             grade: Tier12
             award: null
             date: '2011-11-03 21:39:16'
+          - player: Ennui
+            percentage: '69.53'
+            grade: Tier13
+            award: null
+            date: '2026-12-15 20:56:36'
     - song_title: THE STRONG JAEGER UFO! Remix
       difficulties_single:
       - Beginner
@@ -27194,6 +27578,11 @@
             grade: Tier08
             award: null
             date: '2013-09-23 18:25:27'
+          - player: OWL
+            percentage: '72.39'
+            grade: Tier12
+            award: null
+            date: '2026-12-16 00:02:04'
           - player: ZBRA
             percentage: '70.63'
             grade: Tier13
@@ -27299,6 +27688,11 @@
             grade: Tier12
             award: null
             date: '2011-01-08 20:53:50'
+          - player: OWL
+            percentage: '73.89'
+            grade: Tier12
+            award: null
+            date: '2026-12-15 22:51:20'
           - player: MXI
             percentage: '61.03'
             grade: Tier15
@@ -28009,6 +28403,16 @@
         Challenge (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '94.45'
+            grade: Tier05
+            award: FullComboW3
+            date: '2026-12-15 18:57:52'
+          - player: Ennui
+            percentage: '78.83'
+            grade: Tier11
+            award: null
+            date: '2026-12-15 18:57:52'
           - player: LONE
             percentage: '72.23'
             grade: Tier12
@@ -28759,6 +29163,11 @@
             grade: Tier11
             award: null
             date: '2014-10-01 06:49:26'
+          - player: OWL
+            percentage: '66.11'
+            grade: Tier14
+            award: null
+            date: '2026-12-15 23:08:39'
         Challenge (Single):
           type: single
           entries:
@@ -28978,6 +29387,16 @@
             grade: Tier09
             award: null
             date: '2012-02-20 21:30:55'
+          - player: GMcGregz
+            percentage: '80.58'
+            grade: Tier10
+            award: null
+            date: '2026-12-15 23:36:19'
+          - player: OWL
+            percentage: '57.44'
+            grade: Tier16
+            award: null
+            date: '2026-12-15 23:36:19'
     - song_title: My Favourite Game
       difficulties_single:
       - Hard
@@ -29086,6 +29505,16 @@
         Challenge (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '91.69'
+            grade: Tier07
+            award: null
+            date: '2026-12-15 18:54:28'
+          - player: Ennui
+            percentage: '73.30'
+            grade: Tier12
+            award: null
+            date: '2026-12-15 18:54:28'
           - player: LONE
             percentage: '61.80'
             grade: Tier15
@@ -29405,6 +29834,11 @@
             grade: Tier11
             award: null
             date: '2012-03-17 15:37:13'
+          - player: GMcGregz
+            percentage: '72.73'
+            grade: Tier12
+            award: null
+            date: '2026-12-15 23:39:13'
           - player: ZBRA
             percentage: '70.33'
             grade: Tier13
@@ -30990,11 +31424,21 @@
             grade: Tier11
             award: null
             date: '2012-11-07 22:10:45'
+          - player: OWL
+            percentage: '77.13'
+            grade: Tier11
+            award: null
+            date: '2026-12-15 23:33:35'
           - player: MXI
             percentage: '76.95'
             grade: Tier11
             award: null
             date: '2012-01-23 20:44:29'
+          - player: GMcGregz
+            percentage: '73.89'
+            grade: Tier12
+            award: null
+            date: '2026-12-15 23:33:35'
         Challenge (Single):
           type: single
           entries:
@@ -31132,6 +31576,11 @@
             grade: Tier15
             award: null
             date: '2018-05-12 17:24:49'
+          - player: AFN
+            percentage: '47.79'
+            grade: Tier17
+            award: null
+            date: '2026-12-15 20:07:48'
         Easy (Single):
           type: single
           entries:
@@ -33207,11 +33656,20 @@
             date: '2011-11-16 22:45:12'
     - song_title: Ride the Bass
       difficulties_single:
+      - Easy
       - Medium
       - Hard
       - Challenge
       difficulties_double: []
       leaderboards:
+        Easy (Single):
+          type: single
+          entries:
+          - player: KEY
+            percentage: '30.30'
+            grade: Tier17
+            award: null
+            date: '2026-12-15 21:12:50'
         Medium (Single):
           type: single
           entries:
@@ -36527,6 +36985,16 @@
         Challenge (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '96.42'
+            grade: Tier04
+            award: SingleDigitW3
+            date: '2026-12-15 19:43:58'
+          - player: Ennui
+            percentage: '82.46'
+            grade: Tier10
+            award: null
+            date: '2026-12-15 19:43:58'
           - player: LONE
             percentage: '67.25'
             grade: Tier14
@@ -37015,6 +37483,24 @@
             date: '2012-09-11 18:05:40'
   - folder_name: In The Groove Rebirth
     songs:
+    - song_title: Baby Seal
+      difficulties_single:
+      - Challenge
+      difficulties_double: []
+      leaderboards:
+        Challenge (Single):
+          type: single
+          entries:
+          - player: Elipsis
+            percentage: '84.27'
+            grade: Tier09
+            award: null
+            date: '2026-12-15 20:22:14'
+          - player: MLS
+            percentage: '81.20'
+            grade: Tier10
+            award: null
+            date: '2026-12-15 20:22:14'
     - song_title: Banana Bay
       difficulties_single:
       - Challenge
@@ -37112,6 +37598,24 @@
             grade: Tier08
             award: null
             date: '2026-10-29 20:32:59'
+    - song_title: Journey
+      difficulties_single:
+      - Challenge
+      difficulties_double: []
+      leaderboards:
+        Challenge (Single):
+          type: single
+          entries:
+          - player: Elipsis
+            percentage: '96.79'
+            grade: Tier04
+            award: OneW3
+            date: '2026-12-15 19:50:40'
+          - player: Ennui
+            percentage: '87.95'
+            grade: Tier08
+            award: null
+            date: '2026-12-15 19:50:40'
     - song_title: July (O-Cho 8bit Remix)
       difficulties_single:
       - Easy
@@ -37238,6 +37742,24 @@
             grade: Tier12
             award: null
             date: '2026-10-29 20:23:49'
+    - song_title: Shooting Star
+      difficulties_single:
+      - Challenge
+      difficulties_double: []
+      leaderboards:
+        Challenge (Single):
+          type: single
+          entries:
+          - player: Elipsis
+            percentage: '92.43'
+            grade: Tier06
+            award: null
+            date: '2026-12-15 20:36:36'
+          - player: Ennui
+            percentage: '73.35'
+            grade: Tier12
+            award: null
+            date: '2026-12-15 20:36:36'
     - song_title: Vi Sitter I Ventrilo Och Spelar DotA
       difficulties_single:
       - Medium
@@ -37278,10 +37800,36 @@
             grade: Tier07
             award: null
             date: '2026-12-05 15:22:34'
+    - song_title: Wish (Remix)
+      difficulties_single:
+      - Challenge
+      difficulties_double: []
+      leaderboards:
+        Challenge (Single):
+          type: single
+          entries:
+          - player: Elipsis
+            percentage: '77.52'
+            grade: Tier11
+            award: null
+            date: '2026-12-15 22:34:04'
 - section_name: Other
   folders:
   - folder_name: Maurice
     songs:
+    - song_title: '[Tier 1] Crazy Loop [Insane Steve & Mandodo]'
+      difficulties_single:
+      - Challenge
+      difficulties_double: []
+      leaderboards:
+        Challenge (Single):
+          type: single
+          entries:
+          - player: MLS
+            percentage: '78.44'
+            grade: Tier11
+            award: null
+            date: '2026-12-15 21:30:40'
     - song_title: Can't Nobody
       difficulties_single:
       - Challenge
@@ -37295,6 +37843,32 @@
             grade: Tier08
             award: null
             date: '2026-12-02 20:48:08'
+    - song_title: Cry For You (Darren Styles Remix)
+      difficulties_single:
+      - Challenge
+      difficulties_double: []
+      leaderboards:
+        Challenge (Single):
+          type: single
+          entries:
+          - player: MLS
+            percentage: '93.47'
+            grade: Tier06
+            award: null
+            date: '2026-12-15 19:41:09'
+    - song_title: Day _N_ Nite (Crookers Remix)
+      difficulties_single:
+      - Challenge
+      difficulties_double: []
+      leaderboards:
+        Challenge (Single):
+          type: single
+          entries:
+          - player: MLS
+            percentage: '88.31'
+            grade: Tier08
+            award: null
+            date: '2026-12-15 18:36:40'
     - song_title: Electric Shock
       difficulties_single:
       - Challenge

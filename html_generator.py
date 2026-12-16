@@ -50,9 +50,16 @@ def build_hardest_difficulty_by_entity(players, score_key, identity_keys):
                     hardest_difficulty_by_entity[entity_key] = difficulty
     return hardest_difficulty_by_entity
 
-def build_entity_record_statistics(players, score_key, grouping_key, grouping_names, identity_keys):
-    top_score_totals = Counter()
-    first_place_scores = []
+def build_entity_record_statistics(
+    players,
+    score_key,
+    grouping_key,
+    grouping_names,
+    identity_keys,
+    machine_records_only,
+):
+    score_totals = Counter()
+    included_scores = []
     hardest_difficulty_by_entity = build_hardest_difficulty_by_entity(
         players,
         score_key,
@@ -62,20 +69,22 @@ def build_entity_record_statistics(players, score_key, grouping_key, grouping_na
     for player in players:
         player_name = player["player_name"]
         for score in player.get(score_key, []):
-            if score.get("position") == 1:
-                top_score_totals[player_name] += 1
-                first_place_scores.append((player_name, score))
+            if machine_records_only and score.get("position") != 1:
+                continue
+            score_totals[player_name] += 1
+            included_scores.append((player_name, score))
 
+    minimum_scores = 10 if machine_records_only else 1
     eligible_players = {
         player_name
-        for player_name, total in top_score_totals.items()
-        if total >= 10
+        for player_name, total in score_totals.items()
+        if total >= minimum_scores
     }
     difficulty_counts = {difficulty: Counter() for difficulty in DIFFICULTY_ORDER}
     grouping_counts = {name: Counter() for name in grouping_names}
     most_difficult_counts = Counter()
 
-    for player_name, score in first_place_scores:
+    for player_name, score in included_scores:
         if player_name not in eligible_players:
             continue
 
@@ -95,8 +104,8 @@ def build_entity_record_statistics(players, score_key, grouping_key, grouping_na
         categories = []
         for key, label in category_definitions:
             leaders = [
-                {"player": player_name, "wins": wins}
-                for player_name, wins in sorted(
+                {"player": player_name, "count": count}
+                for player_name, count in sorted(
                     counts[key].items(), key=lambda item: (-item[1], item[0])
                 )
             ]
@@ -121,8 +130,8 @@ def build_entity_record_statistics(players, score_key, grouping_key, grouping_na
         "key": "most-difficult",
         "label": "Most Difficult",
         "leaders": [
-            {"player": player_name, "wins": wins}
-            for player_name, wins in sorted(
+            {"player": player_name, "count": count}
+            for player_name, count in sorted(
                 most_difficult_counts.items(), key=lambda item: (-item[1], item[0])
             )
         ],
@@ -130,27 +139,40 @@ def build_entity_record_statistics(players, score_key, grouping_key, grouping_na
 
     return {
         "qualified_players": len(eligible_players),
-        "minimum_top_scores": 10,
+        "minimum_scores": minimum_scores,
         "difficulties": difficulty_categories,
         "groupings": grouping_categories,
     }
 
 def build_record_statistics(players, folder_whitelist, course_pack_whitelist):
     return {
-        "songs": build_entity_record_statistics(
-            players,
-            "song_scores",
-            "section",
-            list(folder_whitelist),
-            ("section", "folder", "song"),
-        ),
-        "courses": build_entity_record_statistics(
-            players,
-            "course_scores",
-            "classification",
-            list(course_pack_whitelist),
-            ("classification", "pack", "course"),
-        ),
+        entity: {
+            scope: build_entity_record_statistics(
+                players,
+                score_key,
+                grouping_key,
+                grouping_names,
+                identity_keys,
+                machine_records_only=scope == "machine_records",
+            )
+            for scope in ("all", "machine_records")
+        }
+        for entity, score_key, grouping_key, grouping_names, identity_keys in (
+            (
+                "songs",
+                "song_scores",
+                "section",
+                list(folder_whitelist),
+                ("section", "folder", "song"),
+            ),
+            (
+                "courses",
+                "course_scores",
+                "classification",
+                list(course_pack_whitelist),
+                ("classification", "pack", "course"),
+            ),
+        )
     }
 
 def build_latest_pbs(players, limit=100):

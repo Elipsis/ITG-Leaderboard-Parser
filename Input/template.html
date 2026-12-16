@@ -37,7 +37,7 @@
         <button id="btn-songs" class="tab-btn active" onclick="switchView('songs')">Song Leaderboards</button>
         <button id="btn-courses" class="tab-btn" onclick="switchView('courses')">Course Leaderboards</button>
         <button id="btn-standings" class="tab-btn" onclick="switchView('standings')">Player Standings</button>
-        <button id="btn-statistics" class="tab-btn" onclick="switchView('statistics')">Record Statistics</button>
+        <button id="btn-statistics" class="tab-btn" onclick="switchView('statistics')">Play Statistics</button>
         <button id="btn-latest-pbs" class="tab-btn" onclick="switchView('latest-pbs')">Latest PBs</button>
         <input type="text" id="globalSearch" class="search-bar" placeholder="Search songs or courses..." oninput="handleSearch()">
     </div>
@@ -273,18 +273,25 @@
 
     <div id="statisticsView" class="view-panel">
         <div class="statistics-header">
-            <h2>Record Statistics</h2>
+            <h2>Play Statistics</h2>
+        </div>
+        <div class="statistics-controls" role="group" aria-label="Score scope">
+            <button type="button" class="active" data-stat-scope-button="all" onclick="showStatisticsScope('all')">All Scores</button>
+            <button type="button" data-stat-scope-button="machine_records" onclick="showStatisticsScope('machine_records')">Machine Records</button>
         </div>
         <div class="statistics-controls" role="group" aria-label="Record type">
             <button type="button" class="active" data-stat-entity-button="songs" onclick="showStatisticsEntity('songs')">Songs</button>
             <button type="button" data-stat-entity-button="courses" onclick="showStatisticsEntity('courses')">Courses</button>
         </div>
 
-        {% for entity, stats, entity_label, grouping_label in [('songs', record_statistics.songs, 'song', 'By Mix'), ('courses', record_statistics.courses, 'course', 'By Classification')] %}
-        <div id="statistics-entity-{{ entity }}" class="statistics-entity-panel" {% if entity != 'songs' %}hidden{% endif %}>
-            <span class="statistics-note">{{ stats.qualified_players }} players with {{ stats.minimum_top_scores }}+ {{ entity_label }} top records</span>
+        {% for scope, scope_label in [('all', 'All Scores'), ('machine_records', 'Machine Records')] %}
+        <div class="statistics-scope-panel" data-stat-scope-panel="{{ scope }}" {% if scope != 'all' %}hidden{% endif %}>
+        {% for entity, entity_label, grouping_label in [('songs', 'song', 'By Mix'), ('courses', 'course', 'By Classification')] %}
+        {% set stats = record_statistics[entity][scope] %}
+        <div id="statistics-{{ scope }}-entity-{{ entity }}" class="statistics-entity-panel" data-stat-entity-panel="{{ entity }}" {% if entity != 'songs' %}hidden{% endif %}>
+            <span class="statistics-note">{% if scope == 'machine_records' %}{{ stats.qualified_players }} players with {{ stats.minimum_scores }}+ {{ entity_label }} machine records{% else %}All {{ stats.qualified_players }} players with recorded {{ entity_label }} scores{% endif %}</span>
             {% for mode, categories in [('difficulty', stats.difficulties), ('grouping', stats.groupings)] %}
-            <section id="statistics-{{ entity }}-{{ mode }}" class="statistics-panel" {% if mode != 'difficulty' %}hidden{% endif %}>
+            <section id="statistics-{{ scope }}-{{ entity }}-{{ mode }}" class="statistics-panel" {% if mode != 'difficulty' %}hidden{% endif %}>
                 <div class="statistics-controls" role="group" aria-label="{{ entity }} statistics view">
                     <button type="button" class="{% if mode == 'difficulty' %}active{% endif %}" data-stat-mode-button="difficulty" onclick="showStatisticsMode('difficulty')">By Difficulty</button>
                     <button type="button" class="{% if mode == 'grouping' %}active{% endif %}" data-stat-mode-button="grouping" onclick="showStatisticsMode('grouping')">{{ grouping_label }}</button>
@@ -297,23 +304,25 @@
                 {% for category in categories %}
                 <div class="statistics-category" data-category-panel="{{ category.key }}" {% if not loop.first %}hidden{% endif %}>
                     {% if category.leaders %}
-                    {% set max_wins = category.leaders[0].wins %}
-                    <div class="statistics-chart" role="list" aria-label="{{ category.label }} top records by player">
+                    {% set max_count = category.leaders[0].count %}
+                    <div class="statistics-chart" role="list" aria-label="{{ category.label }} {{ scope_label|lower }} by player">
                         {% for leader in category.leaders %}
                         <div class="statistics-row" role="listitem">
                             <span class="statistics-player"><button type="button" class="player-link" data-player-id="{{ player_profile_ids[leader.player] }}">{{ leader.player }}</button></span>
-                            <span class="statistics-track" aria-hidden="true"><span class="statistics-bar {% if mode == 'difficulty' %}bar-{{ category.key }}{% else %}bar-mix{% endif %}" data-bar-width="{{ (leader.wins / max_wins * 100) | round | int }}"></span></span>
-                            <span class="statistics-count">{{ leader.wins }}</span>
+                            <span class="statistics-track" aria-hidden="true"><span class="statistics-bar {% if mode == 'difficulty' %}bar-{{ category.key }}{% else %}bar-mix{% endif %}" data-bar-width="{{ (leader.count / max_count * 100) | round | int }}"></span></span>
+                            <span class="statistics-count">{{ leader.count }}</span>
                         </div>
                         {% endfor %}
                     </div>
                     {% else %}
-                    <p class="statistics-empty">No qualifying top records in this category.</p>
+                    <p class="statistics-empty">No qualifying scores in this category.</p>
                     {% endif %}
                 </div>
                 {% endfor %}
             </section>
             {% endfor %}
+        </div>
+        {% endfor %}
         </div>
         {% endfor %}
     </div>
@@ -1053,17 +1062,26 @@
         if (filterButton) togglePlayerProfileFilter(filterButton.dataset.profileFilterKind, filterButton.dataset.profileFilterValue);
     });
 
+    function showStatisticsScope(scope) {
+        document.querySelectorAll('[data-stat-scope-button]').forEach(button => {
+            button.classList.toggle('active', button.dataset.statScopeButton === scope);
+        });
+        document.querySelectorAll('[data-stat-scope-panel]').forEach(panel => {
+            panel.hidden = panel.dataset.statScopePanel !== scope;
+        });
+    }
+
     function showStatisticsEntity(entity) {
         document.querySelectorAll('[data-stat-entity-button]').forEach(button => {
             button.classList.toggle('active', button.dataset.statEntityButton === entity);
         });
-        document.querySelectorAll('.statistics-entity-panel').forEach(panel => {
-            panel.hidden = panel.id !== `statistics-entity-${entity}`;
+        document.querySelectorAll('.statistics-scope-panel .statistics-entity-panel').forEach(panel => {
+            panel.hidden = panel.dataset.statEntityPanel !== entity;
         });
     }
 
     function showStatisticsMode(mode) {
-        const entityPanel = document.querySelector('.statistics-entity-panel:not([hidden])');
+        const entityPanel = document.querySelector('.statistics-scope-panel:not([hidden]) .statistics-entity-panel:not([hidden])');
         entityPanel.querySelectorAll('[data-stat-mode-button]').forEach(button => {
             button.classList.toggle('active', button.dataset.statModeButton === mode);
         });
@@ -1073,7 +1091,7 @@
     }
 
     function showStatisticsCategory(category) {
-        const panel = document.querySelector('.statistics-entity-panel:not([hidden]) .statistics-panel:not([hidden])');
+        const panel = document.querySelector('.statistics-scope-panel:not([hidden]) .statistics-entity-panel:not([hidden]) .statistics-panel:not([hidden])');
         panel.querySelectorAll('[data-category-button]').forEach(button => {
             button.classList.toggle('active', button.dataset.categoryButton === category);
         });

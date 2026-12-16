@@ -7957,9 +7957,23 @@
             date: '2013-03-27 13:27:56'
     - song_title: B4U glorious style
       difficulties_single:
+      - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Medium (Single):
+          type: single
+          entries:
+          - player: Elipsis
+            percentage: '93.40'
+            grade: Tier06
+            award: null
+            date: '2026-12-16 00:40:35'
+          - player: OWL
+            percentage: '73.21'
+            grade: Tier12
+            award: null
+            date: '2026-12-16 00:40:35'
         Hard (Single):
           type: single
           entries:
@@ -10420,6 +10434,11 @@
             grade: Tier09
             award: null
             date: '2026-12-15 21:57:36'
+          - player: OWL
+            percentage: '72.73'
+            grade: Tier12
+            award: null
+            date: '2026-12-16 00:25:54'
     - song_title: I'M IN THE MOOD FOR DANCING
       difficulties_single:
       - Easy
@@ -27673,6 +27692,16 @@
             grade: Tier07
             award: null
             date: '2020-04-11 10:16:26'
+          - player: Elipsis
+            percentage: '86.91'
+            grade: Tier08
+            award: null
+            date: '2026-12-16 00:44:05'
+          - player: OWL
+            percentage: '82.37'
+            grade: Tier10
+            award: null
+            date: '2026-12-16 00:44:05'
           - player: JILL
             percentage: '78.27'
             grade: Tier11
@@ -27688,16 +27717,6 @@
             grade: Tier12
             award: null
             date: '2011-01-08 20:53:50'
-          - player: OWL
-            percentage: '73.89'
-            grade: Tier12
-            award: null
-            date: '2026-12-15 22:51:20'
-          - player: MXI
-            percentage: '61.03'
-            grade: Tier15
-            award: null
-            date: '2011-03-26 23:09:47'
         Challenge (Single):
           type: single
           entries:
@@ -28385,11 +28404,21 @@
             grade: Tier04
             award: FullComboW3
             date: '2012-08-25 19:15:16'
+          - player: Elipsis
+            percentage: '92.06'
+            grade: Tier06
+            award: null
+            date: '2026-12-16 00:48:45'
           - player: LONE
             percentage: '88.10'
             grade: Tier08
             award: null
             date: '2014-04-04 01:56:53'
+          - player: OWL
+            percentage: '75.64'
+            grade: Tier12
+            award: null
+            date: '2026-12-16 00:48:45'
           - player: JILL
             percentage: '72.67'
             grade: Tier12
@@ -29153,6 +29182,11 @@
             grade: Tier10
             award: null
             date: '2014-02-20 01:27:36'
+          - player: OWL
+            percentage: '80.41'
+            grade: Tier10
+            award: null
+            date: '2026-12-16 00:51:14'
           - player: MXI
             percentage: '79.90'
             grade: Tier11
@@ -29163,11 +29197,6 @@
             grade: Tier11
             award: null
             date: '2014-10-01 06:49:26'
-          - player: OWL
-            percentage: '66.11'
-            grade: Tier14
-            award: null
-            date: '2026-12-15 23:08:39'
         Challenge (Single):
           type: single
           entries:
@@ -31589,6 +31618,11 @@
             grade: Tier17
             award: null
             date: '2025-03-08 17:33:18'
+          - player: AFN
+            percentage: '46.30'
+            grade: Tier17
+            award: null
+            date: '2026-12-16 00:15:42'
         Medium (Single):
           type: single
           entries:
@@ -35528,6 +35562,11 @@
             grade: Tier04
             award: null
             date: '2011-03-27 00:17:39'
+          - player: OWL
+            percentage: '81.78'
+            grade: Tier10
+            award: null
+            date: '2026-12-16 00:30:30'
           - player: LONE
             percentage: '81.23'
             grade: Tier10

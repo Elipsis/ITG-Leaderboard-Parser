@@ -1,8 +1,8 @@
 - player_name: Elipsis
   initials:
   - '...'
-  total_scores: 970
-  top_scores: 904
+  total_scores: 973
+  top_scores: 905
   song_scores:
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
@@ -7484,6 +7484,16 @@
     award: null
     date: '2011-03-06 21:08:48'
     position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 5th Mix
+    song: B4U glorious style
+    difficulty: Medium
+    type: single
+    percentage: '93.40'
+    grade: Tier06
+    award: null
+    date: '2026-12-16 00:40:35'
+    position: 1
   - section: In The Groove
     folder: In The Groove
     song: Not Worth the Paper
@@ -7894,6 +7904,16 @@
     award: FullComboW3
     date: '2026-12-02 20:18:55'
     position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Fly Away
+    difficulty: Hard
+    type: single
+    percentage: '92.06'
+    grade: Tier06
+    award: null
+    date: '2026-12-16 00:48:45'
+    position: 3
   - section: In The Groove
     folder: In The Groove 3
     song: Living Without You
@@ -8734,6 +8754,16 @@
     award: null
     date: '2013-04-22 18:07:59'
     position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Charlene
+    difficulty: Hard
+    type: single
+    percentage: '86.91'
+    grade: Tier08
+    award: null
+    date: '2026-12-16 00:44:05'
+    position: 5
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution Ultramixes
     song: AKUMAJO DRACULA MEDLEY
@@ -13720,7 +13750,7 @@
     grade: Tier08
     award: null
     date: '2014-04-04 01:56:53'
-    position: 3
+    position: 4
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: switch
@@ -17210,7 +17240,7 @@
     grade: Tier10
     award: null
     date: '2013-09-20 10:39:17'
-    position: 3
+    position: 4
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 9th Mix
     song: aa
@@ -26297,7 +26327,7 @@
     grade: Tier11
     award: null
     date: '2014-10-01 06:49:26'
-    position: 6
+    position: 7
   - section: In The Groove
     folder: In The Groove 2
     song: Pick Me Up & Tango
@@ -26427,7 +26457,7 @@
     grade: Tier11
     award: null
     date: '2012-12-04 20:48:05'
-    position: 5
+    position: 7
   - section: In The Groove
     folder: In The Groove 3
     song: Hanging On
@@ -28497,7 +28527,7 @@
     grade: Tier12
     award: null
     date: '2012-12-04 20:27:59'
-    position: 4
+    position: 6
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 4th Mix
     song: ONE TWO (LITTLE BITCH)
@@ -31872,7 +31902,7 @@
 - player_name: MXI
   initials:
   - MXI
-  total_scores: 588
+  total_scores: 587
   top_scores: 53
   song_scores:
   - section: Dance Dance Revolution
@@ -33754,7 +33784,7 @@
     grade: Tier11
     award: null
     date: '2011-09-17 19:39:18'
-    position: 5
+    position: 6
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 5th Mix
     song: AGAINST ALL ODDS (Definitive MIX)
@@ -34594,7 +34624,7 @@
     grade: Tier11
     award: null
     date: '2011-05-04 20:17:47'
-    position: 4
+    position: 5
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: Bloody Tears (IIDX EDITION)
@@ -37215,16 +37245,6 @@
     award: null
     date: '2011-01-21 22:57:01'
     position: 2
-  - section: In The Groove
-    folder: In The Groove
-    song: Charlene
-    difficulty: Hard
-    type: single
-    percentage: '61.03'
-    grade: Tier15
-    award: null
-    date: '2011-03-26 23:09:47'
-    position: 9
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: Stomp to my beat
@@ -37788,8 +37808,8 @@
     position: 5
 - player_name: MLS
   initials:
-  - MLS
   - MONT
+  - MLS
   total_scores: 169
   top_scores: 46
   song_scores:
@@ -51652,7 +51672,7 @@
 - player_name: AFN
   initials:
   - AFN
-  total_scores: 5
+  total_scores: 6
   top_scores: 1
   song_scores:
   - section: In The Groove
@@ -51664,6 +51684,16 @@
     grade: Tier17
     award: null
     date: '2026-12-15 20:07:48'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove 2
+    song: D-Code
+    difficulty: Easy
+    type: single
+    percentage: '46.30'
+    grade: Tier17
+    award: null
+    date: '2026-12-16 00:15:42'
     position: 2
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 6th Mix
@@ -51888,7 +51918,7 @@
     grade: Tier11
     award: null
     date: '2014-02-20 00:21:00'
-    position: 6
+    position: 8
   - section: In The Groove
     folder: In The Groove
     song: The Game
@@ -52128,7 +52158,7 @@
     grade: Tier14
     award: null
     date: '2014-01-23 02:01:17'
-    position: 5
+    position: 7
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 4th Mix
     song: DAM DARIRAM (KCP MIX)
@@ -52469,7 +52499,7 @@
 - player_name: OWL
   initials:
   - OWL
-  total_scores: 11
+  total_scores: 15
   top_scores: 0
   song_scores:
   - section: Dance Dance Revolution
@@ -52493,6 +52523,36 @@
     date: '2026-12-15 22:45:08'
     position: 2
   - section: In The Groove
+    folder: In The Groove
+    song: Charlene
+    difficulty: Hard
+    type: single
+    percentage: '82.37'
+    grade: Tier10
+    award: null
+    date: '2026-12-16 00:44:05'
+    position: 6
+  - section: In The Groove
+    folder: In The Groove 3
+    song: Dragostea Din Tei
+    difficulty: Hard
+    type: single
+    percentage: '81.78'
+    grade: Tier10
+    award: null
+    date: '2026-12-16 00:30:30'
+    position: 3
+  - section: In The Groove
+    folder: In The Groove
+    song: Lemmings on the Run
+    difficulty: Hard
+    type: single
+    percentage: '80.41'
+    grade: Tier10
+    award: null
+    date: '2026-12-16 00:51:14'
+    position: 5
+  - section: In The Groove
     folder: In The Groove 2
     song: Bumble Bee
     difficulty: Hard
@@ -52504,14 +52564,34 @@
     position: 4
   - section: In The Groove
     folder: In The Groove
-    song: Charlene
+    song: Fly Away
     difficulty: Hard
     type: single
-    percentage: '73.89'
+    percentage: '75.64'
     grade: Tier12
     award: null
-    date: '2026-12-15 22:51:20'
-    position: 8
+    date: '2026-12-16 00:48:45'
+    position: 5
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 5th Mix
+    song: B4U glorious style
+    difficulty: Medium
+    type: single
+    percentage: '73.21'
+    grade: Tier12
+    award: null
+    date: '2026-12-16 00:40:35'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 6th Mix
+    song: I'M FOR REAL
+    difficulty: Hard
+    type: single
+    percentage: '72.73'
+    grade: Tier12
+    award: null
+    date: '2026-12-16 00:25:54'
+    position: 6
   - section: In The Groove
     folder: In The Groove
     song: Bubble Dancer
@@ -52531,16 +52611,6 @@
     grade: Tier14
     award: null
     date: '2026-12-15 23:59:03'
-    position: 7
-  - section: In The Groove
-    folder: In The Groove
-    song: Lemmings on the Run
-    difficulty: Hard
-    type: single
-    percentage: '66.11'
-    grade: Tier14
-    award: null
-    date: '2026-12-15 23:08:39'
     position: 7
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 5th Mix
@@ -53401,7 +53471,7 @@
     grade: Tier12
     award: null
     date: '2011-01-08 20:53:50'
-    position: 7
+    position: 9
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Frozen Ray (for EXTREME)

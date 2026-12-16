@@ -49714,7 +49714,7 @@
     date: '2011-01-08 19:32:32'
     position: 3
   course_scores: []
-- player_name: ARTE
+- player_name: Artemis
   initials:
   - ARTE
   total_scores: 4
@@ -51607,6 +51607,73 @@
     date: '2012-03-24 00:41:37'
     position: 1
   course_scores: []
+- player_name: Geekninja
+  initials:
+  - AFN
+  total_scores: 6
+  top_scores: 1
+  song_scores:
+  - section: In The Groove
+    folder: In The Groove 2
+    song: D-Code
+    difficulty: Beginner
+    type: single
+    percentage: '47.79'
+    grade: Tier17
+    award: null
+    date: '2026-12-15 20:07:48'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove 2
+    song: D-Code
+    difficulty: Easy
+    type: single
+    percentage: '46.30'
+    grade: Tier17
+    award: null
+    date: '2026-12-16 00:15:42'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 6th Mix
+    song: LET'S GROOVE
+    difficulty: Easy
+    type: single
+    percentage: '32.76'
+    grade: Tier17
+    award: null
+    date: '2026-12-15 22:01:02'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 5th Mix
+    song: NEVER ENDING STORY
+    difficulty: Easy
+    type: single
+    percentage: '30.98'
+    grade: Tier17
+    award: null
+    date: '2026-12-15 23:42:44'
+    position: 4
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 6th Mix
+    song: Share My Love
+    difficulty: Easy
+    type: single
+    percentage: '9.67'
+    grade: Tier17
+    award: null
+    date: '2026-12-15 22:24:20'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 6th Mix
+    song: Dark Black Forest (short trip)
+    difficulty: Easy
+    type: single
+    percentage: '5.36'
+    grade: Tier17
+    award: null
+    date: '2026-12-15 23:05:06'
+    position: 3
+  course_scores: []
 - player_name: GJS!
   initials:
   - GJS!
@@ -51776,72 +51843,162 @@
     date: '2025-12-16 14:26:09'
     position: 3
   course_scores: []
-- player_name: AFN
+- player_name: owlfinch
   initials:
-  - AFN
-  total_scores: 6
-  top_scores: 1
+  - OWL
+  total_scores: 15
+  top_scores: 0
   song_scores:
-  - section: In The Groove
-    folder: In The Groove 2
-    song: D-Code
-    difficulty: Beginner
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 4th Mix
+    song: KICK THE CAN
+    difficulty: Hard
     type: single
-    percentage: '47.79'
-    grade: Tier17
+    percentage: '88.11'
+    grade: Tier08
     award: null
-    date: '2026-12-15 20:07:48'
+    date: '2026-12-16 00:04:48'
+    position: 8
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 1st Mix
+    song: BUTTERFLY
+    difficulty: Hard
+    type: single
+    percentage: '83.56'
+    grade: Tier09
+    award: null
+    date: '2026-12-15 22:45:08'
     position: 2
   - section: In The Groove
-    folder: In The Groove 2
-    song: D-Code
-    difficulty: Easy
+    folder: In The Groove
+    song: Charlene
+    difficulty: Hard
     type: single
-    percentage: '46.30'
-    grade: Tier17
+    percentage: '82.37'
+    grade: Tier10
     award: null
-    date: '2026-12-16 00:15:42'
+    date: '2026-12-16 00:44:05'
+    position: 6
+  - section: In The Groove
+    folder: In The Groove 3
+    song: Dragostea Din Tei
+    difficulty: Hard
+    type: single
+    percentage: '81.78'
+    grade: Tier10
+    award: null
+    date: '2026-12-16 00:30:30'
+    position: 3
+  - section: In The Groove
+    folder: In The Groove
+    song: Lemmings on the Run
+    difficulty: Hard
+    type: single
+    percentage: '80.41'
+    grade: Tier10
+    award: null
+    date: '2026-12-16 00:51:14'
+    position: 5
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Bumble Bee
+    difficulty: Hard
+    type: single
+    percentage: '77.13'
+    grade: Tier11
+    award: null
+    date: '2026-12-15 23:33:35'
+    position: 4
+  - section: In The Groove
+    folder: In The Groove
+    song: Fly Away
+    difficulty: Hard
+    type: single
+    percentage: '75.64'
+    grade: Tier12
+    award: null
+    date: '2026-12-16 00:48:45'
+    position: 5
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 5th Mix
+    song: B4U glorious style
+    difficulty: Medium
+    type: single
+    percentage: '73.21'
+    grade: Tier12
+    award: null
+    date: '2026-12-16 00:40:35'
     position: 2
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 6th Mix
-    song: LET'S GROOVE
-    difficulty: Easy
+    song: I'M FOR REAL
+    difficulty: Hard
     type: single
-    percentage: '32.76'
-    grade: Tier17
+    percentage: '72.73'
+    grade: Tier12
     award: null
-    date: '2026-12-15 22:01:02'
-    position: 2
+    date: '2026-12-16 00:25:54'
+    position: 6
+  - section: In The Groove
+    folder: In The Groove
+    song: Bubble Dancer
+    difficulty: Hard
+    type: single
+    percentage: '72.39'
+    grade: Tier12
+    award: null
+    date: '2026-12-16 00:02:04'
+    position: 5
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: IF YOU WERE HERE
+    difficulty: Hard
+    type: single
+    percentage: '66.66'
+    grade: Tier14
+    award: null
+    date: '2026-12-15 23:59:03'
+    position: 7
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 5th Mix
+    song: SANA MORETTE NE ENTE
+    difficulty: Hard
+    type: single
+    percentage: '63.12'
+    grade: Tier15
+    award: null
+    date: '2026-12-15 23:46:51'
+    position: 4
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 5th Mix
     song: NEVER ENDING STORY
-    difficulty: Easy
+    difficulty: Hard
     type: single
-    percentage: '30.98'
-    grade: Tier17
+    percentage: '59.80'
+    grade: Tier16
     award: null
     date: '2026-12-15 23:42:44'
-    position: 4
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 6th Mix
-    song: Share My Love
-    difficulty: Easy
+    position: 6
+  - section: In The Groove
+    folder: In The Groove
+    song: Mouth
+    difficulty: Hard
     type: single
-    percentage: '9.67'
-    grade: Tier17
+    percentage: '57.44'
+    grade: Tier16
     award: null
-    date: '2026-12-15 22:24:20'
-    position: 1
+    date: '2026-12-15 23:36:19'
+    position: 8
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 6th Mix
     song: Dark Black Forest (short trip)
     difficulty: Easy
     type: single
-    percentage: '5.36'
+    percentage: '26.70'
     grade: Tier17
     award: null
     date: '2026-12-15 23:05:06'
-    position: 3
+    position: 2
   course_scores: []
 - player_name: ZOD
   initials:
@@ -52602,163 +52759,6 @@
     award: null
     date: '2018-07-21 14:57:55'
     position: 3
-  course_scores: []
-- player_name: OWL
-  initials:
-  - OWL
-  total_scores: 15
-  top_scores: 0
-  song_scores:
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 4th Mix
-    song: KICK THE CAN
-    difficulty: Hard
-    type: single
-    percentage: '88.11'
-    grade: Tier08
-    award: null
-    date: '2026-12-16 00:04:48'
-    position: 8
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 1st Mix
-    song: BUTTERFLY
-    difficulty: Hard
-    type: single
-    percentage: '83.56'
-    grade: Tier09
-    award: null
-    date: '2026-12-15 22:45:08'
-    position: 2
-  - section: In The Groove
-    folder: In The Groove
-    song: Charlene
-    difficulty: Hard
-    type: single
-    percentage: '82.37'
-    grade: Tier10
-    award: null
-    date: '2026-12-16 00:44:05'
-    position: 6
-  - section: In The Groove
-    folder: In The Groove 3
-    song: Dragostea Din Tei
-    difficulty: Hard
-    type: single
-    percentage: '81.78'
-    grade: Tier10
-    award: null
-    date: '2026-12-16 00:30:30'
-    position: 3
-  - section: In The Groove
-    folder: In The Groove
-    song: Lemmings on the Run
-    difficulty: Hard
-    type: single
-    percentage: '80.41'
-    grade: Tier10
-    award: null
-    date: '2026-12-16 00:51:14'
-    position: 5
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Bumble Bee
-    difficulty: Hard
-    type: single
-    percentage: '77.13'
-    grade: Tier11
-    award: null
-    date: '2026-12-15 23:33:35'
-    position: 4
-  - section: In The Groove
-    folder: In The Groove
-    song: Fly Away
-    difficulty: Hard
-    type: single
-    percentage: '75.64'
-    grade: Tier12
-    award: null
-    date: '2026-12-16 00:48:45'
-    position: 5
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 5th Mix
-    song: B4U glorious style
-    difficulty: Medium
-    type: single
-    percentage: '73.21'
-    grade: Tier12
-    award: null
-    date: '2026-12-16 00:40:35'
-    position: 2
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 6th Mix
-    song: I'M FOR REAL
-    difficulty: Hard
-    type: single
-    percentage: '72.73'
-    grade: Tier12
-    award: null
-    date: '2026-12-16 00:25:54'
-    position: 6
-  - section: In The Groove
-    folder: In The Groove
-    song: Bubble Dancer
-    difficulty: Hard
-    type: single
-    percentage: '72.39'
-    grade: Tier12
-    award: null
-    date: '2026-12-16 00:02:04'
-    position: 5
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 2nd Mix
-    song: IF YOU WERE HERE
-    difficulty: Hard
-    type: single
-    percentage: '66.66'
-    grade: Tier14
-    award: null
-    date: '2026-12-15 23:59:03'
-    position: 7
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 5th Mix
-    song: SANA MORETTE NE ENTE
-    difficulty: Hard
-    type: single
-    percentage: '63.12'
-    grade: Tier15
-    award: null
-    date: '2026-12-15 23:46:51'
-    position: 4
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 5th Mix
-    song: NEVER ENDING STORY
-    difficulty: Hard
-    type: single
-    percentage: '59.80'
-    grade: Tier16
-    award: null
-    date: '2026-12-15 23:42:44'
-    position: 6
-  - section: In The Groove
-    folder: In The Groove
-    song: Mouth
-    difficulty: Hard
-    type: single
-    percentage: '57.44'
-    grade: Tier16
-    award: null
-    date: '2026-12-15 23:36:19'
-    position: 8
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 6th Mix
-    song: Dark Black Forest (short trip)
-    difficulty: Easy
-    type: single
-    percentage: '26.70'
-    grade: Tier17
-    award: null
-    date: '2026-12-15 23:05:06'
-    position: 2
   course_scores: []
 - player_name: OLD
   initials:

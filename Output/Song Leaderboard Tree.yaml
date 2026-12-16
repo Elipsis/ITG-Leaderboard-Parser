@@ -98,7 +98,7 @@
             grade: Tier05
             award: FullComboW3
             date: '2013-03-16 05:09:58'
-          - player: OWL
+          - player: owlfinch
             percentage: '83.56'
             grade: Tier09
             award: null
@@ -1747,7 +1747,7 @@
             grade: Tier11
             award: null
             date: Unknown Date
-          - player: OWL
+          - player: owlfinch
             percentage: '66.66'
             grade: Tier14
             award: null
@@ -6387,7 +6387,7 @@
             grade: Tier08
             award: null
             date: '2011-08-23 22:35:07'
-          - player: OWL
+          - player: owlfinch
             percentage: '88.11'
             grade: Tier08
             award: null
@@ -7974,7 +7974,7 @@
             grade: Tier06
             award: null
             date: '2026-12-16 00:40:35'
-          - player: OWL
+          - player: owlfinch
             percentage: '73.21'
             grade: Tier12
             award: null
@@ -8692,7 +8692,7 @@
             grade: Tier15
             award: null
             date: '2018-05-12 19:23:28'
-          - player: AFN
+          - player: Geekninja
             percentage: '30.98'
             grade: Tier17
             award: null
@@ -8733,7 +8733,7 @@
             grade: Tier12
             award: null
             date: '2013-04-14 18:02:07'
-          - player: OWL
+          - player: owlfinch
             percentage: '59.80'
             grade: Tier16
             award: null
@@ -9071,7 +9071,7 @@
             grade: Tier13
             award: null
             date: '2012-11-07 21:49:32'
-          - player: OWL
+          - player: owlfinch
             percentage: '63.12'
             grade: Tier15
             award: null
@@ -9499,12 +9499,12 @@
             grade: Tier09
             award: null
             date: '2011-02-06 03:02:31'
-          - player: OWL
+          - player: owlfinch
             percentage: '26.70'
             grade: Tier17
             award: null
             date: '2026-12-15 23:05:06'
-          - player: AFN
+          - player: Geekninja
             percentage: '5.36'
             grade: Tier17
             award: null
@@ -9627,7 +9627,7 @@
         Beginner (Single):
           type: single
           entries:
-          - player: ARTE
+          - player: Artemis
             percentage: '20.65'
             grade: Tier17
             award: null
@@ -10439,7 +10439,7 @@
             grade: Tier09
             award: null
             date: '2026-12-15 21:57:36'
-          - player: OWL
+          - player: owlfinch
             percentage: '72.73'
             grade: Tier12
             award: null
@@ -10584,7 +10584,7 @@
         Beginner (Single):
           type: single
           entries:
-          - player: ARTE
+          - player: Artemis
             percentage: '32.30'
             grade: Tier17
             award: null
@@ -10613,7 +10613,7 @@
         Beginner (Single):
           type: single
           entries:
-          - player: ARTE
+          - player: Artemis
             percentage: '58.15'
             grade: Tier16
             award: null
@@ -10626,7 +10626,7 @@
             grade: Tier16
             award: null
             date: '2026-12-15 21:18:54'
-          - player: AFN
+          - player: Geekninja
             percentage: '32.76'
             grade: Tier17
             award: null
@@ -11359,7 +11359,7 @@
         Beginner (Single):
           type: single
           entries:
-          - player: ARTE
+          - player: Artemis
             percentage: '15.77'
             grade: Tier17
             award: null
@@ -11367,7 +11367,7 @@
         Easy (Single):
           type: single
           entries:
-          - player: AFN
+          - player: Geekninja
             percentage: '9.67'
             grade: Tier17
             award: null
@@ -27602,7 +27602,7 @@
             grade: Tier08
             award: null
             date: '2013-09-23 18:25:27'
-          - player: OWL
+          - player: owlfinch
             percentage: '72.39'
             grade: Tier12
             award: null
@@ -27702,7 +27702,7 @@
             grade: Tier08
             award: null
             date: '2026-12-16 00:44:05'
-          - player: OWL
+          - player: owlfinch
             percentage: '82.37'
             grade: Tier10
             award: null
@@ -28419,7 +28419,7 @@
             grade: Tier08
             award: null
             date: '2014-04-04 01:56:53'
-          - player: OWL
+          - player: owlfinch
             percentage: '75.64'
             grade: Tier12
             award: null
@@ -29187,7 +29187,7 @@
             grade: Tier10
             award: null
             date: '2014-02-20 01:27:36'
-          - player: OWL
+          - player: owlfinch
             percentage: '80.41'
             grade: Tier10
             award: null
@@ -29426,7 +29426,7 @@
             grade: Tier10
             award: null
             date: '2026-12-15 23:36:19'
-          - player: OWL
+          - player: owlfinch
             percentage: '57.44'
             grade: Tier16
             award: null
@@ -31518,7 +31518,7 @@
             grade: Tier11
             award: null
             date: '2012-11-07 22:10:45'
-          - player: OWL
+          - player: owlfinch
             percentage: '77.13'
             grade: Tier11
             award: null
@@ -31670,7 +31670,7 @@
             grade: Tier15
             award: null
             date: '2018-05-12 17:24:49'
-          - player: AFN
+          - player: Geekninja
             percentage: '47.79'
             grade: Tier17
             award: null
@@ -31683,7 +31683,7 @@
             grade: Tier17
             award: null
             date: '2025-03-08 17:33:18'
-          - player: AFN
+          - player: Geekninja
             percentage: '46.30'
             grade: Tier17
             award: null
@@ -35632,7 +35632,7 @@
             grade: Tier04
             award: null
             date: '2011-03-27 00:17:39'
-          - player: OWL
+          - player: owlfinch
             percentage: '81.78'
             grade: Tier10
             award: null

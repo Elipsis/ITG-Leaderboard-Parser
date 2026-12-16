@@ -149,7 +149,7 @@ h1 {
 .statistics-controls button.active { background: #315c56; border-color: #65b6a2; color: #ffffff; }
 .statistics-controls button.most-difficult-button { border-color: #e5aa5b; color: #f3c478; font-weight: 700; }
 .statistics-controls button.most-difficult-button.active { background: #5b4325; border-color: #ffd18a; color: #ffffff; }
-.statistics-panel[hidden], .statistics-category[hidden] { display: none; }
+.statistics-scope-panel[hidden], .statistics-entity-panel[hidden], .statistics-panel[hidden], .statistics-category[hidden] { display: none; }
 .statistics-chart { max-width: 820px; }
 .statistics-row { display: grid; grid-template-columns: minmax(90px, 150px) minmax(80px, 1fr) 42px; align-items: center; gap: 12px; margin: 10px 0; }
 .statistics-player { overflow-wrap: anywhere; color: #f1f5f9; }

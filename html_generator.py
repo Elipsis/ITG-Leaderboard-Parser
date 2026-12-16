@@ -263,6 +263,7 @@ def generate_html_with_jinja():
         player_profiles=player_profiles,
         player_profile_ids=player_profile_ids,
         player_profile_score_limit=PLAYER_PROFILE_SCORE_LIMIT,
+        difficulty_order=DIFFICULTY_ORDER,
     )
     
     # Export completed build to disk

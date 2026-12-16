@@ -1,9 +1,19 @@
 - player_name: Elipsis
   initials:
   - '...'
-  total_scores: 973
-  top_scores: 905
+  total_scores: 974
+  top_scores: 906
   song_scores:
+  - section: In The Groove
+    folder: In The Groove
+    song: Touch Me
+    difficulty: Beginner
+    type: single
+    percentage: '100.00'
+    grade: Tier01
+    award: FullComboW1
+    date: '2026-12-16 02:30:02'
+    position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Kind Lady
@@ -37808,8 +37818,8 @@
     position: 5
 - player_name: MLS
   initials:
-  - MONT
   - MLS
+  - MONT
   total_scores: 169
   top_scores: 46
   song_scores:
@@ -48501,170 +48511,6 @@
     date: '2026-12-15 19:59:34'
     position: 3
   course_scores: []
-- player_name: BBBB
-  initials:
-  - BBBB
-  total_scores: 8
-  top_scores: 6
-  song_scores:
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Bumble Bee
-    difficulty: Easy
-    type: single
-    percentage: '80.75'
-    grade: Tier10
-    award: FullComboW3
-    date: '2025-12-16 14:42:55'
-    position: 4
-  - section: In The Groove
-    folder: In The Groove 2
-    song: No Princess
-    difficulty: Easy
-    type: single
-    percentage: '74.56'
-    grade: Tier12
-    award: null
-    date: '2025-12-16 14:40:47'
-    position: 2
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Sweet World
-    difficulty: Beginner
-    type: single
-    percentage: '72.13'
-    grade: Tier12
-    award: null
-    date: '2017-05-13 20:08:46'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Funk Factory
-    difficulty: Beginner
-    type: single
-    percentage: '72.12'
-    grade: Tier12
-    award: null
-    date: '2018-05-12 17:27:13'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 1st Mix
-    song: BUTTERFLY
-    difficulty: Beginner
-    type: single
-    percentage: '71.59'
-    grade: Tier13
-    award: null
-    date: '2018-05-12 19:38:38'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Pick Me Up & Tango
-    difficulty: Beginner
-    type: single
-    percentage: '69.60'
-    grade: Tier13
-    award: FullComboW3
-    date: '2024-07-27 20:00:32'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: D-Code
-    difficulty: Beginner
-    type: single
-    percentage: '62.03'
-    grade: Tier15
-    award: null
-    date: '2018-05-12 17:24:49'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Amore
-    difficulty: Beginner
-    type: single
-    percentage: '57.45'
-    grade: Tier16
-    award: null
-    date: '2018-05-12 17:21:47'
-    position: 1
-  course_scores: []
-- player_name: Nynaeve
-  initials:
-  - JENY
-  total_scores: 7
-  top_scores: 5
-  song_scores:
-  - section: In The Groove
-    folder: In The Groove
-    song: Torn
-    difficulty: Beginner
-    type: single
-    percentage: '78.18'
-    grade: Tier11
-    award: FullComboW3
-    date: '2026-12-09 20:25:05'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Flying High
-    difficulty: Beginner
-    type: single
-    percentage: '74.09'
-    grade: Tier12
-    award: null
-    date: '2026-12-09 20:44:25'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Let My Love Go Blind
-    difficulty: Beginner
-    type: single
-    percentage: '73.88'
-    grade: Tier12
-    award: null
-    date: '2026-12-09 19:50:38'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Walking on Fire
-    difficulty: Beginner
-    type: single
-    percentage: '71.52'
-    grade: Tier13
-    award: null
-    date: '2026-12-09 20:47:35'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Don't Promise Me
-    difficulty: Beginner
-    type: single
-    percentage: '67.38'
-    grade: Tier14
-    award: null
-    date: '2026-12-09 20:41:45'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: The Beginning
-    difficulty: Beginner
-    type: single
-    percentage: '65.48'
-    grade: Tier14
-    award: null
-    date: '2026-12-09 20:01:44'
-    position: 2
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 9th Mix
-    song: DOESN'T REALLY MATTER
-    difficulty: Easy
-    type: single
-    percentage: '34.32'
-    grade: Tier17
-    award: null
-    date: '2026-11-04 21:51:02'
-    position: 2
-  course_scores: []
 - player_name: LWS
   initials:
   - LWS
@@ -48782,61 +48628,91 @@
     date: '2011-12-18 22:56:14'
     position: 4
   course_scores: []
-- player_name: LALA
+- player_name: BBBB
   initials:
-  - LALA
-  total_scores: 5
+  - BBBB
+  total_scores: 8
   top_scores: 5
   song_scores:
   - section: In The Groove
     folder: In The Groove 2
-    song: Bloodrush
+    song: Bumble Bee
+    difficulty: Easy
+    type: single
+    percentage: '80.75'
+    grade: Tier10
+    award: FullComboW3
+    date: '2025-12-16 14:42:55'
+    position: 4
+  - section: In The Groove
+    folder: In The Groove 2
+    song: No Princess
+    difficulty: Easy
+    type: single
+    percentage: '74.56'
+    grade: Tier12
+    award: null
+    date: '2025-12-16 14:40:47'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Sweet World
     difficulty: Beginner
     type: single
-    percentage: '69.66'
-    grade: Tier13
+    percentage: '72.13'
+    grade: Tier12
     award: null
-    date: '2018-05-12 20:20:26'
+    date: '2017-05-13 20:08:46'
     position: 1
   - section: In The Groove
     folder: In The Groove 2
-    song: Agent Blatant
+    song: Funk Factory
     difficulty: Beginner
     type: single
-    percentage: '63.57'
-    grade: Tier15
+    percentage: '72.12'
+    grade: Tier12
     award: null
-    date: '2018-05-12 20:16:57'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Destiny
-    difficulty: Beginner
-    type: single
-    percentage: '62.19'
-    grade: Tier15
-    award: null
-    date: '2018-05-12 20:22:45'
+    date: '2018-05-12 17:27:13'
     position: 1
   - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 8th Mix
-    song: CUTIE CHASER (MORNING MIX)
+    folder: Dance Dance Revolution 1st Mix
+    song: BUTTERFLY
     difficulty: Beginner
     type: single
-    percentage: '58.63'
-    grade: Tier16
+    percentage: '71.59'
+    grade: Tier13
     award: null
-    date: '2018-05-12 19:54:58'
+    date: '2018-05-12 19:38:38'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Pick Me Up & Tango
+    difficulty: Beginner
+    type: single
+    percentage: '69.60'
+    grade: Tier13
+    award: FullComboW3
+    date: '2024-07-27 20:00:32'
     position: 1
   - section: In The Groove
     folder: In The Groove 2
-    song: Energizer
+    song: D-Code
     difficulty: Beginner
     type: single
-    percentage: '57.71'
+    percentage: '62.03'
+    grade: Tier15
+    award: null
+    date: '2018-05-12 17:24:49'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Amore
+    difficulty: Beginner
+    type: single
+    percentage: '57.45'
     grade: Tier16
     award: null
-    date: '2018-05-12 20:24:57'
+    date: '2018-05-12 17:21:47'
     position: 1
   course_scores: []
 - player_name: A
@@ -49478,6 +49354,207 @@
     grade: Tier17
     award: null
     date: '2026-11-04 22:07:20'
+    position: 1
+  course_scores: []
+- player_name: Nynaeve
+  initials:
+  - JENY
+  total_scores: 7
+  top_scores: 4
+  song_scores:
+  - section: In The Groove
+    folder: In The Groove
+    song: Torn
+    difficulty: Beginner
+    type: single
+    percentage: '78.18'
+    grade: Tier11
+    award: FullComboW3
+    date: '2026-12-09 20:25:05'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove
+    song: Flying High
+    difficulty: Beginner
+    type: single
+    percentage: '74.09'
+    grade: Tier12
+    award: null
+    date: '2026-12-09 20:44:25'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Let My Love Go Blind
+    difficulty: Beginner
+    type: single
+    percentage: '73.88'
+    grade: Tier12
+    award: null
+    date: '2026-12-09 19:50:38'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Walking on Fire
+    difficulty: Beginner
+    type: single
+    percentage: '71.52'
+    grade: Tier13
+    award: null
+    date: '2026-12-09 20:47:35'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Don't Promise Me
+    difficulty: Beginner
+    type: single
+    percentage: '67.38'
+    grade: Tier14
+    award: null
+    date: '2026-12-09 20:41:45'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: The Beginning
+    difficulty: Beginner
+    type: single
+    percentage: '65.48'
+    grade: Tier14
+    award: null
+    date: '2026-12-09 20:01:44'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 9th Mix
+    song: DOESN'T REALLY MATTER
+    difficulty: Easy
+    type: single
+    percentage: '34.32'
+    grade: Tier17
+    award: null
+    date: '2026-11-04 21:51:02'
+    position: 2
+  course_scores: []
+- player_name: LALA
+  initials:
+  - LALA
+  total_scores: 5
+  top_scores: 4
+  song_scores:
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Bloodrush
+    difficulty: Beginner
+    type: single
+    percentage: '69.66'
+    grade: Tier13
+    award: null
+    date: '2018-05-12 20:20:26'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Agent Blatant
+    difficulty: Beginner
+    type: single
+    percentage: '63.57'
+    grade: Tier15
+    award: null
+    date: '2018-05-12 20:16:57'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Destiny
+    difficulty: Beginner
+    type: single
+    percentage: '62.19'
+    grade: Tier15
+    award: null
+    date: '2018-05-12 20:22:45'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 8th Mix
+    song: CUTIE CHASER (MORNING MIX)
+    difficulty: Beginner
+    type: single
+    percentage: '58.63'
+    grade: Tier16
+    award: null
+    date: '2018-05-12 19:54:58'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Energizer
+    difficulty: Beginner
+    type: single
+    percentage: '57.71'
+    grade: Tier16
+    award: null
+    date: '2018-05-12 20:24:57'
+    position: 2
+  course_scores: []
+- player_name: FAE
+  initials:
+  - FAE
+  total_scores: 6
+  top_scores: 4
+  song_scores:
+  - section: In The Groove
+    folder: In The Groove
+    song: Torn
+    difficulty: Beginner
+    type: single
+    percentage: '86.90'
+    grade: Tier08
+    award: SingleDigitW3
+    date: '2026-12-16 01:39:47'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Touch Me
+    difficulty: Beginner
+    type: single
+    percentage: '85.81'
+    grade: Tier09
+    award: SingleDigitW3
+    date: '2026-12-16 02:20:18'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 1st Mix
+    song: BUTTERFLY
+    difficulty: Beginner
+    type: single
+    percentage: '82.04'
+    grade: Tier10
+    award: null
+    date: '2026-12-16 01:15:58'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Baby Don't You Want Me
+    difficulty: Beginner
+    type: single
+    percentage: '73.57'
+    grade: Tier12
+    award: null
+    date: '2026-12-16 01:19:20'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove
+    song: Pandemonium
+    difficulty: Beginner
+    type: single
+    percentage: '72.50'
+    grade: Tier12
+    award: null
+    date: '2026-12-16 01:35:56'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Energizer
+    difficulty: Beginner
+    type: single
+    percentage: '63.42'
+    grade: Tier15
+    award: null
+    date: '2026-12-16 01:24:50'
     position: 1
   course_scores: []
 - player_name: CLC
@@ -50735,7 +50812,7 @@
     grade: Tier13
     award: null
     date: Unknown Date
-    position: 2
+    position: 3
   - section: In The Groove
     folder: In The Groove 2
     song: Destiny

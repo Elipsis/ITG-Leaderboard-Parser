@@ -38,13 +38,9 @@ def load_yaml_data():
         course_pack_whitelist = yaml.safe_load(f)
     return song_catalog, course_catalog, players, folder_whitelist, course_pack_whitelist
 
-def build_entity_record_statistics(players, score_key, grouping_key, grouping_names, identity_keys):
-    top_score_totals = Counter()
-    first_place_scores = []
+def build_hardest_difficulty_by_entity(players, score_key, identity_keys):
     hardest_difficulty_by_entity = {}
-
     for player in players:
-        player_name = player["player_name"]
         for score in player.get(score_key, []):
             entity_key = tuple(score.get(key) for key in identity_keys)
             difficulty = score.get("difficulty")
@@ -52,7 +48,20 @@ def build_entity_record_statistics(players, score_key, grouping_key, grouping_na
                 current_difficulty = hardest_difficulty_by_entity.get(entity_key)
                 if current_difficulty is None or DIFFICULTY_RANK[difficulty] > DIFFICULTY_RANK[current_difficulty]:
                     hardest_difficulty_by_entity[entity_key] = difficulty
+    return hardest_difficulty_by_entity
 
+def build_entity_record_statistics(players, score_key, grouping_key, grouping_names, identity_keys):
+    top_score_totals = Counter()
+    first_place_scores = []
+    hardest_difficulty_by_entity = build_hardest_difficulty_by_entity(
+        players,
+        score_key,
+        identity_keys,
+    )
+
+    for player in players:
+        player_name = player["player_name"]
+        for score in player.get(score_key, []):
             if score.get("position") == 1:
                 top_score_totals[player_name] += 1
                 first_place_scores.append((player_name, score))
@@ -193,11 +202,22 @@ def build_player_standings(players):
 def build_player_profiles(players, folder_whitelist, course_pack_whitelist):
     profiles = []
     player_profile_ids = {}
+    hardest_song_difficulty_by_entity = build_hardest_difficulty_by_entity(
+        players,
+        "song_scores",
+        ("section", "folder", "song"),
+    )
 
     for player_id, player in enumerate(players):
         player_name = player["player_name"]
         song_scores = [
-            {**score, "record_type": "song"}
+            {
+                **score,
+                "record_type": "song",
+                "is_most_difficult": score.get("difficulty") == hardest_song_difficulty_by_entity.get(
+                    (score.get("section"), score.get("folder"), score.get("song"))
+                ),
+            }
             for score in player.get("song_scores", [])
         ]
         course_scores = [
@@ -263,7 +283,6 @@ def generate_html_with_jinja():
         player_profiles=player_profiles,
         player_profile_ids=player_profile_ids,
         player_profile_score_limit=PLAYER_PROFILE_SCORE_LIMIT,
-        difficulty_order=DIFFICULTY_ORDER,
     )
     
     # Export completed build to disk

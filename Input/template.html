@@ -447,7 +447,7 @@
     </div>
 </div>
 
-<script id="player-profile-data" type="application/json">{{ {"profiles": player_profiles, "score_limit": player_profile_score_limit, "song_catalog": song_catalog, "difficulty_order": difficulty_order} | tojson }}</script>
+<script id="player-profile-data" type="application/json">{{ {"profiles": player_profiles, "score_limit": player_profile_score_limit, "song_catalog": song_catalog} | tojson }}</script>
 <script>
     const playerProfileData = JSON.parse(document.getElementById('player-profile-data').textContent);
     const playerProfiles = playerProfileData.profiles;
@@ -456,7 +456,6 @@
     );
     const playerProfileScoreLimit = playerProfileData.score_limit;
     const playerSongCatalog = playerProfileData.song_catalog;
-    const playerDifficultyOrder = playerProfileData.difficulty_order;
     const leaderboardTargets = new Map();
     document.querySelectorAll('.leaderboard-drawer').forEach(drawer => {
         const key = leaderboardKey(drawer.dataset.recordType, drawer.dataset);
@@ -669,25 +668,7 @@
     }
 
     function getMostDifficultSongScores(scores) {
-        const hardestDifficultyBySong = new Map();
-        scores.forEach(score => {
-            const difficultyRank = playerDifficultyOrder.indexOf(score.difficulty);
-            if (difficultyRank < 0) return;
-
-            const songKey = JSON.stringify([score.section, score.folder, score.song]);
-            const currentDifficulty = hardestDifficultyBySong.get(songKey);
-            if (
-                currentDifficulty === undefined
-                || difficultyRank > playerDifficultyOrder.indexOf(currentDifficulty)
-            ) {
-                hardestDifficultyBySong.set(songKey, score.difficulty);
-            }
-        });
-
-        return scores.filter(score => {
-            const songKey = JSON.stringify([score.section, score.folder, score.song]);
-            return score.difficulty === hardestDifficultyBySong.get(songKey);
-        });
+        return scores.filter(score => score.is_most_difficult);
     }
 
     function renderProfileScores() {

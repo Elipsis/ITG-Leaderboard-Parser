@@ -30682,11 +30682,20 @@
             date: '2011-09-07 19:51:08'
     - song_title: While Tha Rekkid Spinz
       difficulties_single:
+      - Beginner
       - Medium
       - Hard
       - Challenge
       difficulties_double: []
       leaderboards:
+        Beginner (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '70.73'
+            grade: Tier13
+            award: null
+            date: '2026-12-16 02:47:28'
         Medium (Single):
           type: single
           entries:
@@ -30811,11 +30820,29 @@
             date: '2011-01-16 22:48:36'
     - song_title: Zodiac
       difficulties_single:
+      - Beginner
+      - Easy
       - Medium
       - Hard
       - Challenge
       difficulties_double: []
       leaderboards:
+        Beginner (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '87.27'
+            grade: Tier08
+            award: SingleDigitW3
+            date: '2026-12-16 02:50:05'
+        Easy (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '65.00'
+            grade: Tier14
+            award: null
+            date: '2026-12-16 03:00:19'
         Medium (Single):
           type: single
           entries:

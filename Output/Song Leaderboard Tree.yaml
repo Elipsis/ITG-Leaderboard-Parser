@@ -5555,7 +5555,7 @@
         Easy (Single):
           type: single
           entries:
-          - player: QLCL
+          - player: QuillCollective
             percentage: '81.24'
             grade: Tier10
             award: FullComboW3
@@ -9864,7 +9864,7 @@
         Easy (Single):
           type: single
           entries:
-          - player: QLCL
+          - player: QuillCollective
             percentage: '84.67'
             grade: Tier09
             award: null
@@ -10368,7 +10368,7 @@
             grade: Tier09
             award: null
             date: '2011-02-06 02:48:49'
-          - player: QLCL
+          - player: QuillCollective
             percentage: '78.62'
             grade: Tier11
             award: null
@@ -11278,7 +11278,7 @@
         Easy (Single):
           type: single
           entries:
-          - player: QLCL
+          - player: QuillCollective
             percentage: '78.61'
             grade: Tier11
             award: null
@@ -11475,7 +11475,7 @@
         Medium (Single):
           type: single
           entries:
-          - player: QLCL
+          - player: QuillCollective
             percentage: '81.68'
             grade: Tier10
             award: null
@@ -14787,7 +14787,7 @@
             grade: Tier05
             award: FullComboW3
             date: '2013-03-27 09:32:58'
-          - player: QLCL
+          - player: QuillCollective
             percentage: '86.07'
             grade: Tier08
             award: null
@@ -15158,7 +15158,7 @@
         Easy (Single):
           type: single
           entries:
-          - player: QLCL
+          - player: QuillCollective
             percentage: '70.98'
             grade: Tier13
             award: null
@@ -16588,7 +16588,7 @@
             grade: Tier13
             award: null
             date: '2011-02-08 19:55:44'
-          - player: QLCL
+          - player: QuillCollective
             percentage: '68.91'
             grade: Tier13
             award: null
@@ -17010,7 +17010,7 @@
             grade: Tier11
             award: null
             date: '2011-02-05 16:00:57'
-          - player: QLCL
+          - player: QuillCollective
             percentage: '65.45'
             grade: Tier14
             award: null
@@ -18932,7 +18932,7 @@
         Medium (Single):
           type: single
           entries:
-          - player: QLCL
+          - player: QuillCollective
             percentage: '53.42'
             grade: Tier17
             award: null
@@ -20745,7 +20745,7 @@
         Easy (Single):
           type: single
           entries:
-          - player: QLCL
+          - player: QuillCollective
             percentage: '79.41'
             grade: Tier11
             award: null
@@ -20835,7 +20835,7 @@
         Easy (Single):
           type: single
           entries:
-          - player: QLCL
+          - player: QuillCollective
             percentage: '85.48'
             grade: Tier09
             award: null
@@ -20858,7 +20858,7 @@
             grade: Tier13
             award: null
             date: '2011-02-23 18:14:32'
-          - player: QLCL
+          - player: QuillCollective
             percentage: '69.03'
             grade: Tier13
             award: null
@@ -26029,7 +26029,7 @@
         Easy (Single):
           type: single
           entries:
-          - player: QLCL
+          - player: QuillCollective
             percentage: '73.44'
             grade: Tier12
             award: null
@@ -28350,7 +28350,7 @@
             grade: Tier10
             award: null
             date: '2011-02-09 20:49:37'
-          - player: QLCL
+          - player: QuillCollective
             percentage: '76.35'
             grade: Tier11
             award: null
@@ -34162,7 +34162,7 @@
         Easy (Single):
           type: single
           entries:
-          - player: QLCL
+          - player: QuillCollective
             percentage: '85.16'
             grade: Tier09
             award: null
@@ -38163,7 +38163,7 @@
             grade: Tier10
             award: null
             date: '2026-11-04 20:58:21'
-          - player: QLCL
+          - player: QuillCollective
             percentage: '76.74'
             grade: Tier11
             award: null

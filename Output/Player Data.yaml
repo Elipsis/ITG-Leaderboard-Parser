@@ -1,8 +1,8 @@
 - player_name: Elipsis
   initials:
   - '...'
-  total_scores: 974
-  top_scores: 906
+  total_scores: 979
+  top_scores: 911
   song_scores:
   - section: In The Groove
     folder: In The Groove
@@ -135,6 +135,16 @@
     date: '2012-02-06 20:42:51'
     position: 1
   - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 7th Mix
+    song: Try 2 Luv. U
+    difficulty: Hard
+    type: single
+    percentage: '99.77'
+    grade: Tier02
+    award: SingleDigitW2
+    date: '2026-12-25 00:30:31'
+    position: 1
+  - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Your Rain(RAGE MIX)
     difficulty: Hard
@@ -203,6 +213,16 @@
     grade: Tier02
     award: FullComboW2
     date: '2011-09-26 20:43:32'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 7th Mix
+    song: Love At First Sight
+    difficulty: Medium
+    type: single
+    percentage: '99.60'
+    grade: Tier02
+    award: SingleDigitW2
+    date: '2026-12-25 00:27:44'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution Ultramixes
@@ -285,6 +305,16 @@
     date: '2026-10-29 20:41:50'
     position: 1
   - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 4th Mix
+    song: EAT YOU UP
+    difficulty: Hard
+    type: single
+    percentage: '99.50'
+    grade: Tier02
+    award: SingleDigitW2
+    date: '2026-12-25 00:07:07'
+    position: 1
+  - section: Dance Dance Revolution
     folder: Dance Dance Revolution 6th Mix
     song: THE SHINING POLARIS
     difficulty: Hard
@@ -303,6 +333,16 @@
     grade: Tier02
     award: FullComboW2
     date: '2013-07-09 15:13:18'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 3rd Mix
+    song: byul
+    difficulty: Hard
+    type: single
+    percentage: '99.48'
+    grade: Tier02
+    award: SingleDigitW2
+    date: '2026-12-25 00:34:44'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
@@ -355,14 +395,14 @@
     date: '2011-08-16 22:01:59'
     position: 1
   - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 4th Mix
-    song: EAT YOU UP
+    folder: Dance Dance Revolution 7th Mix
+    song: Forever Sunshine
     difficulty: Hard
     type: single
-    percentage: '99.42'
+    percentage: '99.41'
     grade: Tier02
-    award: FullComboW2
-    date: '2011-10-01 00:17:44'
+    award: SingleDigitW2
+    date: '2026-12-25 00:19:15'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
@@ -423,6 +463,16 @@
     grade: Tier02
     award: FullComboW2
     date: '2012-01-29 20:46:49'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 3rd Mix
+    song: Silent Hill
+    difficulty: Hard
+    type: single
+    percentage: '99.32'
+    grade: Tier02
+    award: SingleDigitW2
+    date: '2026-12-24 23:53:41'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
@@ -565,6 +615,16 @@
     date: '2026-11-04 18:58:35'
     position: 1
   - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 7th Mix
+    song: Heaven
+    difficulty: Medium
+    type: single
+    percentage: '99.20'
+    grade: Tier02
+    award: FullComboW2
+    date: '2026-12-25 00:23:17'
+    position: 1
+  - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: BU DAM
     difficulty: Hard
@@ -593,6 +653,16 @@
     grade: Tier02
     award: FullComboW2
     date: '2011-03-26 14:43:55'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 1st Mix
+    song: THAT'S THE WAY (I LIKE IT)
+    difficulty: Hard
+    type: single
+    percentage: '99.18'
+    grade: Tier02
+    award: SingleDigitW2
+    date: '2026-12-25 00:12:27'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 4th Mix
@@ -785,6 +855,16 @@
     date: '2026-12-15 19:27:16'
     position: 1
   - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 7th Mix
+    song: I Need You
+    difficulty: Hard
+    type: single
+    percentage: '99.04'
+    grade: Tier02
+    award: FullComboW2
+    date: '2026-12-25 00:25:28'
+    position: 1
+  - section: Dance Dance Revolution
     folder: Dance Dance Revolution 9th Mix
     song: CENTERFOLD (130BPM move it remix)
     difficulty: Hard
@@ -823,6 +903,16 @@
     grade: Tier02
     award: FullComboW2
     date: '2013-11-05 06:09:42'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 3rd Mix
+    song: KEEP ON MOVIN'
+    difficulty: Hard
+    type: single
+    percentage: '99.01'
+    grade: Tier02
+    award: SingleDigitW2
+    date: '2026-12-25 00:47:35'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
@@ -945,16 +1035,6 @@
     date: '2011-11-28 19:40:07'
     position: 1
   - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 3rd Mix
-    song: Silent Hill
-    difficulty: Hard
-    type: single
-    percentage: '98.94'
-    grade: Tier03
-    award: OneW3
-    date: '2026-10-25 13:36:30'
-    position: 1
-  - section: Dance Dance Revolution
     folder: Dance Dance Revolution 4th Mix
     song: cafe
     difficulty: Hard
@@ -1003,26 +1083,6 @@
     grade: Tier03
     award: FullComboW2
     date: '2026-12-05 15:05:18'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 7th Mix
-    song: Forever Sunshine
-    difficulty: Hard
-    type: single
-    percentage: '98.92'
-    grade: Tier03
-    award: FullComboW2
-    date: '2026-10-29 18:24:02'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 1st Mix
-    song: THAT'S THE WAY (I LIKE IT)
-    difficulty: Hard
-    type: single
-    percentage: '98.92'
-    grade: Tier03
-    award: FullComboW2
-    date: '2011-11-21 20:16:19'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
@@ -1753,16 +1813,6 @@
     grade: Tier03
     award: FullComboW2
     date: '2011-02-28 19:23:02'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 7th Mix
-    song: I Need You
-    difficulty: Hard
-    type: single
-    percentage: '98.56'
-    grade: Tier03
-    award: FullComboW2
-    date: '2013-07-09 15:39:18'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
@@ -2586,16 +2636,6 @@
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
-    song: Try 2 Luv. U
-    difficulty: Hard
-    type: single
-    percentage: '98.23'
-    grade: Tier03
-    award: FullComboW2
-    date: '2011-02-13 00:58:39'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 7th Mix
     song: ever snow
     difficulty: Hard
     type: single
@@ -2663,6 +2703,16 @@
     grade: Tier03
     award: FullComboW2
     date: '2011-11-21 20:51:12'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 3rd Mix
+    song: HERO (KCP DISCOTIQUE MIX)
+    difficulty: Hard
+    type: single
+    percentage: '98.19'
+    grade: Tier03
+    award: FullComboW2
+    date: '2026-12-25 00:43:44'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
@@ -2763,6 +2813,16 @@
     grade: Tier03
     award: FullComboW2
     date: '2026-02-24 20:14:25'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 3rd Mix
+    song: DROP THE BOMB
+    difficulty: Medium
+    type: single
+    percentage: '98.15'
+    grade: Tier03
+    award: OneW3
+    date: '2026-12-25 00:40:01'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
@@ -3073,6 +3133,16 @@
     grade: Tier03
     award: FullComboW2
     date: '2026-12-02 18:32:49'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 3rd Mix
+    song: DAM DARIRAM
+    difficulty: Medium
+    type: single
+    percentage: '97.99'
+    grade: Tier04
+    award: FullComboW2
+    date: '2026-12-25 00:37:20'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution Ultramixes
@@ -3715,6 +3785,16 @@
     date: '2026-11-09 18:12:10'
     position: 1
   - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: GET UP'N MOVE
+    difficulty: Hard
+    type: single
+    percentage: '97.65'
+    grade: Tier04
+    award: FullComboW2
+    date: '2026-12-24 23:49:48'
+    position: 1
+  - section: Dance Dance Revolution
     folder: Dance Dance Revolution Ultramixes
     song: i feel... T.O.Y. Remix
     difficulty: Hard
@@ -3723,6 +3803,16 @@
     grade: Tier04
     award: FullComboW2
     date: '2012-11-12 22:26:52'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 8th Mix
+    song: Dance Dance Revolution
+    difficulty: Easy
+    type: single
+    percentage: '97.64'
+    grade: Tier04
+    award: FullComboW2
+    date: '2026-12-24 23:44:09'
     position: 1
   - section: Other
     folder: Unofficial
@@ -3813,6 +3903,16 @@
     grade: Tier04
     award: FullComboW2
     date: '2011-01-19 23:54:42'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove Rebirth
+    song: Journey
+    difficulty: Challenge
+    type: single
+    percentage: '97.58'
+    grade: Tier04
+    award: SingleDigitW3
+    date: '2026-12-25 00:02:53'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution Ultramixes
@@ -3945,16 +4045,6 @@
     date: '2011-02-16 19:20:08'
     position: 1
   - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 3rd Mix
-    song: HERO (KCP DISCOTIQUE MIX)
-    difficulty: Hard
-    type: single
-    percentage: '97.51'
-    grade: Tier04
-    award: FullComboW3
-    date: '2011-02-09 19:45:42'
-    position: 1
-  - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: Bloody Tears (IIDX EDITION)
     difficulty: Hard
@@ -3983,16 +4073,6 @@
     grade: Tier04
     award: FullComboW3
     date: '2011-05-16 21:36:28'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 2nd Mix
-    song: GET UP'N MOVE
-    difficulty: Hard
-    type: single
-    percentage: '97.50'
-    grade: Tier04
-    award: OneW3
-    date: '2026-11-09 17:53:50'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
@@ -4363,16 +4443,6 @@
     grade: Tier04
     award: FullComboW3
     date: '2013-04-12 17:45:31'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 3rd Mix
-    song: KEEP ON MOVIN'
-    difficulty: Hard
-    type: single
-    percentage: '97.26'
-    grade: Tier04
-    award: FullComboW2
-    date: '2026-10-15 02:21:04'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
@@ -4983,16 +5053,6 @@
     grade: Tier04
     award: FullComboW3
     date: '2012-02-20 21:08:10'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove Rebirth
-    song: Journey
-    difficulty: Challenge
-    type: single
-    percentage: '96.79'
-    grade: Tier04
-    award: OneW3
-    date: '2026-12-15 19:50:40'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
@@ -6173,16 +6233,6 @@
     grade: Tier05
     award: FullComboW3
     date: '2011-01-30 21:43:04'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 3rd Mix
-    song: byul
-    difficulty: Hard
-    type: single
-    percentage: '95.61'
-    grade: Tier05
-    award: FullComboW3
-    date: '2011-07-15 22:01:45'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 5th Mix
@@ -9869,7 +9919,7 @@
   initials:
   - LONE
   total_scores: 1324
-  top_scores: 484
+  top_scores: 480
   song_scores:
   - section: In The Groove
     folder: In The Groove 2
@@ -13930,7 +13980,7 @@
     grade: Tier08
     award: null
     date: '2011-01-24 19:52:04'
-    position: 1
+    position: 2
   - section: In The Groove
     folder: In The Groove 2
     song: Determinator
@@ -14620,7 +14670,7 @@
     grade: Tier08
     award: null
     date: '2011-02-23 17:03:29'
-    position: 1
+    position: 2
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution Ultramixes
     song: BALLAD FOR YOU
@@ -15190,7 +15240,7 @@
     grade: Tier09
     award: null
     date: '2011-02-05 15:30:22'
-    position: 1
+    position: 2
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 9th Mix
     song: Feelings Won't Fade (Extend Trance Mix)
@@ -17970,7 +18020,7 @@
     grade: Tier11
     award: null
     date: '2011-02-03 19:34:00'
-    position: 1
+    position: 2
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: SUNRISE(JASON NEVINS REMIX)
@@ -25197,7 +25247,7 @@
     grade: Tier10
     award: null
     date: '2011-06-19 19:56:02'
-    position: 2
+    position: 3
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 9th Mix
     song: CAN'T STOP FALLIN' IN LOVE (super euro version)
@@ -29967,7 +30017,7 @@
     grade: Tier14
     award: null
     date: '2011-03-15 20:18:59'
-    position: 3
+    position: 4
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 4th Mix
     song: Let the beat hit em!
@@ -31317,7 +31367,7 @@
     grade: Tier15
     award: null
     date: '2011-09-05 21:03:15'
-    position: 3
+    position: 4
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 6th Mix
     song: BYE BYE BABY BALLOON
@@ -33364,7 +33414,7 @@
     grade: Tier10
     award: null
     date: '2011-02-09 19:43:27'
-    position: 2
+    position: 3
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 4th Mix
     song: Don't Stop! (AMD 2nd MIX)
@@ -34084,7 +34134,7 @@
     grade: Tier11
     award: null
     date: '2011-01-22 00:12:39'
-    position: 2
+    position: 3
   - section: In The Groove
     folder: In The Groove 2
     song: Ride the Bass
@@ -36624,7 +36674,7 @@
     grade: Tier14
     award: null
     date: '2011-02-16 20:55:18'
-    position: 2
+    position: 3
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 6th Mix
     song: DO YOU REMEMBER ME
@@ -37818,8 +37868,8 @@
     position: 5
 - player_name: MLS
   initials:
-  - MLS
   - MONT
+  - MLS
   total_scores: 169
   top_scores: 46
   song_scores:
@@ -45675,6 +45725,583 @@
     award: null
     date: '2011-05-20 22:09:32'
     position: 5
+- player_name: BDDD
+  initials:
+  - BDDD
+  total_scores: 57
+  top_scores: 29
+  song_scores:
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: R3 (CLUB ANOTHER VER.)
+    difficulty: Easy
+    type: single
+    percentage: '86.95'
+    grade: Tier08
+    award: null
+    date: '2026-12-02 20:05:53'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 4th Mix
+    song: EAT YOU UP
+    difficulty: Medium
+    type: single
+    percentage: '84.37'
+    grade: Tier09
+    award: FullComboW3
+    date: '2026-12-25 00:07:07'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: DEEP IN YOU
+    difficulty: Easy
+    type: single
+    percentage: '83.33'
+    grade: Tier09
+    award: null
+    date: '2026-12-02 19:18:51'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 6th Mix
+    song: THE SHINING POLARIS
+    difficulty: Medium
+    type: single
+    percentage: '80.44'
+    grade: Tier10
+    award: null
+    date: '2026-12-25 00:14:43'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 3rd Mix
+    song: THE RACE
+    difficulty: Easy
+    type: single
+    percentage: '80.13'
+    grade: Tier10
+    award: null
+    date: '2026-10-22 19:57:42'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 6th Mix
+    song: FLASH IN THE NIGHT
+    difficulty: Medium
+    type: single
+    percentage: '79.79'
+    grade: Tier11
+    award: null
+    date: '2026-12-15 20:42:50'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 3rd Mix
+    song: TURN ME ON (HEAVENLY MIX)
+    difficulty: Easy
+    type: single
+    percentage: '79.15'
+    grade: Tier11
+    award: null
+    date: '2026-10-22 20:01:53'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 4th Mix
+    song: Let's talk it over
+    difficulty: Medium
+    type: single
+    percentage: '78.06'
+    grade: Tier11
+    award: null
+    date: '2026-10-22 21:03:08'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 4th Mix
+    song: DREAM A DREAM
+    difficulty: Easy
+    type: single
+    percentage: '77.71'
+    grade: Tier11
+    award: null
+    date: '2026-11-04 18:30:49'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 3rd Mix
+    song: Silent Hill
+    difficulty: Easy
+    type: single
+    percentage: '77.60'
+    grade: Tier11
+    award: null
+    date: '2026-12-24 23:53:41'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: R3
+    difficulty: Easy
+    type: single
+    percentage: '77.26'
+    grade: Tier11
+    award: null
+    date: '2026-12-02 19:47:25'
+    position: 3
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 4th Mix
+    song: DAM DARIRAM (KCP MIX)
+    difficulty: Easy
+    type: single
+    percentage: '77.05'
+    grade: Tier11
+    award: null
+    date: '2026-11-04 19:12:13'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 8th Mix
+    song: Gamelan de Couple
+    difficulty: Medium
+    type: single
+    percentage: '76.57'
+    grade: Tier11
+    award: null
+    date: '2026-11-04 20:01:09'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: GET UP'N MOVE
+    difficulty: Easy
+    type: single
+    percentage: '74.62'
+    grade: Tier12
+    award: null
+    date: '2026-12-24 23:49:48'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 7th Mix
+    song: Heaven
+    difficulty: Medium
+    type: single
+    percentage: '74.07'
+    grade: Tier12
+    award: null
+    date: '2026-12-25 00:23:17'
+    position: 4
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 6th Mix
+    song: Sandstorm
+    difficulty: Medium
+    type: single
+    percentage: '73.33'
+    grade: Tier12
+    award: null
+    date: '2026-12-15 20:44:55'
+    position: 4
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: PERFECT FREE
+    difficulty: Easy
+    type: single
+    percentage: '73.02'
+    grade: Tier12
+    award: null
+    date: '2026-12-02 19:45:23'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 9th Mix
+    song: Morning Glory
+    difficulty: Medium
+    type: single
+    percentage: '72.76'
+    grade: Tier12
+    award: null
+    date: '2026-12-15 19:18:22'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 1st Mix
+    song: THAT'S THE WAY (I LIKE IT)
+    difficulty: Hard
+    type: single
+    percentage: '72.70'
+    grade: Tier12
+    award: null
+    date: '2026-12-25 00:12:27'
+    position: 5
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 4th Mix
+    song: IF YOU WERE HERE (B4 ZA BEAT MIX)
+    difficulty: Easy
+    type: single
+    percentage: '72.41'
+    grade: Tier12
+    award: null
+    date: '2026-11-04 18:28:34'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 4th Mix
+    song: BOYS (EURO MIX)
+    difficulty: Easy
+    type: single
+    percentage: '72.25'
+    grade: Tier12
+    award: null
+    date: '2026-11-04 19:10:14'
+    position: 3
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 4th Mix
+    song: cafe
+    difficulty: Medium
+    type: single
+    percentage: '70.99'
+    grade: Tier13
+    award: null
+    date: '2026-12-15 18:39:20'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: special energy
+    difficulty: Easy
+    type: single
+    percentage: '69.92'
+    grade: Tier13
+    award: null
+    date: '2026-12-02 20:08:00'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 6th Mix
+    song: SOMEWHERE OVER THE RAINBOW
+    difficulty: Medium
+    type: single
+    percentage: '69.75'
+    grade: Tier13
+    award: null
+    date: '2026-12-15 20:47:01'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: GAMBOL
+    difficulty: Medium
+    type: single
+    percentage: '69.49'
+    grade: Tier13
+    award: null
+    date: '2026-12-02 18:32:49'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: LOVE SO GROOVY (CLUB 2P VER.)
+    difficulty: Medium
+    type: single
+    percentage: '69.19'
+    grade: Tier13
+    award: null
+    date: '2026-12-02 18:30:59'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 8th Mix
+    song: TwinBee ~Generation X~
+    difficulty: Hard
+    type: single
+    percentage: '69.18'
+    grade: Tier13
+    award: null
+    date: '2026-11-04 18:40:34'
+    position: 9
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 8th Mix
+    song: A Stupid Barber
+    difficulty: Medium
+    type: single
+    percentage: '68.95'
+    grade: Tier13
+    award: null
+    date: '2026-12-15 19:54:55'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 3rd Mix
+    song: byul
+    difficulty: Hard
+    type: single
+    percentage: '68.57'
+    grade: Tier13
+    award: null
+    date: '2026-12-25 00:32:49'
+    position: 3
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 6th Mix
+    song: I Like To Move It
+    difficulty: Medium
+    type: single
+    percentage: '68.35'
+    grade: Tier13
+    award: null
+    date: '2026-12-15 21:42:22'
+    position: 4
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 3rd Mix
+    song: BUMBLE BEE
+    difficulty: Easy
+    type: single
+    percentage: '67.97'
+    grade: Tier14
+    award: null
+    date: '2026-10-22 19:12:37'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 4th Mix
+    song: CAN'T STOP FALLIN' IN LOVE
+    difficulty: Medium
+    type: single
+    percentage: '67.91'
+    grade: Tier14
+    award: null
+    date: '2026-12-15 18:41:18'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove Rebirth
+    song: Journey
+    difficulty: Medium
+    type: single
+    percentage: '66.80'
+    grade: Tier14
+    award: null
+    date: '2026-12-25 00:00:04'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 7th Mix
+    song: I Need You
+    difficulty: Hard
+    type: single
+    percentage: '66.02'
+    grade: Tier14
+    award: null
+    date: '2026-12-25 00:25:28'
+    position: 4
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 3rd Mix
+    song: DROP THE BOMB
+    difficulty: Easy
+    type: single
+    percentage: '65.75'
+    grade: Tier14
+    award: null
+    date: '2026-10-22 19:14:54'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 4th Mix
+    song: GOTCHA (The Theme from STARSKY & HUTCH)
+    difficulty: Medium
+    type: single
+    percentage: '65.69'
+    grade: Tier14
+    award: null
+    date: '2026-10-22 21:01:03'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: BOOM BOOM DOLLAR
+    difficulty: Medium
+    type: single
+    percentage: '65.51'
+    grade: Tier14
+    award: null
+    date: '2026-12-02 18:57:11'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 8th Mix
+    song: BIZARRE LOVE TRIANGLE
+    difficulty: Medium
+    type: single
+    percentage: '64.71'
+    grade: Tier14
+    award: null
+    date: '2026-12-15 19:57:12'
+    position: 3
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 7th Mix
+    song: Love At First Sight
+    difficulty: Medium
+    type: single
+    percentage: '64.47'
+    grade: Tier14
+    award: null
+    date: '2026-12-25 00:27:44'
+    position: 5
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 3rd Mix
+    song: DROP THE BOMB
+    difficulty: Medium
+    type: single
+    percentage: '64.11'
+    grade: Tier14
+    award: null
+    date: '2026-12-25 00:40:01'
+    position: 4
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 5th Mix
+    song: AGAINST ALL ODDS (Definitive MIX)
+    difficulty: Medium
+    type: single
+    percentage: '64.00'
+    grade: Tier14
+    award: null
+    date: '2026-12-02 20:29:18'
+    position: 1
+  - section: Other
+    folder: Unofficial
+    song: Scars of Time
+    difficulty: Easy
+    type: single
+    percentage: '63.63'
+    grade: Tier15
+    award: null
+    date: '2026-11-04 20:55:14'
+    position: 3
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: I believe in miracles
+    difficulty: Easy
+    type: single
+    percentage: '61.49'
+    grade: Tier15
+    award: null
+    date: '2026-12-02 19:21:21'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 3rd Mix
+    song: think ya better D
+    difficulty: Medium
+    type: single
+    percentage: '61.46'
+    grade: Tier15
+    award: null
+    date: '2026-10-22 19:59:46'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 5th Mix
+    song: Abyss
+    difficulty: Medium
+    type: single
+    percentage: '59.82'
+    grade: Tier16
+    award: null
+    date: '2026-11-04 20:52:08'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 3rd Mix
+    song: holiday
+    difficulty: Medium
+    type: single
+    percentage: '59.44'
+    grade: Tier16
+    award: null
+    date: '2026-12-25 00:45:40'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 6th Mix
+    song: DIVE (more deep & deeper style)
+    difficulty: Medium
+    type: single
+    percentage: '59.39'
+    grade: Tier16
+    award: null
+    date: '2026-12-15 18:14:07'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 4th Mix
+    song: CONGA FEELING
+    difficulty: Medium
+    type: single
+    percentage: '59.31'
+    grade: Tier16
+    award: null
+    date: '2026-12-15 19:15:01'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 3rd Mix
+    song: IN THE NAVY '99 (XXL Disaster Remix)
+    difficulty: Easy
+    type: single
+    percentage: '59.09'
+    grade: Tier16
+    award: null
+    date: '2026-10-22 19:17:15'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove 2
+    song: The Message
+    difficulty: Medium
+    type: single
+    percentage: '58.66'
+    grade: Tier16
+    award: null
+    date: '2026-11-04 20:05:54'
+    position: 3
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 8th Mix
+    song: Look To The Sky (True Color Mix)
+    difficulty: Medium
+    type: single
+    percentage: '58.09'
+    grade: Tier16
+    award: null
+    date: '2026-12-15 19:59:34'
+    position: 4
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 4th Mix
+    song: b4u
+    difficulty: Medium
+    type: single
+    percentage: '57.64'
+    grade: Tier16
+    award: null
+    date: '2026-12-02 20:59:08'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 1st Mix
+    song: HAVE YOU NEVER BEEN MELLOW
+    difficulty: Hard
+    type: single
+    percentage: '56.02'
+    grade: Tier16
+    award: null
+    date: '2026-12-02 18:52:56'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: hero
+    difficulty: Easy
+    type: single
+    percentage: '55.64'
+    grade: Tier16
+    award: null
+    date: '2026-12-24 23:47:29'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: 22DUNK
+    difficulty: Easy
+    type: single
+    percentage: '55.52'
+    grade: Tier16
+    award: null
+    date: '2026-12-02 18:55:01'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Da Roots
+    difficulty: Medium
+    type: single
+    percentage: '53.41'
+    grade: Tier17
+    award: null
+    date: '2026-11-04 19:14:58'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: OVERDOSER
+    difficulty: Medium
+    type: single
+    percentage: '51.79'
+    grade: Tier17
+    award: null
+    date: '2026-12-02 19:43:25'
+    position: 2
+  course_scores: []
 - player_name: MMM
   initials:
   - MMM
@@ -46181,463 +46808,6 @@
     award: null
     date: '2017-05-03 14:31:09'
     position: 1
-  course_scores: []
-- player_name: BDDD
-  initials:
-  - BDDD
-  total_scores: 45
-  top_scores: 24
-  song_scores:
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 2nd Mix
-    song: R3 (CLUB ANOTHER VER.)
-    difficulty: Easy
-    type: single
-    percentage: '86.95'
-    grade: Tier08
-    award: null
-    date: '2026-12-02 20:05:53'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 2nd Mix
-    song: DEEP IN YOU
-    difficulty: Easy
-    type: single
-    percentage: '83.33'
-    grade: Tier09
-    award: null
-    date: '2026-12-02 19:18:51'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 3rd Mix
-    song: THE RACE
-    difficulty: Easy
-    type: single
-    percentage: '80.13'
-    grade: Tier10
-    award: null
-    date: '2026-10-22 19:57:42'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 6th Mix
-    song: FLASH IN THE NIGHT
-    difficulty: Medium
-    type: single
-    percentage: '79.79'
-    grade: Tier11
-    award: null
-    date: '2026-12-15 20:42:50'
-    position: 2
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 3rd Mix
-    song: TURN ME ON (HEAVENLY MIX)
-    difficulty: Easy
-    type: single
-    percentage: '79.15'
-    grade: Tier11
-    award: null
-    date: '2026-10-22 20:01:53'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 4th Mix
-    song: Let's talk it over
-    difficulty: Medium
-    type: single
-    percentage: '78.06'
-    grade: Tier11
-    award: null
-    date: '2026-10-22 21:03:08'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 4th Mix
-    song: DREAM A DREAM
-    difficulty: Easy
-    type: single
-    percentage: '77.71'
-    grade: Tier11
-    award: null
-    date: '2026-11-04 18:30:49'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 2nd Mix
-    song: R3
-    difficulty: Easy
-    type: single
-    percentage: '77.26'
-    grade: Tier11
-    award: null
-    date: '2026-12-02 19:47:25'
-    position: 3
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 4th Mix
-    song: DAM DARIRAM (KCP MIX)
-    difficulty: Easy
-    type: single
-    percentage: '77.05'
-    grade: Tier11
-    award: null
-    date: '2026-11-04 19:12:13'
-    position: 2
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 8th Mix
-    song: Gamelan de Couple
-    difficulty: Medium
-    type: single
-    percentage: '76.57'
-    grade: Tier11
-    award: null
-    date: '2026-11-04 20:01:09'
-    position: 2
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 6th Mix
-    song: Sandstorm
-    difficulty: Medium
-    type: single
-    percentage: '73.33'
-    grade: Tier12
-    award: null
-    date: '2026-12-15 20:44:55'
-    position: 4
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 2nd Mix
-    song: PERFECT FREE
-    difficulty: Easy
-    type: single
-    percentage: '73.02'
-    grade: Tier12
-    award: null
-    date: '2026-12-02 19:45:23'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 9th Mix
-    song: Morning Glory
-    difficulty: Medium
-    type: single
-    percentage: '72.76'
-    grade: Tier12
-    award: null
-    date: '2026-12-15 19:18:22'
-    position: 2
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 4th Mix
-    song: IF YOU WERE HERE (B4 ZA BEAT MIX)
-    difficulty: Easy
-    type: single
-    percentage: '72.41'
-    grade: Tier12
-    award: null
-    date: '2026-11-04 18:28:34'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 4th Mix
-    song: BOYS (EURO MIX)
-    difficulty: Easy
-    type: single
-    percentage: '72.25'
-    grade: Tier12
-    award: null
-    date: '2026-11-04 19:10:14'
-    position: 3
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 4th Mix
-    song: EAT YOU UP
-    difficulty: Medium
-    type: single
-    percentage: '71.75'
-    grade: Tier13
-    award: null
-    date: '2026-12-15 18:43:17'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 4th Mix
-    song: cafe
-    difficulty: Medium
-    type: single
-    percentage: '70.99'
-    grade: Tier13
-    award: null
-    date: '2026-12-15 18:39:20'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 2nd Mix
-    song: special energy
-    difficulty: Easy
-    type: single
-    percentage: '69.92'
-    grade: Tier13
-    award: null
-    date: '2026-12-02 20:08:00'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 6th Mix
-    song: SOMEWHERE OVER THE RAINBOW
-    difficulty: Medium
-    type: single
-    percentage: '69.75'
-    grade: Tier13
-    award: null
-    date: '2026-12-15 20:47:01'
-    position: 2
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 2nd Mix
-    song: GAMBOL
-    difficulty: Medium
-    type: single
-    percentage: '69.49'
-    grade: Tier13
-    award: null
-    date: '2026-12-02 18:32:49'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 2nd Mix
-    song: LOVE SO GROOVY (CLUB 2P VER.)
-    difficulty: Medium
-    type: single
-    percentage: '69.19'
-    grade: Tier13
-    award: null
-    date: '2026-12-02 18:30:59'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 8th Mix
-    song: TwinBee ~Generation X~
-    difficulty: Hard
-    type: single
-    percentage: '69.18'
-    grade: Tier13
-    award: null
-    date: '2026-11-04 18:40:34'
-    position: 9
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 8th Mix
-    song: A Stupid Barber
-    difficulty: Medium
-    type: single
-    percentage: '68.95'
-    grade: Tier13
-    award: null
-    date: '2026-12-15 19:54:55'
-    position: 2
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 6th Mix
-    song: I Like To Move It
-    difficulty: Medium
-    type: single
-    percentage: '68.35'
-    grade: Tier13
-    award: null
-    date: '2026-12-15 21:42:22'
-    position: 4
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 3rd Mix
-    song: BUMBLE BEE
-    difficulty: Easy
-    type: single
-    percentage: '67.97'
-    grade: Tier14
-    award: null
-    date: '2026-10-22 19:12:37'
-    position: 2
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 4th Mix
-    song: CAN'T STOP FALLIN' IN LOVE
-    difficulty: Medium
-    type: single
-    percentage: '67.91'
-    grade: Tier14
-    award: null
-    date: '2026-12-15 18:41:18'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 3rd Mix
-    song: DROP THE BOMB
-    difficulty: Easy
-    type: single
-    percentage: '65.75'
-    grade: Tier14
-    award: null
-    date: '2026-10-22 19:14:54'
-    position: 2
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 4th Mix
-    song: GOTCHA (The Theme from STARSKY & HUTCH)
-    difficulty: Medium
-    type: single
-    percentage: '65.69'
-    grade: Tier14
-    award: null
-    date: '2026-10-22 21:01:03'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 2nd Mix
-    song: BOOM BOOM DOLLAR
-    difficulty: Medium
-    type: single
-    percentage: '65.51'
-    grade: Tier14
-    award: null
-    date: '2026-12-02 18:57:11'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 8th Mix
-    song: BIZARRE LOVE TRIANGLE
-    difficulty: Medium
-    type: single
-    percentage: '64.71'
-    grade: Tier14
-    award: null
-    date: '2026-12-15 19:57:12'
-    position: 3
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 5th Mix
-    song: AGAINST ALL ODDS (Definitive MIX)
-    difficulty: Medium
-    type: single
-    percentage: '64.00'
-    grade: Tier14
-    award: null
-    date: '2026-12-02 20:29:18'
-    position: 1
-  - section: Other
-    folder: Unofficial
-    song: Scars of Time
-    difficulty: Easy
-    type: single
-    percentage: '63.63'
-    grade: Tier15
-    award: null
-    date: '2026-11-04 20:55:14'
-    position: 3
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 2nd Mix
-    song: I believe in miracles
-    difficulty: Easy
-    type: single
-    percentage: '61.49'
-    grade: Tier15
-    award: null
-    date: '2026-12-02 19:21:21'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 3rd Mix
-    song: think ya better D
-    difficulty: Medium
-    type: single
-    percentage: '61.46'
-    grade: Tier15
-    award: null
-    date: '2026-10-22 19:59:46'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 5th Mix
-    song: Abyss
-    difficulty: Medium
-    type: single
-    percentage: '59.82'
-    grade: Tier16
-    award: null
-    date: '2026-11-04 20:52:08'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 6th Mix
-    song: DIVE (more deep & deeper style)
-    difficulty: Medium
-    type: single
-    percentage: '59.39'
-    grade: Tier16
-    award: null
-    date: '2026-12-15 18:14:07'
-    position: 2
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 4th Mix
-    song: CONGA FEELING
-    difficulty: Medium
-    type: single
-    percentage: '59.31'
-    grade: Tier16
-    award: null
-    date: '2026-12-15 19:15:01'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 3rd Mix
-    song: IN THE NAVY '99 (XXL Disaster Remix)
-    difficulty: Easy
-    type: single
-    percentage: '59.09'
-    grade: Tier16
-    award: null
-    date: '2026-10-22 19:17:15'
-    position: 2
-  - section: In The Groove
-    folder: In The Groove 2
-    song: The Message
-    difficulty: Medium
-    type: single
-    percentage: '58.66'
-    grade: Tier16
-    award: null
-    date: '2026-11-04 20:05:54'
-    position: 3
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 8th Mix
-    song: Look To The Sky (True Color Mix)
-    difficulty: Medium
-    type: single
-    percentage: '58.09'
-    grade: Tier16
-    award: null
-    date: '2026-12-15 19:59:34'
-    position: 4
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 4th Mix
-    song: b4u
-    difficulty: Medium
-    type: single
-    percentage: '57.64'
-    grade: Tier16
-    award: null
-    date: '2026-12-02 20:59:08'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 1st Mix
-    song: HAVE YOU NEVER BEEN MELLOW
-    difficulty: Hard
-    type: single
-    percentage: '56.02'
-    grade: Tier16
-    award: null
-    date: '2026-12-02 18:52:56'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 2nd Mix
-    song: 22DUNK
-    difficulty: Easy
-    type: single
-    percentage: '55.52'
-    grade: Tier16
-    award: null
-    date: '2026-12-02 18:55:01'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Da Roots
-    difficulty: Medium
-    type: single
-    percentage: '53.41'
-    grade: Tier17
-    award: null
-    date: '2026-11-04 19:14:58'
-    position: 2
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 2nd Mix
-    song: OVERDOSER
-    difficulty: Medium
-    type: single
-    percentage: '51.79'
-    grade: Tier17
-    award: null
-    date: '2026-12-02 19:43:25'
-    position: 2
   course_scores: []
 - player_name: DLAU
   initials:
@@ -48947,7 +49117,7 @@
     grade: Tier13
     award: null
     date: '2018-05-12 19:11:03'
-    position: 3
+    position: 5
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: fire
@@ -49027,7 +49197,7 @@
     grade: Tier17
     award: null
     date: '2025-12-21 17:11:34'
-    position: 7
+    position: 8
   course_scores: []
 - player_name: ZEL
   initials:
@@ -50583,7 +50753,7 @@
     grade: Tier15
     award: null
     date: '2025-12-16 15:10:18'
-    position: 5
+    position: 6
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 6th Mix
     song: I Like To Move It
@@ -51178,7 +51348,7 @@
     grade: Tier16
     award: null
     date: '2026-02-26 18:53:44'
-    position: 6
+    position: 7
   course_scores: []
 - player_name: M
   initials:

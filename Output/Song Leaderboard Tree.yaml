@@ -489,10 +489,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '98.92'
-            grade: Tier03
-            award: FullComboW2
-            date: '2011-11-21 20:16:19'
+            percentage: '99.18'
+            grade: Tier02
+            award: SingleDigitW2
+            date: '2026-12-25 00:12:27'
           - player: MXI
             percentage: '88.11'
             grade: Tier08
@@ -508,6 +508,11 @@
             grade: Tier09
             award: null
             date: '2011-07-23 01:18:54'
+          - player: BDDD
+            percentage: '72.70'
+            grade: Tier12
+            award: null
+            date: '2026-12-25 00:12:27'
           - player: D
             percentage: '63.51'
             grade: Tier15
@@ -1513,10 +1518,19 @@
             date: '2012-01-15 19:26:39'
     - song_title: GET UP'N MOVE
       difficulties_single:
+      - Easy
       - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Easy (Single):
+          type: single
+          entries:
+          - player: BDDD
+            percentage: '74.62'
+            grade: Tier12
+            award: null
+            date: '2026-12-24 23:49:48'
         Medium (Single):
           type: single
           entries:
@@ -1529,10 +1543,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '97.50'
+            percentage: '97.65'
             grade: Tier04
-            award: OneW3
-            date: '2026-11-09 17:53:50'
+            award: FullComboW2
+            date: '2026-12-24 23:49:48'
           - player: LONE
             percentage: '77.97'
             grade: Tier11
@@ -1598,6 +1612,11 @@
             grade: Tier16
             award: null
             date: '2026-02-24 20:59:21'
+          - player: BDDD
+            percentage: '55.64'
+            grade: Tier16
+            award: null
+            date: '2026-12-24 23:47:29'
         Medium (Single):
           type: single
           entries:
@@ -3333,15 +3352,20 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '95.61'
-            grade: Tier05
-            award: FullComboW3
-            date: '2011-07-15 22:01:45'
+            percentage: '99.48'
+            grade: Tier02
+            award: SingleDigitW2
+            date: '2026-12-25 00:34:44'
           - player: LONE
             percentage: '82.04'
             grade: Tier10
             award: FullComboW3
             date: '2011-07-15 22:01:45'
+          - player: BDDD
+            percentage: '68.57'
+            grade: Tier13
+            award: null
+            date: '2026-12-25 00:32:49'
     - song_title: CAPTAIN JACK (GRANDALE REMIX)
       difficulties_single:
       - Easy
@@ -3501,6 +3525,11 @@
         Medium (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '97.99'
+            grade: Tier04
+            award: FullComboW2
+            date: '2026-12-25 00:37:20'
           - player: LONE
             percentage: '86.48'
             grade: Tier08
@@ -3716,6 +3745,11 @@
         Medium (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '98.15'
+            grade: Tier03
+            award: OneW3
+            date: '2026-12-25 00:40:01'
           - player: LONE
             percentage: '79.50'
             grade: Tier11
@@ -3726,6 +3760,11 @@
             grade: Tier14
             award: null
             date: '2011-02-16 20:55:18'
+          - player: BDDD
+            percentage: '64.11'
+            grade: Tier14
+            award: null
+            date: '2026-12-25 00:40:01'
         Hard (Single):
           type: single
           entries:
@@ -4066,10 +4105,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '97.51'
-            grade: Tier04
-            award: FullComboW3
-            date: '2011-02-09 19:45:42'
+            percentage: '98.19'
+            grade: Tier03
+            award: FullComboW2
+            date: '2026-12-25 00:43:44'
           - player: BMM
             percentage: '95.97'
             grade: Tier05
@@ -4098,6 +4137,7 @@
     - song_title: holiday
       difficulties_single:
       - Easy
+      - Medium
       - Hard
       difficulties_double: []
       leaderboards:
@@ -4119,6 +4159,14 @@
             grade: Tier17
             award: null
             date: '2025-12-16 16:24:17'
+        Medium (Single):
+          type: single
+          entries:
+          - player: BDDD
+            percentage: '59.44'
+            grade: Tier16
+            award: null
+            date: '2026-12-25 00:45:40'
         Hard (Single):
           type: single
           entries:
@@ -4256,10 +4304,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '97.26'
-            grade: Tier04
-            award: FullComboW2
-            date: '2026-10-15 02:21:04'
+            percentage: '99.01'
+            grade: Tier02
+            award: SingleDigitW2
+            date: '2026-12-25 00:47:35'
           - player: JILL
             percentage: '86.01'
             grade: Tier08
@@ -4552,10 +4600,19 @@
             date: '2013-01-05 23:06:21'
     - song_title: Silent Hill
       difficulties_single:
+      - Easy
       - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Easy (Single):
+          type: single
+          entries:
+          - player: BDDD
+            percentage: '77.60'
+            grade: Tier11
+            award: null
+            date: '2026-12-24 23:53:41'
         Medium (Single):
           type: single
           entries:
@@ -4573,10 +4630,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '98.94'
-            grade: Tier03
-            award: OneW3
-            date: '2026-10-25 13:36:30'
+            percentage: '99.32'
+            grade: Tier02
+            award: SingleDigitW2
+            date: '2026-12-24 23:53:41'
           - player: Ennui
             percentage: '94.56'
             grade: Tier05
@@ -5837,18 +5894,18 @@
           type: single
           entries:
           - player: BDDD
-            percentage: '71.75'
-            grade: Tier13
-            award: null
-            date: '2026-12-15 18:43:17'
+            percentage: '84.37'
+            grade: Tier09
+            award: FullComboW3
+            date: '2026-12-25 00:07:07'
         Hard (Single):
           type: single
           entries:
           - player: Elipsis
-            percentage: '99.42'
+            percentage: '99.50'
             grade: Tier02
-            award: FullComboW2
-            date: '2011-10-01 00:17:44'
+            award: SingleDigitW2
+            date: '2026-12-25 00:07:07'
           - player: LONE
             percentage: '95.92'
             grade: Tier05
@@ -11634,9 +11691,18 @@
             date: '2011-03-15 19:48:36'
     - song_title: THE SHINING POLARIS
       difficulties_single:
+      - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Medium (Single):
+          type: single
+          entries:
+          - player: BDDD
+            percentage: '80.44'
+            grade: Tier10
+            award: null
+            date: '2026-12-25 00:14:43'
         Hard (Single):
           type: single
           entries:
@@ -12794,10 +12860,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '98.92'
-            grade: Tier03
-            award: FullComboW2
-            date: '2026-10-29 18:24:02'
+            percentage: '99.41'
+            grade: Tier02
+            award: SingleDigitW2
+            date: '2026-12-25 00:19:15'
           - player: LONE
             percentage: '93.43'
             grade: Tier06
@@ -12863,6 +12929,11 @@
         Medium (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '99.20'
+            grade: Tier02
+            award: FullComboW2
+            date: '2026-12-25 00:23:17'
           - player: LONE
             percentage: '85.49'
             grade: Tier09
@@ -12873,6 +12944,11 @@
             grade: Tier10
             award: null
             date: '2011-06-19 19:56:02'
+          - player: BDDD
+            percentage: '74.07'
+            grade: Tier12
+            award: null
+            date: '2026-12-25 00:23:17'
           - player: A
             percentage: '68.01'
             grade: Tier13
@@ -13021,10 +13097,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '98.56'
-            grade: Tier03
+            percentage: '99.04'
+            grade: Tier02
             award: FullComboW2
-            date: '2013-07-09 15:39:18'
+            date: '2026-12-25 00:25:28'
           - player: BMM
             percentage: '98.56'
             grade: Tier03
@@ -13035,6 +13111,11 @@
             grade: Tier07
             award: null
             date: '2011-02-17 20:41:31'
+          - player: BDDD
+            percentage: '66.02'
+            grade: Tier14
+            award: null
+            date: '2026-12-25 00:25:28'
     - song_title: IT'S RAINING MEN (Almighty Mix)
       difficulties_single:
       - Easy
@@ -13427,6 +13508,11 @@
         Medium (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '99.60'
+            grade: Tier02
+            award: SingleDigitW2
+            date: '2026-12-25 00:27:44'
           - player: LONE
             percentage: '87.86'
             grade: Tier08
@@ -13442,6 +13528,11 @@
             grade: Tier14
             award: null
             date: '2011-03-15 20:18:59'
+          - player: BDDD
+            percentage: '64.47'
+            grade: Tier14
+            award: null
+            date: '2026-12-25 00:27:44'
         Hard (Single):
           type: single
           entries:
@@ -14381,10 +14472,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '98.23'
-            grade: Tier03
-            award: FullComboW2
-            date: '2011-02-13 00:58:39'
+            percentage: '99.77'
+            grade: Tier02
+            award: SingleDigitW2
+            date: '2026-12-25 00:30:31'
           - player: Ennui
             percentage: '96.35'
             grade: Tier04
@@ -15500,11 +15591,20 @@
             date: '2011-12-07 17:51:04'
     - song_title: Dance Dance Revolution
       difficulties_single:
+      - Easy
       - Medium
       - Hard
       - Challenge
       difficulties_double: []
       leaderboards:
+        Easy (Single):
+          type: single
+          entries:
+          - player: Elipsis
+            percentage: '97.64'
+            grade: Tier04
+            award: FullComboW2
+            date: '2026-12-24 23:44:09'
         Medium (Single):
           type: single
           entries:
@@ -37709,17 +37809,26 @@
             date: '2026-10-29 20:32:59'
     - song_title: Journey
       difficulties_single:
+      - Medium
       - Challenge
       difficulties_double: []
       leaderboards:
+        Medium (Single):
+          type: single
+          entries:
+          - player: BDDD
+            percentage: '66.80'
+            grade: Tier14
+            award: null
+            date: '2026-12-25 00:00:04'
         Challenge (Single):
           type: single
           entries:
           - player: Elipsis
-            percentage: '96.79'
+            percentage: '97.58'
             grade: Tier04
-            award: OneW3
-            date: '2026-12-15 19:50:40'
+            award: SingleDigitW3
+            date: '2026-12-25 00:02:53'
           - player: Ennui
             percentage: '87.95'
             grade: Tier08

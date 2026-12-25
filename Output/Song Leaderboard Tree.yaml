@@ -38868,6 +38868,19 @@
             grade: Tier13
             award: null
             date: '2011-05-02 23:54:56'
+    - song_title: Throat Goat
+      difficulties_single:
+      - Beginner
+      difficulties_double: []
+      leaderboards:
+        Beginner (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '78.26'
+            grade: Tier11
+            award: null
+            date: '2026-12-25 14:53:26'
     - song_title: Uberrave
       difficulties_single:
       - Medium

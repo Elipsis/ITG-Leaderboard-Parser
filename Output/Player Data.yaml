@@ -37868,8 +37868,8 @@
     position: 5
 - player_name: MLS
   initials:
-  - MONT
   - MLS
+  - MONT
   total_scores: 169
   top_scores: 46
   song_scores:
@@ -48087,6 +48087,113 @@
     date: '2026-10-22 22:43:57'
     position: 2
   course_scores: []
+- player_name: FAE
+  initials:
+  - FAE
+  total_scores: 10
+  top_scores: 8
+  song_scores:
+  - section: In The Groove
+    folder: In The Groove
+    song: Zodiac
+    difficulty: Beginner
+    type: single
+    percentage: '87.27'
+    grade: Tier08
+    award: SingleDigitW3
+    date: '2026-12-16 02:50:05'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Torn
+    difficulty: Beginner
+    type: single
+    percentage: '86.90'
+    grade: Tier08
+    award: SingleDigitW3
+    date: '2026-12-16 01:39:47'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Touch Me
+    difficulty: Beginner
+    type: single
+    percentage: '85.81'
+    grade: Tier09
+    award: SingleDigitW3
+    date: '2026-12-16 02:20:18'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 1st Mix
+    song: BUTTERFLY
+    difficulty: Beginner
+    type: single
+    percentage: '82.04'
+    grade: Tier10
+    award: null
+    date: '2026-12-16 01:15:58'
+    position: 1
+  - section: Other
+    folder: Unofficial
+    song: Throat Goat
+    difficulty: Beginner
+    type: single
+    percentage: '78.26'
+    grade: Tier11
+    award: null
+    date: '2026-12-25 14:53:26'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Baby Don't You Want Me
+    difficulty: Beginner
+    type: single
+    percentage: '73.57'
+    grade: Tier12
+    award: null
+    date: '2026-12-16 01:19:20'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove
+    song: Pandemonium
+    difficulty: Beginner
+    type: single
+    percentage: '72.50'
+    grade: Tier12
+    award: null
+    date: '2026-12-16 01:35:56'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: While Tha Rekkid Spinz
+    difficulty: Beginner
+    type: single
+    percentage: '70.73'
+    grade: Tier13
+    award: null
+    date: '2026-12-16 02:47:28'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Zodiac
+    difficulty: Easy
+    type: single
+    percentage: '65.00'
+    grade: Tier14
+    award: null
+    date: '2026-12-16 03:00:19'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Energizer
+    difficulty: Beginner
+    type: single
+    percentage: '63.42'
+    grade: Tier15
+    award: null
+    date: '2026-12-16 01:24:50'
+    position: 1
+  course_scores: []
 - player_name: GMcGregz
   initials:
   - GARY
@@ -48653,103 +48760,6 @@
     award: null
     date: '2011-02-18 22:13:15'
     position: 5
-  course_scores: []
-- player_name: FAE
-  initials:
-  - FAE
-  total_scores: 9
-  top_scores: 7
-  song_scores:
-  - section: In The Groove
-    folder: In The Groove
-    song: Zodiac
-    difficulty: Beginner
-    type: single
-    percentage: '87.27'
-    grade: Tier08
-    award: SingleDigitW3
-    date: '2026-12-16 02:50:05'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Torn
-    difficulty: Beginner
-    type: single
-    percentage: '86.90'
-    grade: Tier08
-    award: SingleDigitW3
-    date: '2026-12-16 01:39:47'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Touch Me
-    difficulty: Beginner
-    type: single
-    percentage: '85.81'
-    grade: Tier09
-    award: SingleDigitW3
-    date: '2026-12-16 02:20:18'
-    position: 2
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 1st Mix
-    song: BUTTERFLY
-    difficulty: Beginner
-    type: single
-    percentage: '82.04'
-    grade: Tier10
-    award: null
-    date: '2026-12-16 01:15:58'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Baby Don't You Want Me
-    difficulty: Beginner
-    type: single
-    percentage: '73.57'
-    grade: Tier12
-    award: null
-    date: '2026-12-16 01:19:20'
-    position: 2
-  - section: In The Groove
-    folder: In The Groove
-    song: Pandemonium
-    difficulty: Beginner
-    type: single
-    percentage: '72.50'
-    grade: Tier12
-    award: null
-    date: '2026-12-16 01:35:56'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: While Tha Rekkid Spinz
-    difficulty: Beginner
-    type: single
-    percentage: '70.73'
-    grade: Tier13
-    award: null
-    date: '2026-12-16 02:47:28'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Zodiac
-    difficulty: Easy
-    type: single
-    percentage: '65.00'
-    grade: Tier14
-    award: null
-    date: '2026-12-16 03:00:19'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Energizer
-    difficulty: Beginner
-    type: single
-    percentage: '63.42'
-    grade: Tier15
-    award: null
-    date: '2026-12-16 01:24:50'
-    position: 1
   course_scores: []
 - player_name: AYH
   initials:

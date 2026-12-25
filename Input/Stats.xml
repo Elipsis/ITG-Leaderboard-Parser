@@ -18,21 +18,21 @@
 <Song Dir=''/>
 <Course/>
 <CurrentCombo>0</CurrentCombo>
-<TotalSessions>904</TotalSessions>
-<TotalSessionSeconds>126624</TotalSessionSeconds>
-<TotalGameplaySeconds>989826</TotalGameplaySeconds>
-<TotalCaloriesBurned>972820.687500</TotalCaloriesBurned>
+<TotalSessions>905</TotalSessions>
+<TotalSessionSeconds>126917</TotalSessionSeconds>
+<TotalGameplaySeconds>990028</TotalGameplaySeconds>
+<TotalCaloriesBurned>972825.562500</TotalCaloriesBurned>
 <GoalType>0</GoalType>
 <GoalCalories>0</GoalCalories>
 <GoalSeconds>0</GoalSeconds>
 <LastPlayedMachineGuid>02200529</LastPlayedMachineGuid>
 <LastPlayedDate>2026-12-25</LastPlayedDate>
-<TotalDancePoints>17723013</TotalDancePoints>
+<TotalDancePoints>17722669</TotalDancePoints>
 <NumExtraStagesPassed>0</NumExtraStagesPassed>
 <NumExtraStagesFailed>0</NumExtraStagesFailed>
 <NumToasties>1002</NumToasties>
-<TotalTapsAndHolds>4372621</TotalTapsAndHolds>
-<TotalJumps>331660</TotalJumps>
+<TotalTapsAndHolds>4372721</TotalTapsAndHolds>
+<TotalJumps>331674</TotalJumps>
 <TotalHolds>224188</TotalHolds>
 <TotalRolls>2024</TotalRolls>
 <TotalMines>61088</TotalMines>
@@ -41,28 +41,28 @@
 <DefaultModifiers/>
 <Unlocks/>
 <NumSongsPlayedByPlayMode>
-<Regular>16290</Regular>
+<Regular>16293</Regular>
 <Nonstop>542</Nonstop>
 <Rave>24</Rave>
 </NumSongsPlayedByPlayMode>
 <NumSongsPlayedByStyle>
 <Style Game='dance' Style='double'>335</Style>
-<Style Game='dance' Style='single'>4807</Style>
+<Style Game='dance' Style='single'>4810</Style>
 <Style Game='dance' Style='versus'>11714</Style>
 </NumSongsPlayedByStyle>
 <NumSongsPlayedByDifficulty>
-<Beginner>459</Beginner>
-<Easy>1619</Easy>
+<Beginner>461</Beginner>
+<Easy>1620</Easy>
 <Medium>2424</Medium>
 <Hard>9540</Hard>
 <Challenge>2750</Challenge>
 <Edit>64</Edit>
 </NumSongsPlayedByDifficulty>
 <NumSongsPlayedByMeter>
-<Meter1>486</Meter1>
+<Meter1>488</Meter1>
 <Meter2>176</Meter2>
 <Meter3>671</Meter3>
-<Meter4>989</Meter4>
+<Meter4>990</Meter4>
 <Meter5>1028</Meter5>
 <Meter6>1450</Meter6>
 <Meter7>4088</Meter7>
@@ -73,9 +73,9 @@
 <Meter12>393</Meter12>
 <Meter13>137</Meter13>
 </NumSongsPlayedByMeter>
-<NumTotalSongsPlayed>10999</NumTotalSongsPlayed>
+<NumTotalSongsPlayed>11002</NumTotalSongsPlayed>
 <NumStagesPassedByPlayMode>
-<Regular>12127</Regular>
+<Regular>12128</Regular>
 <Nonstop>43</Nonstop>
 <Rave>19</Rave>
 </NumStagesPassedByPlayMode>
@@ -90,7 +90,7 @@
 <Tier08>888</Tier08>
 <Tier09>830</Tier09>
 <Tier10>864</Tier10>
-<Tier11>1070</Tier11>
+<Tier11>1071</Tier11>
 <Tier12>955</Tier12>
 <Tier13>915</Tier13>
 <Tier14>640</Tier14>
@@ -316604,6 +316604,71 @@
 </HighScoreList>
 </Steps>
 </Song>
+<Song Dir='Songs/Unofficial/Throat Goat/'>
+<Steps Difficulty='Beginner' StepsType='dance-single'>
+<HighScoreList>
+<NumTimesPlayed>2</NumTimesPlayed>
+<LastPlayed>2026-12-25</LastPlayed>
+<HighGrade>Tier11</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier11</Grade>
+<Score>10</Score>
+<PercentDP>0.782600</PercentDP>
+<SurviveSeconds>142.459106</SurviveSeconds>
+<MaxCombo>48</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-25 14:53:26</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>1</Miss>
+<W5>0</W5>
+<W4>1</W4>
+<W3>12</W3>
+<W2>17</W2>
+<W1>38</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.790123</Stream>
+<Voltage>0.554516</Voltage>
+<Air>0.583333</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.782609</Chaos>
+<Notes>80.000000</Notes>
+<TapsAndHolds>69</TapsAndHolds>
+<Jumps>12</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
+</HighScoreList>
+</Steps>
+<Steps Difficulty='Easy' StepsType='dance-single'>
+<HighScoreList>
+<NumTimesPlayed>1</NumTimesPlayed>
+<LastPlayed>2026-12-25</LastPlayed>
+</HighScoreList>
+</Steps>
+</Song>
 <Song Dir='Songs/Unofficial/Uberrave/'>
 <Steps Difficulty='Medium' StepsType='dance-single'>
 <HighScoreList>
@@ -320171,7 +320236,7 @@
 <CaloriesBurned Date='2026-12-15'>3390.926514</CaloriesBurned>
 <CaloriesBurned Date='2026-12-16'>588.019897</CaloriesBurned>
 <CaloriesBurned Date='2026-12-24'>124.509819</CaloriesBurned>
-<CaloriesBurned Date='2026-12-25'>457.895020</CaloriesBurned>
+<CaloriesBurned Date='2026-12-25'>462.790802</CaloriesBurned>
 </CalorieData>
 <CoinData>
 <LastDays>

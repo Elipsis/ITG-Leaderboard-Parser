@@ -18,22 +18,22 @@
 <Song Dir=''/>
 <Course/>
 <CurrentCombo>0</CurrentCombo>
-<TotalSessions>916</TotalSessions>
-<TotalSessionSeconds>128528</TotalSessionSeconds>
-<TotalGameplaySeconds>991086</TotalGameplaySeconds>
-<TotalCaloriesBurned>973108.062500</TotalCaloriesBurned>
+<TotalSessions>938</TotalSessions>
+<TotalSessionSeconds>138863</TotalSessionSeconds>
+<TotalGameplaySeconds>997537</TotalGameplaySeconds>
+<TotalCaloriesBurned>973293.625000</TotalCaloriesBurned>
 <GoalType>0</GoalType>
 <GoalCalories>0</GoalCalories>
 <GoalSeconds>0</GoalSeconds>
 <LastPlayedMachineGuid>02200529</LastPlayedMachineGuid>
-<LastPlayedDate>2026-12-25</LastPlayedDate>
-<TotalDancePoints>17733864</TotalDancePoints>
+<LastPlayedDate>2026-12-26</LastPlayedDate>
+<TotalDancePoints>17746966</TotalDancePoints>
 <NumExtraStagesPassed>0</NumExtraStagesPassed>
 <NumExtraStagesFailed>0</NumExtraStagesFailed>
 <NumToasties>1002</NumToasties>
-<TotalTapsAndHolds>4376032</TotalTapsAndHolds>
-<TotalJumps>332059</TotalJumps>
-<TotalHolds>224368</TotalHolds>
+<TotalTapsAndHolds>4379571</TotalTapsAndHolds>
+<TotalJumps>332389</TotalJumps>
+<TotalHolds>224402</TotalHolds>
 <TotalRolls>2024</TotalRolls>
 <TotalMines>61109</TotalMines>
 <TotalHands>3321</TotalHands>
@@ -41,41 +41,41 @@
 <DefaultModifiers/>
 <Unlocks/>
 <NumSongsPlayedByPlayMode>
-<Regular>16312</Regular>
+<Regular>16376</Regular>
 <Nonstop>542</Nonstop>
 <Rave>24</Rave>
 </NumSongsPlayedByPlayMode>
 <NumSongsPlayedByStyle>
 <Style Game='dance' Style='double'>335</Style>
-<Style Game='dance' Style='single'>4811</Style>
+<Style Game='dance' Style='single'>4875</Style>
 <Style Game='dance' Style='versus'>11732</Style>
 </NumSongsPlayedByStyle>
 <NumSongsPlayedByDifficulty>
-<Beginner>470</Beginner>
-<Easy>1620</Easy>
-<Medium>2425</Medium>
-<Hard>9545</Hard>
+<Beginner>530</Beginner>
+<Easy>1622</Easy>
+<Medium>2426</Medium>
+<Hard>9546</Hard>
 <Challenge>2754</Challenge>
 <Edit>64</Edit>
 </NumSongsPlayedByDifficulty>
 <NumSongsPlayedByMeter>
-<Meter1>497</Meter1>
+<Meter1>554</Meter1>
 <Meter2>176</Meter2>
-<Meter3>671</Meter3>
+<Meter3>673</Meter3>
 <Meter4>990</Meter4>
-<Meter5>1028</Meter5>
+<Meter5>1031</Meter5>
 <Meter6>1453</Meter6>
 <Meter7>4089</Meter7>
-<Meter8>3468</Meter8>
+<Meter8>3469</Meter8>
 <Meter9>2532</Meter9>
 <Meter10>1091</Meter10>
 <Meter11>353</Meter11>
-<Meter12>393</Meter12>
+<Meter12>394</Meter12>
 <Meter13>137</Meter13>
 </NumSongsPlayedByMeter>
-<NumTotalSongsPlayed>11012</NumTotalSongsPlayed>
+<NumTotalSongsPlayed>11076</NumTotalSongsPlayed>
 <NumStagesPassedByPlayMode>
-<Regular>12141</Regular>
+<Regular>12189</Regular>
 <Nonstop>43</Nonstop>
 <Rave>19</Rave>
 </NumStagesPassedByPlayMode>
@@ -86,17 +86,17 @@
 <Tier04>1118</Tier04>
 <Tier05>764</Tier05>
 <Tier06>635</Tier06>
-<Tier07>830</Tier07>
-<Tier08>888</Tier08>
-<Tier09>832</Tier09>
-<Tier10>865</Tier10>
-<Tier11>1072</Tier11>
-<Tier12>955</Tier12>
-<Tier13>916</Tier13>
-<Tier14>642</Tier14>
+<Tier07>833</Tier07>
+<Tier08>894</Tier08>
+<Tier09>842</Tier09>
+<Tier10>874</Tier10>
+<Tier11>1080</Tier11>
+<Tier12>960</Tier12>
+<Tier13>917</Tier13>
+<Tier14>643</Tier14>
 <Tier15>473</Tier15>
-<Tier16>335</Tier16>
-<Tier17>656</Tier17>
+<Tier16>337</Tier16>
+<Tier17>659</Tier17>
 <Failed>385</Failed>
 </NumStagesPassedByGrade>
 </GeneralData>
@@ -220475,8 +220475,59 @@
 <Song Dir='Songs/In The Groove 2/Baby Baby/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>3</NumTimesPlayed>
-<LastPlayed>2026-09-25</LastPlayed>
+<NumTimesPlayed>4</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier10</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier10</Grade>
+<Score>13</Score>
+<PercentDP>0.812800</PercentDP>
+<SurviveSeconds>104.018166</SurviveSeconds>
+<MaxCombo>61</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 04:18:13</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>2</W5>
+<W4>1</W4>
+<W3>6</W3>
+<W2>28</W2>
+<W1>41</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.878049</Stream>
+<Voltage>0.192189</Voltage>
+<Air>0.750000</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.812820</Chaos>
+<Notes>80.000000</Notes>
+<TapsAndHolds>76</TapsAndHolds>
+<Jumps>4</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 </HighScoreList>
 </Steps>
 <Steps Difficulty='Easy' StepsType='dance-single'>
@@ -222303,9 +222354,59 @@
 <Song Dir='Songs/In The Groove 2/Birdie/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>1</NumTimesPlayed>
-<LastPlayed>2024-07-27</LastPlayed>
-<HighGrade>Tier16</HighGrade>
+<NumTimesPlayed>3</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier08</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier08</Grade>
+<Score>12</Score>
+<PercentDP>0.862500</PercentDP>
+<SurviveSeconds>104.278374</SurviveSeconds>
+<MaxCombo>79</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 04:20:19</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>1</W4>
+<W3>6</W3>
+<W2>21</W2>
+<W1>36</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.865672</Stream>
+<Voltage>0.606902</Voltage>
+<Air>0.666667</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.862500</Chaos>
+<Notes>67.000000</Notes>
+<TapsAndHolds>64</TapsAndHolds>
+<Jumps>3</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name></Name>
 <Grade>Tier16</Grade>
@@ -223901,9 +224002,59 @@
 <Song Dir='Songs/In The Groove 2/Bumble Bee/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>18</NumTimesPlayed>
-<LastPlayed>2025-09-21</LastPlayed>
-<HighGrade>Tier08</HighGrade>
+<NumTimesPlayed>19</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier07</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier07</Grade>
+<Score>16</Score>
+<PercentDP>0.893500</PercentDP>
+<SurviveSeconds>104.767975</SurviveSeconds>
+<MaxCombo>91</MaxCombo>
+<StageAward>SingleDigitW3</StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 04:22:37</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>0</W4>
+<W3>5</W3>
+<W2>18</W2>
+<W1>39</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.926471</Stream>
+<Voltage>1.000000</Voltage>
+<Air>1.000000</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.893548</Chaos>
+<Notes>68.000000</Notes>
+<TapsAndHolds>62</TapsAndHolds>
+<Jumps>6</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name>EARR</Name>
 <Grade>Tier08</Grade>
@@ -226913,9 +227064,59 @@
 <Song Dir='Songs/In The Groove 2/D-Code/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>7</NumTimesPlayed>
-<LastPlayed>2026-12-15</LastPlayed>
-<HighGrade>Tier15</HighGrade>
+<NumTimesPlayed>8</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier09</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier09</Grade>
+<Score>9</Score>
+<PercentDP>0.857600</PercentDP>
+<SurviveSeconds>106.891083</SurviveSeconds>
+<MaxCombo>149</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 04:25:04</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>1</W4>
+<W3>7</W3>
+<W2>16</W2>
+<W1>35</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.864407</Stream>
+<Voltage>0.985918</Voltage>
+<Air>0.000000</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.857627</Chaos>
+<Notes>59.000000</Notes>
+<TapsAndHolds>59</TapsAndHolds>
+<Jumps>0</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name>BBBB</Name>
 <Grade>Tier15</Grade>
@@ -228766,9 +228967,59 @@
 <Song Dir='Songs/In The Groove 2/Disconnected Disco/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>4</NumTimesPlayed>
-<LastPlayed>2025-11-26</LastPlayed>
-<HighGrade>Tier14</HighGrade>
+<NumTimesPlayed>5</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier12</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier12</Grade>
+<Score>14</Score>
+<PercentDP>0.747000</PercentDP>
+<SurviveSeconds>109.171432</SurviveSeconds>
+<MaxCombo>110</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 05:24:17</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>1</Miss>
+<W5>1</W5>
+<W4>1</W4>
+<W3>12</W3>
+<W2>17</W2>
+<W1>36</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.765432</Stream>
+<Voltage>0.590244</Voltage>
+<Air>0.538462</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.747059</Chaos>
+<Notes>79.000000</Notes>
+<TapsAndHolds>67</TapsAndHolds>
+<Jumps>13</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name>MEK</Name>
 <Grade>Tier14</Grade>
@@ -230330,8 +230581,8 @@
 <Song Dir='Songs/In The Groove 2/Fleadh Uncut/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>5</NumTimesPlayed>
-<LastPlayed>2026-11-04</LastPlayed>
+<NumTimesPlayed>6</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
 <HighGrade>Tier03</HighGrade>
 <HighScore>
 <Name>...</Name>
@@ -230373,6 +230624,56 @@
 <Notes>63.000000</Notes>
 <TapsAndHolds>55</TapsAndHolds>
 <Jumps>8</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier09</Grade>
+<Score>15</Score>
+<PercentDP>0.843600</PercentDP>
+<SurviveSeconds>104.172653</SurviveSeconds>
+<MaxCombo>61</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 04:30:24</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>1</W5>
+<W4>0</W4>
+<W3>6</W3>
+<W2>14</W2>
+<W1>34</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.857143</Stream>
+<Voltage>0.985640</Voltage>
+<Air>0.750000</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.843636</Chaos>
+<Notes>61.000000</Notes>
+<TapsAndHolds>54</TapsAndHolds>
+<Jumps>7</Jumps>
 <Holds>0</Holds>
 <Mines>0</Mines>
 <Hands>0</Hands>
@@ -231721,8 +232022,8 @@
 <Song Dir='Songs/In The Groove 2/Get Happy/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>3</NumTimesPlayed>
-<LastPlayed>2025-09-16</LastPlayed>
+<NumTimesPlayed>4</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
 <HighGrade>Tier08</HighGrade>
 <HighScore>
 <Name></Name>
@@ -231763,6 +232064,56 @@
 <Chaos>0.000000</Chaos>
 <Notes>0.000000</Notes>
 <TapsAndHolds>0</TapsAndHolds>
+<Jumps>11</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier10</Grade>
+<Score>13</Score>
+<PercentDP>0.828100</PercentDP>
+<SurviveSeconds>112.844574</SurviveSeconds>
+<MaxCombo>131</MaxCombo>
+<StageAward>FullComboW3</StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 04:35:39</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>0</W4>
+<W3>10</W3>
+<W2>25</W2>
+<W1>29</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.866667</Stream>
+<Voltage>1.000000</Voltage>
+<Air>0.727273</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.828125</Chaos>
+<Notes>75.000000</Notes>
+<TapsAndHolds>64</TapsAndHolds>
 <Jumps>11</Jumps>
 <Holds>0</Holds>
 <Mines>0</Mines>
@@ -232498,9 +232849,59 @@
 <Song Dir='Songs/In The Groove 2/Habanera 1/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>2</NumTimesPlayed>
-<LastPlayed>2011-01-28</LastPlayed>
-<HighGrade>Tier14</HighGrade>
+<NumTimesPlayed>4</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier11</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier11</Grade>
+<Score>8</Score>
+<PercentDP>0.772800</PercentDP>
+<SurviveSeconds>107.467537</SurviveSeconds>
+<MaxCombo>56</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 04:33:20</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>1</W4>
+<W3>13</W3>
+<W2>23</W2>
+<W1>22</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.757576</Stream>
+<Voltage>0.860995</Voltage>
+<Air>0.714286</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.772881</Chaos>
+<Notes>66.000000</Notes>
+<TapsAndHolds>59</TapsAndHolds>
+<Jumps>7</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name>DANO</Name>
 <Grade>Tier14</Grade>
@@ -234199,9 +234600,59 @@
 <Song Dir='Songs/In The Groove 2/High/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>1</NumTimesPlayed>
-<LastPlayed>2011-10-01</LastPlayed>
-<HighGrade>Tier12</HighGrade>
+<NumTimesPlayed>2</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier08</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier08</Grade>
+<Score>10</Score>
+<PercentDP>0.865500</PercentDP>
+<SurviveSeconds>107.970879</SurviveSeconds>
+<MaxCombo>92</MaxCombo>
+<StageAward>SingleDigitW3</StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 05:27:08</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>0</W4>
+<W3>7</W3>
+<W2>20</W2>
+<W1>34</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.885246</Stream>
+<Voltage>1.000000</Voltage>
+<Air>0.000000</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.865574</Chaos>
+<Notes>61.000000</Notes>
+<TapsAndHolds>61</TapsAndHolds>
+<Jumps>0</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name>KJH</Name>
 <Grade>Tier12</Grade>
@@ -234842,9 +235293,59 @@
 <Song Dir='Songs/In The Groove 2/Hillbilly Hardcore/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>3</NumTimesPlayed>
-<LastPlayed>2025-12-16</LastPlayed>
-<HighGrade>Tier16</HighGrade>
+<NumTimesPlayed>4</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier09</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier09</Grade>
+<Score>12</Score>
+<PercentDP>0.851600</PercentDP>
+<SurviveSeconds>107.879295</SurviveSeconds>
+<MaxCombo>156</MaxCombo>
+<StageAward>SingleDigitW3</StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 05:29:28</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>0</W4>
+<W3>9</W3>
+<W2>19</W2>
+<W1>34</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.843750</Stream>
+<Voltage>1.000000</Voltage>
+<Air>0.500000</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.851613</Chaos>
+<Notes>64.000000</Notes>
+<TapsAndHolds>62</TapsAndHolds>
+<Jumps>2</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name>CAL5</Name>
 <Grade>Tier16</Grade>
@@ -236926,9 +237427,59 @@
 <Song Dir='Songs/In The Groove 2/Ize Pie/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>3</NumTimesPlayed>
-<LastPlayed>2025-09-16</LastPlayed>
-<HighGrade>Failed</HighGrade>
+<NumTimesPlayed>4</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier10</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier10</Grade>
+<Score>5</Score>
+<PercentDP>0.825300</PercentDP>
+<SurviveSeconds>110.273422</SurviveSeconds>
+<MaxCombo>189</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 05:32:35</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>1</W4>
+<W3>8</W3>
+<W2>26</W2>
+<W1>28</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.861538</Stream>
+<Voltage>0.536729</Voltage>
+<Air>1.000000</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.825397</Chaos>
+<Notes>65.000000</Notes>
+<TapsAndHolds>63</TapsAndHolds>
+<Jumps>2</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name>ALIY</Name>
 <Grade>Failed</Grade>
@@ -239617,8 +240168,8 @@
 <Song Dir='Songs/In The Groove 2/Know Your Enemy/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>1</NumTimesPlayed>
-<LastPlayed>2018-07-21</LastPlayed>
+<NumTimesPlayed>2</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
 </HighScoreList>
 </Steps>
 <Steps Difficulty='Easy' StepsType='dance-single'>
@@ -240095,9 +240646,59 @@
 <Song Dir='Songs/In The Groove 2/Life of a Butterfly/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>2</NumTimesPlayed>
-<LastPlayed>2025-12-16</LastPlayed>
-<HighGrade>Tier13</HighGrade>
+<NumTimesPlayed>3</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier08</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier08</Grade>
+<Score>9</Score>
+<PercentDP>0.884200</PercentDP>
+<SurviveSeconds>106.953583</SurviveSeconds>
+<MaxCombo>68</MaxCombo>
+<StageAward>SingleDigitW3</StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 04:41:31</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>0</W4>
+<W3>4</W3>
+<W2>21</W2>
+<W1>32</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.941176</Stream>
+<Voltage>1.000000</Voltage>
+<Air>0.909091</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.884211</Chaos>
+<Notes>68.000000</Notes>
+<TapsAndHolds>57</TapsAndHolds>
+<Jumps>11</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name>JULZ</Name>
 <Grade>Tier13</Grade>
@@ -241647,9 +242248,59 @@
 <Song Dir='Songs/In The Groove 2/Little Kitty Mine/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>5</NumTimesPlayed>
-<LastPlayed>2026-10-22</LastPlayed>
-<HighGrade>Tier10</HighGrade>
+<NumTimesPlayed>7</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier07</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier07</Grade>
+<Score>14</Score>
+<PercentDP>0.895500</PercentDP>
+<SurviveSeconds>109.851685</SurviveSeconds>
+<MaxCombo>214</MaxCombo>
+<StageAward>SingleDigitW3</StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 04:49:12</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>0</W4>
+<W3>5</W3>
+<W2>20</W2>
+<W1>42</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.931507</Stream>
+<Voltage>1.000000</Voltage>
+<Air>1.000000</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.895522</Chaos>
+<Notes>73.000000</Notes>
+<TapsAndHolds>67</TapsAndHolds>
+<Jumps>6</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name></Name>
 <Grade>Tier10</Grade>
@@ -243277,8 +243928,8 @@
 <Song Dir='Songs/In The Groove 2/Monolith/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>3</NumTimesPlayed>
-<LastPlayed>2018-05-12</LastPlayed>
+<NumTimesPlayed>5</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
 <HighGrade>Tier12</HighGrade>
 <HighScore>
 <Name>NMC</Name>
@@ -244853,9 +245504,59 @@
 <Song Dir='Songs/In The Groove 2/My Life Is So Crazy/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>3</NumTimesPlayed>
-<LastPlayed>2026-09-25</LastPlayed>
-<HighGrade>Tier15</HighGrade>
+<NumTimesPlayed>4</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier09</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier09</Grade>
+<Score>10</Score>
+<PercentDP>0.842200</PercentDP>
+<SurviveSeconds>108.374519</SurviveSeconds>
+<MaxCombo>80</MaxCombo>
+<StageAward>FullComboW3</StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 04:54:22</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>0</W4>
+<W3>12</W3>
+<W2>20</W2>
+<W1>39</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.812500</Stream>
+<Voltage>1.000000</Voltage>
+<Air>0.444444</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.842254</Chaos>
+<Notes>80.000000</Notes>
+<TapsAndHolds>71</TapsAndHolds>
+<Jumps>9</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name></Name>
 <Grade>Tier15</Grade>
@@ -247028,9 +247729,59 @@
 <Song Dir='Songs/In The Groove 2/Pick Me Up &amp; Tango/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>5</NumTimesPlayed>
-<LastPlayed>2024-07-27</LastPlayed>
-<HighGrade>Tier13</HighGrade>
+<NumTimesPlayed>6</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier10</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier10</Grade>
+<Score>11</Score>
+<PercentDP>0.828000</PercentDP>
+<SurviveSeconds>109.855286</SurviveSeconds>
+<MaxCombo>49</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 05:36:22</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>1</W5>
+<W4>0</W4>
+<W3>6</W3>
+<W2>14</W2>
+<W1>29</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.862069</Stream>
+<Voltage>0.828338</Voltage>
+<Air>0.750000</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.828000</Chaos>
+<Notes>57.000000</Notes>
+<TapsAndHolds>49</TapsAndHolds>
+<Jumps>8</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name>BBBB</Name>
 <Grade>Tier13</Grade>
@@ -249367,9 +250118,59 @@
 <Song Dir='Songs/In The Groove 2/Renaissance/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>2</NumTimesPlayed>
-<LastPlayed>2025-03-08</LastPlayed>
-<HighGrade>Failed</HighGrade>
+<NumTimesPlayed>3</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier08</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier08</Grade>
+<Score>11</Score>
+<PercentDP>0.867600</PercentDP>
+<SurviveSeconds>107.836090</SurviveSeconds>
+<MaxCombo>72</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 05:38:32</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>1</W5>
+<W4>0</W4>
+<W3>6</W3>
+<W2>18</W2>
+<W1>46</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.906667</Stream>
+<Voltage>0.864686</Voltage>
+<Air>0.750000</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.867606</Chaos>
+<Notes>74.000000</Notes>
+<TapsAndHolds>70</TapsAndHolds>
+<Jumps>4</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name>CRSS</Name>
 <Grade>Failed</Grade>
@@ -249772,9 +250573,59 @@
 <Song Dir='Songs/In The Groove 2/Ride the Bass/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>3</NumTimesPlayed>
-<LastPlayed>2025-11-26</LastPlayed>
-<HighGrade>Tier10</HighGrade>
+<NumTimesPlayed>5</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier09</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier09</Grade>
+<Score>17</Score>
+<PercentDP>0.844100</PercentDP>
+<SurviveSeconds>107.200554</SurviveSeconds>
+<MaxCombo>68</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 04:59:48</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>1</W4>
+<W3>9</W3>
+<W2>21</W2>
+<W1>37</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.859155</Stream>
+<Voltage>0.946191</Voltage>
+<Air>1.000000</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.844118</Chaos>
+<Notes>71.000000</Notes>
+<TapsAndHolds>68</TapsAndHolds>
+<Jumps>3</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name></Name>
 <Grade>Tier10</Grade>
@@ -252334,8 +253185,8 @@
 <Song Dir='Songs/In The Groove 2/Spacy Crazy Girl/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>5</NumTimesPlayed>
-<LastPlayed>2025-09-16</LastPlayed>
+<NumTimesPlayed>7</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
 <HighGrade>Tier13</HighGrade>
 <HighScore>
 <Name>AYH</Name>
@@ -255624,9 +256475,59 @@
 <Song Dir='Songs/In The Groove 2/Sweet World/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>4</NumTimesPlayed>
-<LastPlayed>2004-01-01</LastPlayed>
-<HighGrade>Tier12</HighGrade>
+<NumTimesPlayed>5</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier10</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier10</Grade>
+<Score>9</Score>
+<PercentDP>0.816300</PercentDP>
+<SurviveSeconds>111.453224</SurviveSeconds>
+<MaxCombo>43</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 05:43:32</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>2</W4>
+<W3>10</W3>
+<W2>16</W2>
+<W1>33</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.818182</Stream>
+<Voltage>0.664001</Voltage>
+<Air>0.800000</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.816393</Chaos>
+<Notes>66.000000</Notes>
+<TapsAndHolds>61</TapsAndHolds>
+<Jumps>5</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name>BBBB</Name>
 <Grade>Tier12</Grade>
@@ -281006,6 +281907,63 @@
 </Steps>
 </Song>
 <Song Dir='Songs/In The Groove Rebirth/Banana Bay/'>
+<Steps Difficulty='Beginner' StepsType='dance-single'>
+<HighScoreList>
+<NumTimesPlayed>1</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier17</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier17</Grade>
+<Score>5</Score>
+<PercentDP>0.454100</PercentDP>
+<SurviveSeconds>123.982323</SurviveSeconds>
+<MaxCombo>92</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 03:35:34</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>3</Miss>
+<W5>1</W5>
+<W4>10</W4>
+<W3>32</W3>
+<W2>24</W2>
+<W1>15</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.424242</Stream>
+<Voltage>0.053766</Voltage>
+<Air>0.142857</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.454118</Chaos>
+<Notes>92.000000</Notes>
+<TapsAndHolds>81</TapsAndHolds>
+<Jumps>11</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
+</HighScoreList>
+</Steps>
 <Steps Difficulty='Challenge' StepsType='dance-single'>
 <HighScoreList>
 <NumTimesPlayed>2</NumTimesPlayed>
@@ -283787,9 +284745,59 @@
 <Song Dir='Songs/In The Groove/Boogie Down/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>1</NumTimesPlayed>
-<LastPlayed>2025-09-16</LastPlayed>
-<HighGrade>Tier14</HighGrade>
+<NumTimesPlayed>2</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier11</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier11</Grade>
+<Score>14</Score>
+<PercentDP>0.770700</PercentDP>
+<SurviveSeconds>120.968086</SurviveSeconds>
+<MaxCombo>60</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 05:47:02</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>1</W4>
+<W3>22</W3>
+<W2>31</W2>
+<W1>35</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.736264</Stream>
+<Voltage>0.643443</Voltage>
+<Air>0.500000</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.770787</Chaos>
+<Notes>91.000000</Notes>
+<TapsAndHolds>89</TapsAndHolds>
+<Jumps>2</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name>GJS!</Name>
 <Grade>Tier14</Grade>
@@ -284503,9 +285511,59 @@
 <Song Dir='Songs/In The Groove/Bubble Dancer/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>1</NumTimesPlayed>
-<LastPlayed>2025-09-16</LastPlayed>
-<HighGrade>Tier12</HighGrade>
+<NumTimesPlayed>2</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier08</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier08</Grade>
+<Score>15</Score>
+<PercentDP>0.886400</PercentDP>
+<SurviveSeconds>122.498184</SurviveSeconds>
+<MaxCombo>117</MaxCombo>
+<StageAward>SingleDigitW3</StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 05:50:20</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>0</W4>
+<W3>8</W3>
+<W2>18</W2>
+<W1>47</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>1</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.878049</Stream>
+<Voltage>1.000000</Voltage>
+<Air>0.666667</Air>
+<Freeze>1.000000</Freeze>
+<Chaos>0.886486</Chaos>
+<Notes>82.000000</Notes>
+<TapsAndHolds>73</TapsAndHolds>
+<Jumps>9</Jumps>
+<Holds>1</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name>AYH</Name>
 <Grade>Tier12</Grade>
@@ -286201,8 +287259,59 @@
 <Song Dir='Songs/In The Groove/Crazy/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>2</NumTimesPlayed>
-<LastPlayed>2022-03-22</LastPlayed>
+<NumTimesPlayed>3</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier11</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier11</Grade>
+<Score>10</Score>
+<PercentDP>0.767100</PercentDP>
+<SurviveSeconds>125.487556</SurviveSeconds>
+<MaxCombo>189</MaxCombo>
+<StageAward>FullComboW3</StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 05:52:57</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>0</W4>
+<W3>19</W3>
+<W2>21</W2>
+<W1>27</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.722222</Stream>
+<Voltage>1.000000</Voltage>
+<Air>0.800000</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.767164</Chaos>
+<Notes>72.000000</Notes>
+<TapsAndHolds>67</TapsAndHolds>
+<Jumps>5</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 </HighScoreList>
 </Steps>
 <Steps Difficulty='Easy' StepsType='dance-single'>
@@ -287586,9 +288695,59 @@
 <Song Dir='Songs/In The Groove/Dawn/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>2</NumTimesPlayed>
-<LastPlayed>2011-10-01</LastPlayed>
-<HighGrade>Tier12</HighGrade>
+<NumTimesPlayed>3</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier10</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier10</Grade>
+<Score>10</Score>
+<PercentDP>0.811500</PercentDP>
+<SurviveSeconds>119.151100</SurviveSeconds>
+<MaxCombo>204</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 05:56:08</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>1</W5>
+<W4>1</W4>
+<W3>10</W3>
+<W2>19</W2>
+<W1>32</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>6</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.800000</Stream>
+<Voltage>0.197733</Voltage>
+<Air>0.714286</Air>
+<Freeze>1.000000</Freeze>
+<Chaos>0.811594</Chaos>
+<Notes>69.000000</Notes>
+<TapsAndHolds>62</TapsAndHolds>
+<Jumps>7</Jumps>
+<Holds>6</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name>LXTH</Name>
 <Grade>Tier12</Grade>
@@ -289705,9 +290864,59 @@
 <Song Dir='Songs/In The Groove/Don&apos;t Promise Me/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>7</NumTimesPlayed>
-<LastPlayed>2026-12-09</LastPlayed>
-<HighGrade>Tier14</HighGrade>
+<NumTimesPlayed>8</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier13</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier13</Grade>
+<Score>12</Score>
+<PercentDP>0.686100</PercentDP>
+<SurviveSeconds>122.730896</SurviveSeconds>
+<MaxCombo>85</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 05:58:45</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>3</Miss>
+<W5>0</W5>
+<W4>0</W4>
+<W3>12</W3>
+<W2>15</W2>
+<W1>35</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.757576</Stream>
+<Voltage>0.855398</Voltage>
+<Air>0.000000</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.686154</Chaos>
+<Notes>62.000000</Notes>
+<TapsAndHolds>62</TapsAndHolds>
+<Jumps>0</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name>JENY</Name>
 <Grade>Tier14</Grade>
@@ -290082,6 +291291,12 @@
 </Steps>
 </Song>
 <Song Dir='Songs/In The Groove/Dreams of Passion/'>
+<Steps Difficulty='Beginner' StepsType='dance-single'>
+<HighScoreList>
+<NumTimesPlayed>1</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+</HighScoreList>
+</Steps>
 <Steps Difficulty='Medium' StepsType='dance-single'>
 <HighScoreList>
 <NumTimesPlayed>1</NumTimesPlayed>
@@ -292119,9 +293334,59 @@
 <Song Dir='Songs/In The Groove/Fly With Me/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>1</NumTimesPlayed>
-<LastPlayed>2011-08-09</LastPlayed>
-<HighGrade>Tier13</HighGrade>
+<NumTimesPlayed>2</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier08</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier08</Grade>
+<Score>11</Score>
+<PercentDP>0.867700</PercentDP>
+<SurviveSeconds>124.145355</SurviveSeconds>
+<MaxCombo>60</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 06:35:53</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>2</W4>
+<W3>2</W3>
+<W2>23</W2>
+<W1>32</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.936508</Stream>
+<Voltage>0.969631</Voltage>
+<Air>1.000000</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.867797</Chaos>
+<Notes>63.000000</Notes>
+<TapsAndHolds>59</TapsAndHolds>
+<Jumps>4</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name></Name>
 <Grade>Tier13</Grade>
@@ -292455,9 +293720,59 @@
 <Song Dir='Songs/In The Groove/Flying High/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>4</NumTimesPlayed>
-<LastPlayed>2026-12-09</LastPlayed>
-<HighGrade>Tier12</HighGrade>
+<NumTimesPlayed>5</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier09</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier09</Grade>
+<Score>8</Score>
+<PercentDP>0.845900</PercentDP>
+<SurviveSeconds>122.964012</SurviveSeconds>
+<MaxCombo>62</MaxCombo>
+<StageAward>SingleDigitW3</StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 06:03:58</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>0</W4>
+<W3>9</W3>
+<W2>20</W2>
+<W1>32</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.854839</Stream>
+<Voltage>1.000000</Voltage>
+<Air>1.000000</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.845902</Chaos>
+<Notes>62.000000</Notes>
+<TapsAndHolds>61</TapsAndHolds>
+<Jumps>1</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name>JENY</Name>
 <Grade>Tier12</Grade>
@@ -293269,8 +294584,59 @@
 <Song Dir='Songs/In The Groove/Happiness Comes/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>2</NumTimesPlayed>
-<LastPlayed>2014-09-07</LastPlayed>
+<NumTimesPlayed>3</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier12</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier12</Grade>
+<Score>9</Score>
+<PercentDP>0.759300</PercentDP>
+<SurviveSeconds>126.323448</SurviveSeconds>
+<MaxCombo>49</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 06:33:25</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>1</Miss>
+<W5>0</W5>
+<W4>2</W4>
+<W3>10</W3>
+<W2>14</W2>
+<W1>32</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.786885</Stream>
+<Voltage>0.430138</Voltage>
+<Air>1.000000</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.759322</Chaos>
+<Notes>60.000000</Notes>
+<TapsAndHolds>58</TapsAndHolds>
+<Jumps>2</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 </HighScoreList>
 </Steps>
 <Steps Difficulty='Easy' StepsType='dance-single'>
@@ -293798,8 +295164,8 @@
 <Song Dir='Songs/In The Groove/Hardcore of the North/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>11</NumTimesPlayed>
-<LastPlayed>2026-12-09</LastPlayed>
+<NumTimesPlayed>14</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
 <HighGrade>Tier01</HighGrade>
 <HighScore>
 <Name>...</Name>
@@ -293852,29 +295218,29 @@
 <Disqualified>0</Disqualified>
 </HighScore>
 <HighScore>
-<Name>...</Name>
-<Grade>Tier02</Grade>
-<Score>7</Score>
-<PercentDP>0.997200</PercentDP>
-<SurviveSeconds>131.753510</SurviveSeconds>
-<MaxCombo>78</MaxCombo>
-<StageAward>OneW2</StageAward>
+<Name>FAE</Name>
+<Grade>Tier16</Grade>
+<Score>10</Score>
+<PercentDP>0.597200</PercentDP>
+<SurviveSeconds>131.682266</SurviveSeconds>
+<MaxCombo>40</MaxCombo>
+<StageAward></StageAward>
 <PeakComboAward></PeakComboAward>
-<Modifiers>NoHideLights, m400, FailImmediateContinue, Overhead, Metal</Modifiers>
-<DateTime>2026-10-25 17:57:52</DateTime>
-<PlayerGuid>1ca745bb10cd5365</PlayerGuid>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 06:10:50</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
 <MachineGuid>02200529</MachineGuid>
 <ProductID>1</ProductID>
 <TapNoteScores>
 <HitMine>0</HitMine>
 <AvoidMine>0</AvoidMine>
 <CheckpointMiss>0</CheckpointMiss>
-<Miss>0</Miss>
-<W5>0</W5>
-<W4>0</W4>
-<W3>0</W3>
-<W2>1</W2>
-<W1>73</W1>
+<Miss>1</Miss>
+<W5>1</W5>
+<W4>1</W4>
+<W3>32</W3>
+<W2>20</W2>
+<W1>19</W1>
 <CheckpointHit>0</CheckpointHit>
 </TapNoteScores>
 <HoldNoteScores>
@@ -293883,13 +295249,13 @@
 <MissedHold>0</MissedHold>
 </HoldNoteScores>
 <RadarValues>
-<Stream>1.000000</Stream>
-<Voltage>1.000000</Voltage>
-<Air>1.000000</Air>
+<Stream>0.525641</Stream>
+<Voltage>0.540201</Voltage>
+<Air>0.500000</Air>
 <Freeze>0.000000</Freeze>
-<Chaos>0.997297</Chaos>
-<Notes>78.000000</Notes>
-<TapsAndHolds>74</TapsAndHolds>
+<Chaos>0.597297</Chaos>
+<Notes>76.000000</Notes>
+<TapsAndHolds>72</TapsAndHolds>
 <Jumps>4</Jumps>
 <Holds>0</Holds>
 <Mines>0</Mines>
@@ -307729,8 +309095,8 @@
 <Song Dir='Songs/In The Groove/Touch Me/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>11</NumTimesPlayed>
-<LastPlayed>2026-12-16</LastPlayed>
+<NumTimesPlayed>12</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
 <HighGrade>Tier01</HighGrade>
 <HighScore>
 <Name>...</Name>
@@ -307784,15 +309150,15 @@
 </HighScore>
 <HighScore>
 <Name>FAE</Name>
-<Grade>Tier09</Grade>
-<Score>12</Score>
-<PercentDP>0.858100</PercentDP>
-<SurviveSeconds>129.846329</SurviveSeconds>
-<MaxCombo>117</MaxCombo>
+<Grade>Tier07</Grade>
+<Score>11</Score>
+<PercentDP>0.894500</PercentDP>
+<SurviveSeconds>129.806610</SurviveSeconds>
+<MaxCombo>68</MaxCombo>
 <StageAward>SingleDigitW3</StageAward>
 <PeakComboAward></PeakComboAward>
 <Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
-<DateTime>2026-12-16 02:20:18</DateTime>
+<DateTime>2026-12-26 06:22:30</DateTime>
 <PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
 <MachineGuid>02200529</MachineGuid>
 <ProductID>1</ProductID>
@@ -307803,9 +309169,9 @@
 <Miss>0</Miss>
 <W5>0</W5>
 <W4>0</W4>
-<W3>6</W3>
-<W2>21</W2>
-<W1>28</W1>
+<W3>5</W3>
+<W2>14</W2>
+<W1>36</W1>
 <CheckpointHit>0</CheckpointHit>
 </TapNoteScores>
 <HoldNoteScores>
@@ -307814,11 +309180,11 @@
 <MissedHold>0</MissedHold>
 </HoldNoteScores>
 <RadarValues>
-<Stream>0.894737</Stream>
+<Stream>0.912281</Stream>
 <Voltage>1.000000</Voltage>
 <Air>1.000000</Air>
 <Freeze>0.000000</Freeze>
-<Chaos>0.858182</Chaos>
+<Chaos>0.894545</Chaos>
 <Notes>57.000000</Notes>
 <TapsAndHolds>55</TapsAndHolds>
 <Jumps>2</Jumps>
@@ -308056,6 +309422,12 @@
 </Steps>
 </Song>
 <Song Dir='Songs/In The Groove/Tough Enough/'>
+<Steps Difficulty='Beginner' StepsType='dance-single'>
+<HighScoreList>
+<NumTimesPlayed>1</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+</HighScoreList>
+</Steps>
 <Steps Difficulty='Easy' StepsType='dance-single'>
 <HighScoreList>
 <NumTimesPlayed>2</NumTimesPlayed>
@@ -308949,6 +310321,63 @@
 </Steps>
 </Song>
 <Song Dir='Songs/In The Groove/VerTex/'>
+<Steps Difficulty='Beginner' StepsType='dance-single'>
+<HighScoreList>
+<NumTimesPlayed>1</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier11</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier11</Grade>
+<Score>7</Score>
+<PercentDP>0.786600</PercentDP>
+<SurviveSeconds>127.294342</SurviveSeconds>
+<MaxCombo>84</MaxCombo>
+<StageAward>FullComboW3</StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 03:31:21</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>0</W4>
+<W3>17</W3>
+<W2>13</W2>
+<W1>30</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.734375</Stream>
+<Voltage>1.000000</Voltage>
+<Air>1.000000</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.786667</Chaos>
+<Notes>64.000000</Notes>
+<TapsAndHolds>60</TapsAndHolds>
+<Jumps>4</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
+</HighScoreList>
+</Steps>
 <Steps Difficulty='Easy' StepsType='dance-single'>
 <HighScoreList>
 <NumTimesPlayed>2</NumTimesPlayed>
@@ -309130,9 +310559,59 @@
 <Song Dir='Songs/In The Groove/Walking on Fire/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>3</NumTimesPlayed>
-<LastPlayed>2026-12-09</LastPlayed>
-<HighGrade>Tier13</HighGrade>
+<NumTimesPlayed>4</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier10</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier10</Grade>
+<Score>9</Score>
+<PercentDP>0.810100</PercentDP>
+<SurviveSeconds>117.836433</SurviveSeconds>
+<MaxCombo>51</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 06:26:28</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>2</W4>
+<W3>11</W3>
+<W2>13</W2>
+<W1>33</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>0</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.790323</Stream>
+<Voltage>0.838882</Voltage>
+<Air>0.666667</Air>
+<Freeze>0.000000</Freeze>
+<Chaos>0.810170</Chaos>
+<Notes>62.000000</Notes>
+<TapsAndHolds>59</TapsAndHolds>
+<Jumps>3</Jumps>
+<Holds>0</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 <HighScore>
 <Name>JENY</Name>
 <Grade>Tier13</Grade>
@@ -312219,6 +313698,12 @@
 </Steps>
 </Song>
 <Song Dir='Songs/Unofficial/Determinator70/'>
+<Steps Difficulty='Beginner' StepsType='dance-single'>
+<HighScoreList>
+<NumTimesPlayed>1</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+</HighScoreList>
+</Steps>
 <Steps Difficulty='Challenge' StepsType='dance-single'>
 <HighScoreList>
 <NumTimesPlayed>12</NumTimesPlayed>
@@ -313351,8 +314836,8 @@
 <Song Dir='Songs/Unofficial/Hardware Store/'>
 <Steps Difficulty='Easy' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>8</NumTimesPlayed>
-<LastPlayed>2026-11-04</LastPlayed>
+<NumTimesPlayed>10</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
 <HighGrade>Tier08</HighGrade>
 <HighScore>
 <Name>LONE</Name>
@@ -314775,6 +316260,63 @@
 </Steps>
 </Song>
 <Song Dir='Songs/Unofficial/Not For Sale/'>
+<Steps Difficulty='Beginner' StepsType='dance-single'>
+<HighScoreList>
+<NumTimesPlayed>2</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+<HighGrade>Tier11</HighGrade>
+<HighScore>
+<Name>FAE</Name>
+<Grade>Tier11</Grade>
+<Score>11</Score>
+<PercentDP>0.778100</PercentDP>
+<SurviveSeconds>109.105125</SurviveSeconds>
+<MaxCombo>77</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
+<DateTime>2026-12-26 04:05:09</DateTime>
+<PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
+<MachineGuid>02200529</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>0</Miss>
+<W5>0</W5>
+<W4>2</W4>
+<W3>32</W3>
+<W2>46</W2>
+<W1>49</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>8</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.718518</Stream>
+<Voltage>0.580276</Voltage>
+<Air>0.500000</Air>
+<Freeze>1.000000</Freeze>
+<Chaos>0.778102</Chaos>
+<Notes>135.000000</Notes>
+<TapsAndHolds>129</TapsAndHolds>
+<Jumps>6</Jumps>
+<Holds>8</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
+</HighScoreList>
+</Steps>
 <Steps Difficulty='Medium' StepsType='dance-single'>
 <HighScoreList>
 <NumTimesPlayed>2</NumTimesPlayed>
@@ -317022,20 +318564,20 @@
 <Song Dir='Songs/Unofficial/Throat Goat/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>3</NumTimesPlayed>
-<LastPlayed>2026-12-25</LastPlayed>
+<NumTimesPlayed>13</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
 <HighGrade>Tier09</HighGrade>
 <HighScore>
 <Name>FAE</Name>
 <Grade>Tier09</Grade>
-<Score>9</Score>
-<PercentDP>0.840500</PercentDP>
-<SurviveSeconds>142.490341</SurviveSeconds>
+<Score>10</Score>
+<PercentDP>0.852100</PercentDP>
+<SurviveSeconds>142.387421</SurviveSeconds>
 <MaxCombo>81</MaxCombo>
-<StageAward></StageAward>
+<StageAward>FullComboW3</StageAward>
 <PeakComboAward></PeakComboAward>
 <Modifiers>NoHideLights, m250, FailImmediateContinue, Overhead</Modifiers>
-<DateTime>2026-12-25 18:33:28</DateTime>
+<DateTime>2026-12-26 03:48:38</DateTime>
 <PlayerGuid>4400fe9d39ef2c25</PlayerGuid>
 <MachineGuid>02200529</MachineGuid>
 <ProductID>1</ProductID>
@@ -317045,8 +318587,8 @@
 <CheckpointMiss>0</CheckpointMiss>
 <Miss>0</Miss>
 <W5>0</W5>
-<W4>2</W4>
-<W3>8</W3>
+<W4>0</W4>
+<W3>10</W3>
 <W2>21</W2>
 <W1>38</W1>
 <CheckpointHit>0</CheckpointHit>
@@ -317057,11 +318599,11 @@
 <MissedHold>0</MissedHold>
 </HoldNoteScores>
 <RadarValues>
-<Stream>0.802469</Stream>
-<Voltage>0.418778</Voltage>
-<Air>0.416667</Air>
+<Stream>0.814815</Stream>
+<Voltage>1.000000</Voltage>
+<Air>0.583333</Air>
 <Freeze>0.000000</Freeze>
-<Chaos>0.840580</Chaos>
+<Chaos>0.852174</Chaos>
 <Notes>81.000000</Notes>
 <TapsAndHolds>69</TapsAndHolds>
 <Jumps>12</Jumps>
@@ -317201,8 +318743,8 @@
 <Song Dir='Songs/Unofficial/Uberrave/'>
 <Steps Difficulty='Medium' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>13</NumTimesPlayed>
-<LastPlayed>2017-06-26</LastPlayed>
+<NumTimesPlayed>14</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
 <HighGrade>Tier08</HighGrade>
 <HighScore>
 <Name>ZLTH</Name>
@@ -317316,8 +318858,8 @@
 <Song Dir='Songs/Unofficial/Vook/'>
 <Steps Difficulty='Hard' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>29</NumTimesPlayed>
-<LastPlayed>2013-11-05</LastPlayed>
+<NumTimesPlayed>30</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
 <HighGrade>Tier13</HighGrade>
 <HighScore>
 <Name>...</Name>
@@ -317375,8 +318917,8 @@
 <Song Dir='Songs/Unofficial/apOMEGA/'>
 <Steps Difficulty='Beginner' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>3</NumTimesPlayed>
-<LastPlayed>2025-09-16</LastPlayed>
+<NumTimesPlayed>4</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
 <HighGrade>Tier09</HighGrade>
 <HighScore>
 <Name>...</Name>
@@ -317940,6 +319482,12 @@
 </Steps>
 </Song>
 <Song Dir='Songs/Unofficial/neoMAX/'>
+<Steps Difficulty='Beginner' StepsType='dance-single'>
+<HighScoreList>
+<NumTimesPlayed>2</NumTimesPlayed>
+<LastPlayed>2026-12-26</LastPlayed>
+</HighScoreList>
+</Steps>
 <Steps Difficulty='Easy' StepsType='dance-single'>
 <HighScoreList>
 <NumTimesPlayed>3</NumTimesPlayed>
@@ -320766,6 +322314,7 @@
 <CaloriesBurned Date='2026-12-16'>588.019897</CaloriesBurned>
 <CaloriesBurned Date='2026-12-24'>124.509819</CaloriesBurned>
 <CaloriesBurned Date='2026-12-25'>745.094177</CaloriesBurned>
+<CaloriesBurned Date='2026-12-26'>185.624374</CaloriesBurned>
 </CalorieData>
 <CoinData>
 <LastDays>
@@ -320791,8 +322340,8 @@
 <Week10Ago>0</Week10Ago>
 <Week11Ago>0</Week11Ago>
 <Week12Ago>0</Week12Ago>
-<Week13Ago>0</Week13Ago>
-<Week14Ago>1</Week14Ago>
+<Week13Ago>1</Week13Ago>
+<Week14Ago>0</Week14Ago>
 <Week15Ago>0</Week15Ago>
 <Week16Ago>0</Week16Ago>
 <Week17Ago>0</Week17Ago>

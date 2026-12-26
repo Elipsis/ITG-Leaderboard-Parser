@@ -1,8 +1,8 @@
 - player_name: Elipsis
   initials:
   - '...'
-  total_scores: 979
-  top_scores: 911
+  total_scores: 980
+  top_scores: 912
   song_scores:
   - section: In The Groove
     folder: In The Groove
@@ -5354,6 +5354,16 @@
     award: null
     date: '2011-02-03 18:59:49'
     position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Kiss Me Red
+    difficulty: Challenge
+    type: single
+    percentage: '96.52'
+    grade: Tier04
+    award: null
+    date: '2026-12-25 18:55:46'
+    position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: HAVE YOU NEVER BEEN MELLOW
@@ -5513,16 +5523,6 @@
     grade: Tier04
     award: FullComboW3
     date: Unknown Date
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Kiss Me Red
-    difficulty: Challenge
-    type: single
-    percentage: '96.39'
-    grade: Tier04
-    award: null
-    date: '2011-04-25 20:34:14'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
@@ -7393,6 +7393,16 @@
     grade: Tier06
     award: null
     date: '2011-04-25 20:37:43'
+    position: 1
+  - section: Other
+    folder: Unofficial
+    song: Throat Goat
+    difficulty: Hard
+    type: single
+    percentage: '93.77'
+    grade: Tier06
+    award: null
+    date: '2026-12-25 18:50:23'
     position: 1
   - section: In The Groove
     folder: In The Groove 2
@@ -37868,8 +37878,8 @@
     position: 5
 - player_name: MLS
   initials:
-  - MLS
   - MONT
+  - MLS
   total_scores: 169
   top_scores: 46
   song_scores:
@@ -47236,6 +47246,143 @@
     date: '2026-10-25 13:12:17'
     position: 2
   course_scores: []
+- player_name: FAE
+  initials:
+  - FAE
+  total_scores: 13
+  top_scores: 11
+  song_scores:
+  - section: In The Groove
+    folder: In The Groove
+    song: Da Roots
+    difficulty: Beginner
+    type: single
+    percentage: '90.16'
+    grade: Tier07
+    award: SingleDigitW3
+    date: '2026-12-25 18:42:14'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Zodiac
+    difficulty: Beginner
+    type: single
+    percentage: '87.27'
+    grade: Tier08
+    award: SingleDigitW3
+    date: '2026-12-16 02:50:05'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Torn
+    difficulty: Beginner
+    type: single
+    percentage: '86.90'
+    grade: Tier08
+    award: SingleDigitW3
+    date: '2026-12-16 01:39:47'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Touch Me
+    difficulty: Beginner
+    type: single
+    percentage: '85.81'
+    grade: Tier09
+    award: SingleDigitW3
+    date: '2026-12-16 02:20:18'
+    position: 2
+  - section: Other
+    folder: Unofficial
+    song: Throat Goat
+    difficulty: Beginner
+    type: single
+    percentage: '84.05'
+    grade: Tier09
+    award: null
+    date: '2026-12-25 18:33:28'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Lemmings on the Run
+    difficulty: Beginner
+    type: single
+    percentage: '83.28'
+    grade: Tier09
+    award: null
+    date: '2026-12-25 18:45:38'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 1st Mix
+    song: BUTTERFLY
+    difficulty: Beginner
+    type: single
+    percentage: '82.04'
+    grade: Tier10
+    award: null
+    date: '2026-12-16 01:15:58'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: Be in my paradise
+    difficulty: Beginner
+    type: single
+    percentage: '81.08'
+    grade: Tier10
+    award: SingleDigitW3
+    date: '2026-12-25 18:37:52'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Baby Don't You Want Me
+    difficulty: Beginner
+    type: single
+    percentage: '73.57'
+    grade: Tier12
+    award: null
+    date: '2026-12-16 01:19:20'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove
+    song: Pandemonium
+    difficulty: Beginner
+    type: single
+    percentage: '72.50'
+    grade: Tier12
+    award: null
+    date: '2026-12-16 01:35:56'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: While Tha Rekkid Spinz
+    difficulty: Beginner
+    type: single
+    percentage: '70.73'
+    grade: Tier13
+    award: null
+    date: '2026-12-16 02:47:28'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Zodiac
+    difficulty: Easy
+    type: single
+    percentage: '65.00'
+    grade: Tier14
+    award: null
+    date: '2026-12-16 03:00:19'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Energizer
+    difficulty: Beginner
+    type: single
+    percentage: '63.42'
+    grade: Tier15
+    award: null
+    date: '2026-12-16 01:24:50'
+    position: 1
+  course_scores: []
 - player_name: TLOD
   initials:
   - TLOD
@@ -48086,113 +48233,6 @@
     award: null
     date: '2026-10-22 22:43:57'
     position: 2
-  course_scores: []
-- player_name: FAE
-  initials:
-  - FAE
-  total_scores: 10
-  top_scores: 8
-  song_scores:
-  - section: In The Groove
-    folder: In The Groove
-    song: Zodiac
-    difficulty: Beginner
-    type: single
-    percentage: '87.27'
-    grade: Tier08
-    award: SingleDigitW3
-    date: '2026-12-16 02:50:05'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Torn
-    difficulty: Beginner
-    type: single
-    percentage: '86.90'
-    grade: Tier08
-    award: SingleDigitW3
-    date: '2026-12-16 01:39:47'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Touch Me
-    difficulty: Beginner
-    type: single
-    percentage: '85.81'
-    grade: Tier09
-    award: SingleDigitW3
-    date: '2026-12-16 02:20:18'
-    position: 2
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 1st Mix
-    song: BUTTERFLY
-    difficulty: Beginner
-    type: single
-    percentage: '82.04'
-    grade: Tier10
-    award: null
-    date: '2026-12-16 01:15:58'
-    position: 1
-  - section: Other
-    folder: Unofficial
-    song: Throat Goat
-    difficulty: Beginner
-    type: single
-    percentage: '78.26'
-    grade: Tier11
-    award: null
-    date: '2026-12-25 14:53:26'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Baby Don't You Want Me
-    difficulty: Beginner
-    type: single
-    percentage: '73.57'
-    grade: Tier12
-    award: null
-    date: '2026-12-16 01:19:20'
-    position: 2
-  - section: In The Groove
-    folder: In The Groove
-    song: Pandemonium
-    difficulty: Beginner
-    type: single
-    percentage: '72.50'
-    grade: Tier12
-    award: null
-    date: '2026-12-16 01:35:56'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: While Tha Rekkid Spinz
-    difficulty: Beginner
-    type: single
-    percentage: '70.73'
-    grade: Tier13
-    award: null
-    date: '2026-12-16 02:47:28'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Zodiac
-    difficulty: Easy
-    type: single
-    percentage: '65.00'
-    grade: Tier14
-    award: null
-    date: '2026-12-16 03:00:19'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Energizer
-    difficulty: Beginner
-    type: single
-    percentage: '63.42'
-    grade: Tier15
-    award: null
-    date: '2026-12-16 01:24:50'
-    position: 1
   course_scores: []
 - player_name: GMcGregz
   initials:
@@ -51141,6 +51181,203 @@
     date: '2026-11-04 20:33:28'
     position: 3
   course_scores: []
+- player_name: owlfinch
+  initials:
+  - OWL
+  total_scores: 19
+  top_scores: 1
+  song_scores:
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 4th Mix
+    song: KICK THE CAN
+    difficulty: Hard
+    type: single
+    percentage: '88.11'
+    grade: Tier08
+    award: null
+    date: '2026-12-16 00:04:48'
+    position: 8
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 1st Mix
+    song: BUTTERFLY
+    difficulty: Hard
+    type: single
+    percentage: '83.56'
+    grade: Tier09
+    award: null
+    date: '2026-12-15 22:45:08'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove
+    song: Charlene
+    difficulty: Hard
+    type: single
+    percentage: '82.37'
+    grade: Tier10
+    award: null
+    date: '2026-12-16 00:44:05'
+    position: 6
+  - section: In The Groove
+    folder: In The Groove 3
+    song: Dragostea Din Tei
+    difficulty: Hard
+    type: single
+    percentage: '81.78'
+    grade: Tier10
+    award: null
+    date: '2026-12-16 00:30:30'
+    position: 3
+  - section: In The Groove
+    folder: In The Groove
+    song: Lemmings on the Run
+    difficulty: Hard
+    type: single
+    percentage: '80.41'
+    grade: Tier10
+    award: null
+    date: '2026-12-16 00:51:14'
+    position: 5
+  - section: In The Groove
+    folder: In The Groove
+    song: Kiss Me Red
+    difficulty: Hard
+    type: single
+    percentage: '77.37'
+    grade: Tier11
+    award: null
+    date: '2026-12-25 18:55:46'
+    position: 6
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Bumble Bee
+    difficulty: Hard
+    type: single
+    percentage: '77.13'
+    grade: Tier11
+    award: null
+    date: '2026-12-15 23:33:35'
+    position: 4
+  - section: In The Groove
+    folder: In The Groove
+    song: Fly Away
+    difficulty: Hard
+    type: single
+    percentage: '75.64'
+    grade: Tier12
+    award: null
+    date: '2026-12-16 00:48:45'
+    position: 5
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 5th Mix
+    song: B4U glorious style
+    difficulty: Medium
+    type: single
+    percentage: '73.21'
+    grade: Tier12
+    award: null
+    date: '2026-12-16 00:40:35'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 6th Mix
+    song: I'M FOR REAL
+    difficulty: Hard
+    type: single
+    percentage: '72.73'
+    grade: Tier12
+    award: null
+    date: '2026-12-16 00:25:54'
+    position: 6
+  - section: In The Groove
+    folder: In The Groove
+    song: Bubble Dancer
+    difficulty: Hard
+    type: single
+    percentage: '72.39'
+    grade: Tier12
+    award: null
+    date: '2026-12-16 00:02:04'
+    position: 5
+  - section: Other
+    folder: Unofficial
+    song: Throat Goat
+    difficulty: Medium
+    type: single
+    percentage: '69.56'
+    grade: Tier13
+    award: null
+    date: '2026-12-25 18:50:23'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: IF YOU WERE HERE
+    difficulty: Hard
+    type: single
+    percentage: '66.66'
+    grade: Tier14
+    award: null
+    date: '2026-12-15 23:59:03'
+    position: 7
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: Be in my paradise
+    difficulty: Hard
+    type: single
+    percentage: '64.96'
+    grade: Tier14
+    award: null
+    date: '2026-12-25 18:37:52'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 5th Mix
+    song: SANA MORETTE NE ENTE
+    difficulty: Hard
+    type: single
+    percentage: '63.12'
+    grade: Tier15
+    award: null
+    date: '2026-12-15 23:46:51'
+    position: 4
+  - section: In The Groove
+    folder: In The Groove
+    song: Do U Love Me
+    difficulty: Hard
+    type: single
+    percentage: '60.26'
+    grade: Tier15
+    award: null
+    date: '2026-12-25 18:53:17'
+    position: 3
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 5th Mix
+    song: NEVER ENDING STORY
+    difficulty: Hard
+    type: single
+    percentage: '59.80'
+    grade: Tier16
+    award: null
+    date: '2026-12-15 23:42:44'
+    position: 6
+  - section: In The Groove
+    folder: In The Groove
+    song: Mouth
+    difficulty: Hard
+    type: single
+    percentage: '57.44'
+    grade: Tier16
+    award: null
+    date: '2026-12-15 23:36:19'
+    position: 8
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 6th Mix
+    song: Dark Black Forest (short trip)
+    difficulty: Easy
+    type: single
+    percentage: '26.70'
+    grade: Tier17
+    award: null
+    date: '2026-12-15 23:05:06'
+    position: 2
+  course_scores: []
 - player_name: TRIN
   initials:
   - TRIN
@@ -52016,163 +52253,6 @@
     date: '2025-12-16 14:26:09'
     position: 3
   course_scores: []
-- player_name: owlfinch
-  initials:
-  - OWL
-  total_scores: 15
-  top_scores: 0
-  song_scores:
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 4th Mix
-    song: KICK THE CAN
-    difficulty: Hard
-    type: single
-    percentage: '88.11'
-    grade: Tier08
-    award: null
-    date: '2026-12-16 00:04:48'
-    position: 8
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 1st Mix
-    song: BUTTERFLY
-    difficulty: Hard
-    type: single
-    percentage: '83.56'
-    grade: Tier09
-    award: null
-    date: '2026-12-15 22:45:08'
-    position: 2
-  - section: In The Groove
-    folder: In The Groove
-    song: Charlene
-    difficulty: Hard
-    type: single
-    percentage: '82.37'
-    grade: Tier10
-    award: null
-    date: '2026-12-16 00:44:05'
-    position: 6
-  - section: In The Groove
-    folder: In The Groove 3
-    song: Dragostea Din Tei
-    difficulty: Hard
-    type: single
-    percentage: '81.78'
-    grade: Tier10
-    award: null
-    date: '2026-12-16 00:30:30'
-    position: 3
-  - section: In The Groove
-    folder: In The Groove
-    song: Lemmings on the Run
-    difficulty: Hard
-    type: single
-    percentage: '80.41'
-    grade: Tier10
-    award: null
-    date: '2026-12-16 00:51:14'
-    position: 5
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Bumble Bee
-    difficulty: Hard
-    type: single
-    percentage: '77.13'
-    grade: Tier11
-    award: null
-    date: '2026-12-15 23:33:35'
-    position: 4
-  - section: In The Groove
-    folder: In The Groove
-    song: Fly Away
-    difficulty: Hard
-    type: single
-    percentage: '75.64'
-    grade: Tier12
-    award: null
-    date: '2026-12-16 00:48:45'
-    position: 5
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 5th Mix
-    song: B4U glorious style
-    difficulty: Medium
-    type: single
-    percentage: '73.21'
-    grade: Tier12
-    award: null
-    date: '2026-12-16 00:40:35'
-    position: 2
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 6th Mix
-    song: I'M FOR REAL
-    difficulty: Hard
-    type: single
-    percentage: '72.73'
-    grade: Tier12
-    award: null
-    date: '2026-12-16 00:25:54'
-    position: 6
-  - section: In The Groove
-    folder: In The Groove
-    song: Bubble Dancer
-    difficulty: Hard
-    type: single
-    percentage: '72.39'
-    grade: Tier12
-    award: null
-    date: '2026-12-16 00:02:04'
-    position: 5
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 2nd Mix
-    song: IF YOU WERE HERE
-    difficulty: Hard
-    type: single
-    percentage: '66.66'
-    grade: Tier14
-    award: null
-    date: '2026-12-15 23:59:03'
-    position: 7
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 5th Mix
-    song: SANA MORETTE NE ENTE
-    difficulty: Hard
-    type: single
-    percentage: '63.12'
-    grade: Tier15
-    award: null
-    date: '2026-12-15 23:46:51'
-    position: 4
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 5th Mix
-    song: NEVER ENDING STORY
-    difficulty: Hard
-    type: single
-    percentage: '59.80'
-    grade: Tier16
-    award: null
-    date: '2026-12-15 23:42:44'
-    position: 6
-  - section: In The Groove
-    folder: In The Groove
-    song: Mouth
-    difficulty: Hard
-    type: single
-    percentage: '57.44'
-    grade: Tier16
-    award: null
-    date: '2026-12-15 23:36:19'
-    position: 8
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 6th Mix
-    song: Dark Black Forest (short trip)
-    difficulty: Easy
-    type: single
-    percentage: '26.70'
-    grade: Tier17
-    award: null
-    date: '2026-12-15 23:05:06'
-    position: 2
-  course_scores: []
 - player_name: ZOD
   initials:
   - ZOD
@@ -52575,7 +52655,7 @@
     grade: Tier14
     award: null
     date: '2013-12-12 01:51:40'
-    position: 6
+    position: 7
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: Blind Justice ~Torn souls Hurt Faiths~
@@ -52949,6 +53029,33 @@
     award: null
     date: '2025-11-26 13:49:13'
     position: 3
+  course_scores: []
+- player_name: NM
+  initials:
+  - NM
+  total_scores: 2
+  top_scores: 0
+  song_scores:
+  - section: In The Groove
+    folder: In The Groove
+    song: Lemmings on the Run
+    difficulty: Beginner
+    type: single
+    percentage: '49.55'
+    grade: Tier17
+    award: null
+    date: '2026-12-25 18:45:38'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove
+    song: Da Roots
+    difficulty: Beginner
+    type: single
+    percentage: '6.44'
+    grade: Tier17
+    award: null
+    date: '2026-12-25 18:42:14'
+    position: 2
   course_scores: []
 - player_name: NATE
   initials:

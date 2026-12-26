@@ -779,9 +779,18 @@
             date: '2017-05-03 14:40:17'
     - song_title: Be in my paradise
       difficulties_single:
+      - Beginner
       - Hard
       difficulties_double: []
       leaderboards:
+        Beginner (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '81.08'
+            grade: Tier10
+            award: SingleDigitW3
+            date: '2026-12-25 18:37:52'
         Hard (Single):
           type: single
           entries:
@@ -790,6 +799,11 @@
             grade: Tier04
             award: FullComboW2
             date: '2025-12-21 17:37:12'
+          - player: owlfinch
+            percentage: '64.96'
+            grade: Tier14
+            award: null
+            date: '2026-12-25 18:37:52'
     - song_title: been so long
       difficulties_single:
       - Medium
@@ -27885,11 +27899,25 @@
             date: '2014-04-08 03:06:36'
     - song_title: Da Roots
       difficulties_single:
+      - Beginner
       - Medium
       - Hard
       - Challenge
       difficulties_double: []
       leaderboards:
+        Beginner (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '90.16'
+            grade: Tier07
+            award: SingleDigitW3
+            date: '2026-12-25 18:42:14'
+          - player: NM
+            percentage: '6.44'
+            grade: Tier17
+            award: null
+            date: '2026-12-25 18:42:14'
         Medium (Single):
           type: single
           entries:
@@ -28220,6 +28248,11 @@
             grade: Tier11
             award: null
             date: '2011-11-09 23:02:49'
+          - player: owlfinch
+            percentage: '60.26'
+            grade: Tier15
+            award: null
+            date: '2026-12-25 18:53:17'
         Challenge (Single):
           type: single
           entries:
@@ -29114,6 +29147,11 @@
             grade: Tier11
             award: null
             date: '2012-06-07 18:28:34'
+          - player: owlfinch
+            percentage: '77.37'
+            grade: Tier11
+            award: null
+            date: '2026-12-25 18:55:46'
           - player: ZBRA
             percentage: '65.31'
             grade: Tier14
@@ -29123,10 +29161,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '96.39'
+            percentage: '96.52'
             grade: Tier04
             award: null
-            date: '2011-04-25 20:34:14'
+            date: '2026-12-25 18:55:46'
           - player: LONE
             percentage: '77.70'
             grade: Tier11
@@ -29215,6 +29253,7 @@
             date: '2014-03-18 02:02:36'
     - song_title: Lemmings on the Run
       difficulties_single:
+      - Beginner
       - Easy
       - Medium
       - Hard
@@ -29223,6 +29262,19 @@
       - Easy
       - Hard
       leaderboards:
+        Beginner (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '83.28'
+            grade: Tier09
+            award: null
+            date: '2026-12-25 18:45:38'
+          - player: NM
+            percentage: '49.55'
+            grade: Tier17
+            award: null
+            date: '2026-12-25 18:45:38'
         Easy (Single):
           type: single
           entries:
@@ -38871,16 +38923,34 @@
     - song_title: Throat Goat
       difficulties_single:
       - Beginner
+      - Medium
+      - Hard
       difficulties_double: []
       leaderboards:
         Beginner (Single):
           type: single
           entries:
           - player: FAE
-            percentage: '78.26'
-            grade: Tier11
+            percentage: '84.05'
+            grade: Tier09
             award: null
-            date: '2026-12-25 14:53:26'
+            date: '2026-12-25 18:33:28'
+        Medium (Single):
+          type: single
+          entries:
+          - player: owlfinch
+            percentage: '69.56'
+            grade: Tier13
+            award: null
+            date: '2026-12-25 18:50:23'
+        Hard (Single):
+          type: single
+          entries:
+          - player: Elipsis
+            percentage: '93.77'
+            grade: Tier06
+            award: null
+            date: '2026-12-25 18:50:23'
     - song_title: Uberrave
       difficulties_single:
       - Medium

@@ -441,15 +441,20 @@
                 <button type="button" class="active" data-completion-style="single" onclick="showProfileCompletionStyle('single')">Singles</button>
                 <button type="button" data-completion-style="double" onclick="showProfileCompletionStyle('double')">Doubles</button>
             </div>
-            <div class="completion-legend" aria-label="Combo award legend">
-                <span><span class="completion-swatch completion-ffc"></span> Full Fantastic Combo</span>
-                <span><span class="completion-swatch completion-fec completion-one-excellent"></span> One Excellent</span>
-                <span><span class="completion-swatch completion-fec completion-single-digit"></span> Single Digit Excellent</span>
-                <span><span class="completion-swatch completion-fec"></span> Full Excellent Combo</span>
-                <span><span class="completion-swatch completion-fc completion-one-great"></span> One Great</span>
-                <span><span class="completion-swatch completion-fc completion-single-digit"></span> Single Digit Great</span>
-                <span><span class="completion-swatch completion-fc"></span> Full Combo</span>
-                <span><span class="completion-swatch completion-none"></span> No combo</span>
+            <div class="statistics-controls" role="group" aria-label="Song completion songs shown">
+                <button type="button" class="active" data-completion-mode="all" aria-pressed="true" onclick="showProfileCompletionMode('all')">Show All</button>
+                <button type="button" data-completion-mode="hide-unplayed" aria-pressed="false" onclick="showProfileCompletionMode('hide-unplayed')">Hide Unplayed</button>
+                <button type="button" data-completion-mode="unplayed-only" aria-pressed="false" onclick="showProfileCompletionMode('unplayed-only')">Unplayed Only</button>
+            </div>
+            <div class="completion-legend" role="group" aria-label="Filter songs by combo award">
+                <button type="button" class="completion-legend-filter" data-completion-award="FullComboW1" aria-pressed="false" onclick="showProfileCompletionAward('FullComboW1')"><span class="completion-swatch completion-ffc" aria-hidden="true"></span> Full Fantastic Combo</button>
+                <button type="button" class="completion-legend-filter" data-completion-award="OneW2" aria-pressed="false" onclick="showProfileCompletionAward('OneW2')"><span class="completion-swatch completion-fec completion-one-excellent" aria-hidden="true"></span> One Excellent</button>
+                <button type="button" class="completion-legend-filter" data-completion-award="SingleDigitW2" aria-pressed="false" onclick="showProfileCompletionAward('SingleDigitW2')"><span class="completion-swatch completion-fec completion-single-digit" aria-hidden="true"></span> Single Digit Excellent</button>
+                <button type="button" class="completion-legend-filter" data-completion-award="FullComboW2" aria-pressed="false" onclick="showProfileCompletionAward('FullComboW2')"><span class="completion-swatch completion-fec" aria-hidden="true"></span> Full Excellent Combo</button>
+                <button type="button" class="completion-legend-filter" data-completion-award="OneW3" aria-pressed="false" onclick="showProfileCompletionAward('OneW3')"><span class="completion-swatch completion-fc completion-one-great" aria-hidden="true"></span> One Great</button>
+                <button type="button" class="completion-legend-filter" data-completion-award="SingleDigitW3" aria-pressed="false" onclick="showProfileCompletionAward('SingleDigitW3')"><span class="completion-swatch completion-fc completion-single-digit" aria-hidden="true"></span> Single Digit Great</button>
+                <button type="button" class="completion-legend-filter" data-completion-award="FullComboW3" aria-pressed="false" onclick="showProfileCompletionAward('FullComboW3')"><span class="completion-swatch completion-fc" aria-hidden="true"></span> Full Combo</button>
+                <button type="button" class="completion-legend-filter" data-completion-award="none" aria-pressed="false" onclick="showProfileCompletionAward('none')"><span class="completion-swatch completion-none" aria-hidden="true"></span> No combo</button>
             </div>
             <div id="playerCompletionGrid" class="completion-grid"></div>
         </section>
@@ -479,6 +484,8 @@
     let currentProfileScoreScope = 'all';
     let currentProfileFilters = {difficulty: null, group: null};
     let currentCompletionStyle = 'single';
+    let currentCompletionMode = 'all';
+    let currentCompletionAwardFilter = null;
 
     document.querySelectorAll('[data-bar-width]').forEach(bar => {
         bar.style.width = `${bar.dataset.barWidth}%`;
@@ -561,6 +568,8 @@
         currentProfileScoreScope = 'all';
         currentCompletionStyle = 'single';
         currentProfileFilters = {difficulty: null, group: null};
+        currentCompletionMode = 'all';
+        currentCompletionAwardFilter = null;
         switchView('player-profile');
         if (currentProfileEntity === 'completion') renderProfileCompletion();
         else renderProfileScores();
@@ -654,6 +663,16 @@
         });
         document.querySelectorAll('[data-completion-style]').forEach(button => {
             button.classList.toggle('active', button.dataset.completionStyle === currentCompletionStyle);
+        });
+        document.querySelectorAll('[data-completion-mode]').forEach(button => {
+            const isActive = button.dataset.completionMode === currentCompletionMode;
+            button.classList.toggle('active', isActive);
+            button.setAttribute('aria-pressed', String(isActive));
+        });
+        document.querySelectorAll('[data-completion-award]').forEach(button => {
+            const isActive = button.dataset.completionAward === currentCompletionAwardFilter;
+            button.classList.toggle('active', isActive);
+            button.setAttribute('aria-pressed', String(isActive));
         });
         document.querySelectorAll('[data-profile-score-view]').forEach(button => {
             button.classList.toggle('active', button.dataset.profileScoreView === currentProfileScoreView);
@@ -804,6 +823,46 @@
         return 'completion-none';
     }
 
+    function completionAwardMatches(score, award) {
+        if (!score) return false;
+        if (award === 'none') return completionAwardClass(score.award) === 'completion-none';
+        return score.award === award;
+    }
+
+    function completionSongHasAward(sectionName, folderName, song) {
+        return completionDifficultyNames.some(difficulty =>
+            completionAwardMatches(
+                findCompletionScore(
+                    currentPlayerProfile,
+                    sectionName,
+                    folderName,
+                    song.song_title,
+                    difficulty,
+                    currentCompletionStyle
+                ),
+                currentCompletionAwardFilter
+            )
+        );
+    }
+
+    function completionSongHasPlayerScore(sectionName, folderName, song) {
+        return currentPlayerProfile.song_scores.some(score =>
+            completionKey(score.section) === completionKey(sectionName)
+            && completionKey(score.folder) === completionKey(folderName)
+            && completionKey(score.song) === completionKey(song.song_title)
+            && completionKey(score.type) === completionKey(currentCompletionStyle)
+            && completionDifficultyNames.some(difficulty =>
+                completionKey(score.difficulty) === completionKey(difficulty)
+            )
+        );
+    }
+
+    function completionSongMatchesMode(sectionName, folderName, song) {
+        if (currentCompletionMode === 'all') return true;
+        const hasPlayerScore = completionSongHasPlayerScore(sectionName, folderName, song);
+        return currentCompletionMode === 'hide-unplayed' ? hasPlayerScore : !hasPlayerScore;
+    }
+
     function wrapCompletionRank(box, position) {
         const rank = Number(position);
         const wrapper = document.createElement('span');
@@ -897,6 +956,9 @@
                     || completionChartExists(song, 'Medium', currentCompletionStyle)
                     || completionChartExists(song, 'Hard', currentCompletionStyle)
                     || completionChartExists(song, 'Challenge', currentCompletionStyle))
+                    && completionSongMatchesMode(section.section_name, folder.folder_name, song)
+                    && (currentCompletionAwardFilter === null
+                    || completionSongHasAward(section.section_name, folder.folder_name, song))
                 );
                 return {folder, songs};
             }).filter(item => item.songs.length);
@@ -980,9 +1042,24 @@
         if (!grid.children.length) {
             const empty = document.createElement('p');
             empty.className = 'completion-empty';
-            empty.textContent = 'No songs match the search.';
+            empty.textContent = 'No songs match the current filters.';
             grid.appendChild(empty);
         }
+    }
+
+    function showProfileCompletionAward(award) {
+        currentCompletionAwardFilter = currentCompletionAwardFilter === award ? null : award;
+        if (currentCompletionMode === 'unplayed-only' && currentCompletionAwardFilter !== null) {
+            currentCompletionMode = 'all';
+        }
+        renderProfileCompletion();
+    }
+
+    function showProfileCompletionMode(mode) {
+        if (!['all', 'hide-unplayed', 'unplayed-only'].includes(mode)) return;
+        currentCompletionMode = mode;
+        if (mode === 'unplayed-only') currentCompletionAwardFilter = null;
+        renderProfileCompletion();
     }
 
     function showProfileScoreView(view) {

@@ -25,7 +25,19 @@ OUTPUT_CSS = OUTPUT_HTML.parent / "leaderboard.css"
 
 DIFFICULTY_ORDER = ("Novice", "Easy", "Medium", "Hard", "Expert", "Edit")
 DIFFICULTY_RANK = {difficulty: rank for rank, difficulty in enumerate(DIFFICULTY_ORDER)}
+DIFFICULTY_NAME_ALIASES = {"Beginner": "Novice", "Challenge": "Expert"}
 GRADE_ORDER = tuple(f"Tier{tier:02d}" for tier in range(17, 0, -1))
+COMBO_ORDER = ("No Combo", "FC", "SDG", "1G", "FEC", "SDE", "1E", "FFC")
+COMBO_AWARD_LABELS = {
+    "FullComboW3": "FC",
+    "SingleDigitW3": "SDG",
+    "OneW3": "1G",
+    "FullComboW2": "FEC",
+    "SingleDigitW2": "SDE",
+    "OneW2": "1E",
+    "FullComboW1": "FFC",
+}
+COMBO_AWARD_BY_LABEL = {label: award for award, label in COMBO_AWARD_LABELS.items()}
 PLAYER_PROFILE_SCORE_LIMIT = 20
 
 def load_yaml_data():
@@ -77,9 +89,21 @@ def build_course_difficulty_meters(difficulty_catalog):
                     meters[(*identity, "double", difficulty)] = meter
     return meters
 
+def normalize_difficulty_name(difficulty):
+    return DIFFICULTY_NAME_ALIASES.get(difficulty, difficulty)
+
 def get_score_meter(score, meter_lookup, identity_keys):
     identity = tuple(score.get(key) for key in identity_keys)
-    return meter_lookup.get((*identity, score.get("type"), score.get("difficulty")))
+    difficulty = score.get("difficulty")
+    meter_key = (*identity, score.get("type"), difficulty)
+    meter = meter_lookup.get(meter_key)
+    if meter is not None:
+        return meter
+
+    normalized_difficulty = normalize_difficulty_name(difficulty)
+    if normalized_difficulty == difficulty:
+        return None
+    return meter_lookup.get((*identity, score.get("type"), normalized_difficulty))
 
 def build_meter_distribution(
     scores,
@@ -98,15 +122,15 @@ def build_meter_distribution(
             continue
 
         identity = tuple(score.get(key) for key in identity_keys)
-        difficulty = score.get("difficulty")
+        difficulty = normalize_difficulty_name(score.get("difficulty"))
         chart_key = (*identity, chart_type, difficulty)
         if chart_key in seen_charts:
             continue
-        seen_charts.add(chart_key)
 
-        meter = meter_lookup.get(chart_key)
+        meter = get_score_meter(score, meter_lookup, identity_keys)
         if meter is None:
             continue
+        seen_charts.add(chart_key)
         if not isinstance(meter, (int, float)) or meter < 1 or not float(meter).is_integer():
             raise ValueError(f"Expected a positive integer chart meter, got {meter!r}")
 
@@ -149,7 +173,8 @@ def build_grade_distribution(
             continue
 
         identity = tuple(score.get(key) for key in identity_keys)
-        difficulty = score.get("difficulty")
+        source_difficulty = score.get("difficulty")
+        difficulty = normalize_difficulty_name(source_difficulty)
         if difficulty not in DIFFICULTY_ORDER:
             continue
         chart_key = (*identity, chart_type, difficulty)
@@ -171,6 +196,107 @@ def build_grade_distribution(
         ]
         distributions.append({
             "grade": grade,
+            "count": sum(segment["count"] for segment in segments),
+            "segments": segments,
+        })
+    return distributions
+
+def build_combo_distribution(
+    scores,
+    identity_keys,
+    chart_type,
+    machine_records_only=False,
+):
+    combo_counts = Counter()
+    seen_charts = set()
+
+    for score in scores:
+        if score.get("type") != chart_type:
+            continue
+        if machine_records_only and score.get("position") != 1:
+            continue
+
+        identity = tuple(score.get(key) for key in identity_keys)
+        source_difficulty = score.get("difficulty")
+        difficulty = normalize_difficulty_name(source_difficulty)
+        if difficulty not in DIFFICULTY_ORDER:
+            continue
+        chart_key = (*identity, chart_type, difficulty)
+        if chart_key in seen_charts:
+            continue
+        seen_charts.add(chart_key)
+
+        combo = COMBO_AWARD_LABELS.get(score.get("award"), "No Combo")
+        combo_counts[(combo, difficulty)] += 1
+
+    if not combo_counts:
+        return []
+
+    distributions = []
+    for combo in COMBO_ORDER:
+        segments = [
+            {"difficulty": difficulty, "count": combo_counts[(combo, difficulty)]}
+            for difficulty in DIFFICULTY_ORDER
+            if combo_counts[(combo, difficulty)]
+        ]
+        distributions.append({
+            "combo": combo,
+            "count": sum(segment["count"] for segment in segments),
+            "segments": segments,
+        })
+    return distributions
+
+def build_combo_meter_distribution(
+    scores,
+    meter_lookup,
+    identity_keys,
+    chart_type,
+    machine_records_only=False,
+):
+    combo_counts = Counter()
+    seen_charts = set()
+
+    for score in scores:
+        if score.get("type") != chart_type:
+            continue
+        if machine_records_only and score.get("position") != 1:
+            continue
+
+        identity = tuple(score.get(key) for key in identity_keys)
+        difficulty = normalize_difficulty_name(score.get("difficulty"))
+        if difficulty not in DIFFICULTY_ORDER:
+            continue
+        chart_key = (*identity, chart_type, difficulty)
+        if chart_key in seen_charts:
+            continue
+
+        meter = get_score_meter(score, meter_lookup, identity_keys)
+        if meter is None:
+            continue
+        seen_charts.add(chart_key)
+        if not isinstance(meter, (int, float)) or meter < 1 or not float(meter).is_integer():
+            raise ValueError(f"Expected a positive integer chart meter, got {meter!r}")
+
+        combo = COMBO_AWARD_LABELS.get(score.get("award"), "No Combo")
+        combo_counts[(int(meter), combo)] += 1
+
+    if not combo_counts:
+        return []
+
+    distributions = []
+    # COMBO_ORDER is weakest-to-strongest; the chart's reversed stack puts FFC at the top.
+    for meter in range(1, max(value for value, _combo in combo_counts) + 1):
+        segments = [
+            {
+                "combo": combo,
+                "award": COMBO_AWARD_BY_LABEL.get(combo),
+                "count": combo_counts[(meter, combo)],
+            }
+            for combo in COMBO_ORDER
+            if combo_counts[(meter, combo)]
+        ]
+        distributions.append({
+            "meter": meter,
             "count": sum(segment["count"] for segment in segments),
             "segments": segments,
         })
@@ -576,6 +702,76 @@ def build_player_profiles(
             "machine_records": build_grade_statistics(True),
         }
 
+        def build_combo_statistics(machine_records_only):
+            return {
+                "song-single": build_combo_distribution(
+                    song_scores,
+                    ("section", "folder", "song"),
+                    "single",
+                    machine_records_only,
+                ),
+                "song-double": build_combo_distribution(
+                    song_scores,
+                    ("section", "folder", "song"),
+                    "double",
+                    machine_records_only,
+                ),
+                "course-single": build_combo_distribution(
+                    course_scores,
+                    ("classification", "pack", "course"),
+                    "single",
+                    machine_records_only,
+                ),
+                "course-double": build_combo_distribution(
+                    course_scores,
+                    ("classification", "pack", "course"),
+                    "double",
+                    machine_records_only,
+                ),
+            }
+
+        combo_statistics = {
+            "all_passes": build_combo_statistics(False),
+            "machine_records": build_combo_statistics(True),
+        }
+
+        def build_combo_meter_statistics(machine_records_only):
+            return {
+                "song-single": build_combo_meter_distribution(
+                    song_scores,
+                    song_difficulty_meters,
+                    ("section", "folder", "song"),
+                    "single",
+                    machine_records_only,
+                ),
+                "song-double": build_combo_meter_distribution(
+                    song_scores,
+                    song_difficulty_meters,
+                    ("section", "folder", "song"),
+                    "double",
+                    machine_records_only,
+                ),
+                "course-single": build_combo_meter_distribution(
+                    course_scores,
+                    course_difficulty_meters,
+                    ("classification", "pack", "course"),
+                    "single",
+                    machine_records_only,
+                ),
+                "course-double": build_combo_meter_distribution(
+                    course_scores,
+                    course_difficulty_meters,
+                    ("classification", "pack", "course"),
+                    "double",
+                    machine_records_only,
+                ),
+            }
+
+        combo_meter_statistics = {
+            "all_passes": build_combo_meter_statistics(False),
+            "machine_records": build_combo_meter_statistics(True),
+        }
+
         def build_difficulty_counts(scores):
             counts = Counter(score.get("difficulty") for score in scores)
             ordered = [difficulty for difficulty in DIFFICULTY_ORDER if counts[difficulty]]
@@ -603,6 +799,8 @@ def build_player_profiles(
             "course_scores": course_scores,
             "meter_statistics": meter_statistics,
             "grade_statistics": grade_statistics,
+            "combo_statistics": combo_statistics,
+            "combo_meter_statistics": combo_meter_statistics,
         })
 
     return profiles, player_profile_ids

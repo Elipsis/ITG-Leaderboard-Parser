@@ -5,11 +5,11 @@
     --text-muted: #94a3b8;
     --accent-blue: #3b82f6;
     --accent-gold: #f59e0b;
-    --diff-beginner: #c084fc;
+    --diff-novice: #c084fc;
     --diff-easy: #4ade80;
     --diff-medium: #facc15;
     --diff-hard: #f87171;
-    --diff-challenge: #38bdf8;
+    --diff-expert: #38bdf8;
     --diff-edit: #a1a1aa;
 }
 
@@ -100,22 +100,22 @@ h1 {
 .badge-btn:hover { filter: brightness(1.2); transform: translateY(-1px); }
 .badge-btn.active-toggle { border-color: #ffffff; box-shadow: 0 0 8px rgba(255,255,255,0.3); }
 
-.diff-beginner { background-color: var(--diff-beginner); }
+.diff-novice { background-color: var(--diff-novice); }
 .diff-easy { background-color: var(--diff-easy); }
 .diff-medium { background-color: var(--diff-medium); }
 .diff-hard { background-color: var(--diff-hard); }
-.diff-challenge { background-color: var(--diff-challenge); }
+.diff-expert { background-color: var(--diff-expert); }
 .diff-edit { background-color: var(--diff-edit); }
 
 .leaderboard-drawer { display: none; margin-top: 12px; padding: 12px; border-radius: 6px; background-color: rgba(15, 17, 26, 0.6); border-left: 4px solid transparent; }
 .leaderboard-drawer.active-drawer { display: block; animation: slideDown 0.2s ease-out; }
 .drawer-title { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.5px; margin: 0 0 8px 0; font-weight: bold; }
 
-.title-beginner { color: var(--diff-beginner); border-color: var(--diff-beginner) !important; }
+.title-novice { color: var(--diff-novice); border-color: var(--diff-novice) !important; }
 .title-easy { color: var(--diff-easy); border-color: var(--diff-easy) !important; }
 .title-medium { color: var(--diff-medium); border-color: var(--diff-medium) !important; }
 .title-hard { color: var(--diff-hard); border-color: var(--diff-hard) !important; }
-.title-challenge { color: var(--diff-challenge); border-color: var(--diff-challenge) !important; }
+.title-expert { color: var(--diff-expert); border-color: var(--diff-expert) !important; }
 .title-edit { color: var(--diff-edit); border-color: var(--diff-edit) !important; }
 
 .score-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; text-align: left; background: transparent; border: none; }
@@ -224,13 +224,27 @@ h1 {
 .completion-unplayed { background: rgba(148,163,184,0.12); color: #64748b; border-style: dashed; }
 .completion-score-link { display: inline-flex; line-height: 0; text-decoration: none; }
 .completion-empty { color: var(--text-muted); text-align: center; padding: 20px; }
-.bar-beginner { background: var(--diff-beginner); }
+.bar-novice { background: var(--diff-novice); }
 .bar-easy { background: var(--diff-easy); }
 .bar-medium { background: var(--diff-medium); }
 .bar-hard { background: var(--diff-hard); }
-.bar-challenge { background: var(--diff-challenge); }
+.bar-expert { background: var(--diff-expert); }
+.bar-edit { background: var(--diff-edit); }
 .bar-most-difficult { background: #e5aa5b; }
 .bar-mix { background: #65b6a2; }
+.player-meter-legend { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 10px 0; }
+.player-meter-legend-item { display: inline-flex; align-items: center; gap: 6px; color: var(--text-muted); font-size: 0.82rem; }
+.player-meter-legend-swatch { width: 12px; height: 12px; border-radius: 3px; }
+.player-meter-chart-scroll { overflow-x: auto; }
+.player-meter-bars { display: flex; align-items: flex-end; gap: 10px; min-width: max-content; padding: 8px 4px; }
+.player-grade-bars .player-meter-column { width: 50px; }
+.player-combo-bars .player-meter-column { width: 66px; }
+.player-meter-column { display: grid; grid-template-rows: 20px 220px 24px; width: 42px; text-align: center; font-variant-numeric: tabular-nums; }
+.player-meter-total, .player-meter-label { color: var(--text-muted); font-size: 0.78rem; }
+.player-meter-track { display: flex; align-items: flex-end; justify-content: center; border-bottom: 1px solid #64748b; }
+.player-meter-stack { display: flex; flex-direction: column-reverse; width: 100%; overflow: hidden; border-radius: 4px 4px 0 0; }
+.player-meter-segment { flex-basis: 0; min-height: 0; }
+.player-meter-segment + .player-meter-segment { border-top: 1px solid rgba(15, 23, 42, 0.3); }
 
 @keyframes barEnter { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @keyframes slideDown { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
@@ -241,4 +255,7 @@ h1 {
 
 @media (max-width: 700px) {
     .player-profile-breakdowns { grid-template-columns: 1fr; }
+    .player-meter-column { width: 34px; }
+    .player-grade-bars .player-meter-column { width: 44px; }
+    .player-combo-bars .player-meter-column { width: 58px; }
 }

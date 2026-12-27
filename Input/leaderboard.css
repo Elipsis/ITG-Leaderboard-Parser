@@ -238,6 +238,7 @@ h1 {
 .player-meter-chart-scroll { overflow-x: auto; }
 .player-meter-bars { display: flex; align-items: flex-end; gap: 10px; min-width: max-content; padding: 8px 4px; }
 .player-grade-bars .player-meter-column { width: 50px; }
+.player-combo-bars .player-meter-column { width: 66px; }
 .player-meter-column { display: grid; grid-template-rows: 20px 220px 24px; width: 42px; text-align: center; font-variant-numeric: tabular-nums; }
 .player-meter-total, .player-meter-label { color: var(--text-muted); font-size: 0.78rem; }
 .player-meter-track { display: flex; align-items: flex-end; justify-content: center; border-bottom: 1px solid #64748b; }
@@ -256,4 +257,5 @@ h1 {
     .player-profile-breakdowns { grid-template-columns: 1fr; }
     .player-meter-column { width: 34px; }
     .player-grade-bars .player-meter-column { width: 44px; }
+    .player-combo-bars .player-meter-column { width: 58px; }
 }

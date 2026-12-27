@@ -399,6 +399,7 @@
             <button type="button" data-profile-entity="courses" onclick="showProfileEntity('courses')">Course Scores</button>
             <button type="button" data-profile-entity="statistics" onclick="showProfileEntity('statistics')">Difficulty Statistics</button>
             <button type="button" data-profile-entity="grade-statistics" onclick="showProfileEntity('grade-statistics')">Grade Statistics</button>
+            <button type="button" data-profile-entity="combo-statistics" onclick="showProfileEntity('combo-statistics')">Combo Statistics</button>
         </div>
         <div class="player-profile-breakdowns" id="playerProfileBreakdowns">
             <section>
@@ -466,7 +467,7 @@
                 <button type="button" class="active" aria-pressed="true" data-meter-scope="all_passes" onclick="showProfileMeterScope('all_passes')">All Passes</button>
                 <button type="button" aria-pressed="false" data-meter-scope="machine_records" onclick="showProfileMeterScope('machine_records')">Machine Records Only</button>
             </div>
-            <h3 id="playerMeterChartTitle">Passed Charts by Numeric Difficulty</h3>
+            <h3 id="playerMeterChartTitle">Passed Charts By Meter</h3>
             <div class="statistics-controls" role="group" aria-label="Difficulty statistics chart type">
                 <button type="button" class="active" aria-pressed="true" data-meter-graph="song-single" onclick="showProfileMeterGraph('song-single')">Song Singles</button>
                 <button type="button" aria-pressed="false" data-meter-graph="song-double" onclick="showProfileMeterGraph('song-double')">Song Doubles</button>
@@ -476,7 +477,7 @@
             <div id="playerMeterChartLegend" class="player-meter-legend" aria-label="Difficulty color legend"></div>
             <p id="playerMeterChartMessage" class="statistics-empty" aria-live="polite"></p>
             <div class="player-meter-chart-scroll">
-                <div id="playerMeterChart" class="player-meter-bars" aria-label="Passed charts by numeric difficulty"></div>
+                <div id="playerMeterChart" class="player-meter-bars" aria-label="Passed charts by meter"></div>
             </div>
         </section>
         <section class="player-profile-section" id="playerGradeStatisticsSection" hidden>
@@ -495,6 +496,30 @@
             <p id="playerGradeChartMessage" class="statistics-empty" aria-live="polite"></p>
             <div class="player-meter-chart-scroll">
                 <div id="playerGradeChart" class="player-meter-bars player-grade-bars" aria-label="Passed charts by grade"></div>
+            </div>
+        </section>
+        <section class="player-profile-section" id="playerComboStatisticsSection" hidden>
+            <div class="statistics-controls" role="group" aria-label="Combo statistics record scope">
+                <button type="button" class="active" aria-pressed="true" data-combo-scope="all_passes" onclick="showProfileComboScope('all_passes')">All Passes</button>
+                <button type="button" aria-pressed="false" data-combo-scope="machine_records" onclick="showProfileComboScope('machine_records')">Machine Records Only</button>
+            </div>
+            <h3 id="playerComboChartTitle">Passed Charts by Combo</h3>
+            <div class="statistics-controls" role="group" aria-label="Combo statistics chart type">
+                <button type="button" class="active" aria-pressed="true" data-combo-graph="song-single" onclick="showProfileComboGraph('song-single')">Song Singles</button>
+                <button type="button" aria-pressed="false" data-combo-graph="song-double" onclick="showProfileComboGraph('song-double')">Song Doubles</button>
+                <button type="button" aria-pressed="false" data-combo-graph="course-single" onclick="showProfileComboGraph('course-single')">Course Singles</button>
+                <button type="button" aria-pressed="false" data-combo-graph="course-double" onclick="showProfileComboGraph('course-double')">Course Doubles</button>
+            </div>
+            <div id="playerComboChartLegend" class="player-meter-legend" aria-label="Difficulty color legend"></div>
+            <p id="playerComboChartMessage" class="statistics-empty" aria-live="polite"></p>
+            <div class="player-meter-chart-scroll">
+                <div id="playerComboChart" class="player-meter-bars player-combo-bars" aria-label="Passed charts by combo award"></div>
+            </div>
+            <h3 id="playerComboMeterChartTitle">Combos by Meter</h3>
+            <div id="playerComboMeterChartLegend" class="player-meter-legend" aria-label="Combo award color legend"></div>
+            <p id="playerComboMeterChartMessage" class="statistics-empty" aria-live="polite"></p>
+            <div class="player-meter-chart-scroll">
+                <div id="playerComboMeterChart" class="player-meter-bars" aria-label="Passed charts by meter, stacked by combo award"></div>
             </div>
         </section>
     </div>
@@ -609,7 +634,7 @@
         document.getElementById('playerProfileName').textContent = profile.player_name;
         document.getElementById('playerProfileInitials').textContent = profile.initials.join(', ');
         document.getElementById('completionSearch').value = '';
-        currentProfileEntity = ['songs', 'courses', 'completion', 'statistics', 'grade-statistics'].includes(entity) ? entity : 'completion';
+        currentProfileEntity = ['songs', 'courses', 'completion', 'statistics', 'grade-statistics', 'combo-statistics'].includes(entity) ? entity : 'completion';
         currentProfileScoreView = 'latest';
         currentProfileScoreScope = 'all';
         currentProfileMeterGraph = 'song-single';
@@ -622,17 +647,19 @@
         if (currentProfileEntity === 'completion') renderProfileCompletion();
         else if (currentProfileEntity === 'statistics') renderProfileStatistics();
         else if (currentProfileEntity === 'grade-statistics') renderProfileGradeStatistics();
+        else if (currentProfileEntity === 'combo-statistics') renderProfileComboStatistics();
         else renderProfileScores();
         if (updateUrl) updateShareableHash(`#${encodeURIComponent(profile.player_name)}-${currentProfileEntity}`);
     }
 
     function showProfileEntity(entity) {
-        if (!['songs', 'courses', 'completion', 'statistics', 'grade-statistics'].includes(entity)) return;
+        if (!['songs', 'courses', 'completion', 'statistics', 'grade-statistics', 'combo-statistics'].includes(entity)) return;
         currentProfileEntity = entity;
         currentProfileFilters = {difficulty: null, group: null};
         if (entity === 'completion') renderProfileCompletion();
         else if (entity === 'statistics') renderProfileStatistics();
         else if (entity === 'grade-statistics') renderProfileGradeStatistics();
+        else if (entity === 'combo-statistics') renderProfileComboStatistics();
         else renderProfileScores();
         if (currentPlayerProfileId !== null) {
             updateShareableHash(`#${encodeURIComponent(currentPlayerProfile.player_name)}-${entity}`);
@@ -667,6 +694,18 @@
         if (!['all_passes', 'machine_records'].includes(scope)) return;
         currentProfileMeterScope = scope;
         renderProfileGradeStatistics();
+    }
+
+    function showProfileComboGraph(graph) {
+        if (!['song-single', 'song-double', 'course-single', 'course-double'].includes(graph)) return;
+        currentProfileMeterGraph = graph;
+        renderProfileComboStatistics();
+    }
+
+    function showProfileComboScope(scope) {
+        if (!['all_passes', 'machine_records'].includes(scope)) return;
+        currentProfileMeterScope = scope;
+        renderProfileComboStatistics();
     }
 
     function returnFromPlayerProfile() {
@@ -791,6 +830,7 @@
         document.getElementById('playerCompletionSection').hidden = true;
         document.getElementById('playerStatisticsSection').hidden = true;
         document.getElementById('playerGradeStatisticsSection').hidden = true;
+        document.getElementById('playerComboStatisticsSection').hidden = true;
         const isLatest = currentProfileScoreView === 'latest';
         const isMeter = currentProfileScoreView === 'meter';
         const isAll = currentProfileScoreScope === 'all';
@@ -864,7 +904,18 @@
         updateProfileScoreControls();
     }
 
-    function renderProfileStatisticsChart(chartId, legendId, messageId, distributions, emptyMessage, barMessage) {
+    const comboMeterLegend = [
+        { combo: 'No Combo', label: 'No Combo', award: null },
+        { combo: 'FC', label: 'Full Combo', award: 'FullComboW3' },
+        { combo: 'SDG', label: 'Single Digit Great', award: 'SingleDigitW3' },
+        { combo: '1G', label: 'One Great', award: 'OneW3' },
+        { combo: 'FEC', label: 'Full Excellent Combo', award: 'FullComboW2' },
+        { combo: 'SDE', label: 'Single Digit Excellent', award: 'SingleDigitW2' },
+        { combo: '1E', label: 'One Excellent', award: 'OneW2' },
+        { combo: 'FFC', label: 'Full Fantastic Combo', award: 'FullComboW1' }
+    ];
+
+    function renderProfileStatisticsChart(chartId, legendId, messageId, distributions, emptyMessage, barMessage, options = {}) {
         const chart = document.getElementById(chartId);
         const legend = document.getElementById(legendId);
         const message = document.getElementById(messageId);
@@ -877,18 +928,28 @@
         }
         message.textContent = barMessage;
 
-        const difficultyOrder = ['Novice', 'Easy', 'Medium', 'Hard', 'Expert', 'Edit'];
         const presentDifficulties = new Set(
             distributions.flatMap(distribution => distribution.segments.map(segment => segment.difficulty))
         );
-        difficultyOrder.filter(difficulty => presentDifficulties.has(difficulty)).forEach(difficulty => {
+        const legendItems = options.comboByMeter
+            ? comboMeterLegend.map(item => ({
+                label: item.label,
+                swatchClass: `completion-swatch ${completionAwardClass(item.award)}`
+            }))
+            : ['Novice', 'Easy', 'Medium', 'Hard', 'Expert', 'Edit']
+                .filter(difficulty => presentDifficulties.has(difficulty))
+                .map(difficulty => ({
+                    label: difficulty,
+                    swatchClass: `player-meter-legend-swatch bar-${difficulty.toLowerCase()}`
+                }));
+        legendItems.forEach(legendEntry => {
             const item = document.createElement('span');
             item.className = 'player-meter-legend-item';
             const swatch = document.createElement('span');
-            swatch.className = `player-meter-legend-swatch bar-${difficulty.toLowerCase()}`;
+            swatch.className = legendEntry.swatchClass;
             swatch.setAttribute('aria-hidden', 'true');
             const label = document.createElement('span');
-            label.textContent = difficulty;
+            label.textContent = legendEntry.label;
             item.append(swatch, label);
             legend.appendChild(item);
         });
@@ -896,9 +957,12 @@
         const maximumCount = Math.max(...distributions.map(distribution => distribution.count));
         distributions.forEach(distribution => {
             const isGrade = distribution.grade !== undefined;
+            const isCombo = distribution.combo !== undefined;
             const labelText = isGrade
                 ? completionGradeNames[distribution.grade] ?? distribution.grade
-                : distribution.meter;
+                : isCombo
+                    ? distribution.combo
+                    : distribution.meter;
             const column = document.createElement('div');
             column.className = 'player-meter-column';
 
@@ -914,14 +978,19 @@
             stack.setAttribute('role', 'img');
             stack.setAttribute(
                 'aria-label',
-                `${distribution.count} passed charts ${isGrade ? 'with grade' : 'at meter'} ${labelText}`
+                `${distribution.count} passed charts ${isGrade ? 'with grade' : isCombo ? 'with combo award' : 'at meter'} ${labelText}`
             );
 
             distribution.segments.forEach(segment => {
                 const bar = document.createElement('span');
-                bar.className = `player-meter-segment bar-${segment.difficulty.toLowerCase()}`;
+                const comboEntry = options.comboByMeter
+                    ? comboMeterLegend.find(item => item.combo === segment.combo)
+                    : null;
+                bar.className = options.comboByMeter
+                    ? `player-meter-segment ${completionAwardClass(segment.award)}`
+                    : `player-meter-segment bar-${segment.difficulty.toLowerCase()}`;
                 bar.style.flexGrow = segment.count;
-                bar.title = `${segment.difficulty}: ${segment.count}`;
+                bar.title = `${comboEntry?.label ?? segment.difficulty}: ${segment.count}`;
                 bar.setAttribute('aria-hidden', 'true');
                 stack.appendChild(bar);
             });
@@ -942,6 +1011,7 @@
         document.getElementById('playerCompletionSection').hidden = true;
         document.getElementById('playerStatisticsSection').hidden = false;
         document.getElementById('playerGradeStatisticsSection').hidden = true;
+        document.getElementById('playerComboStatisticsSection').hidden = true;
         updateProfileScoreControls();
 
         document.querySelectorAll('[data-meter-graph]').forEach(button => {
@@ -956,8 +1026,8 @@
         });
         document.getElementById('playerMeterChartTitle').textContent =
             currentProfileMeterScope === 'machine_records'
-                ? 'Machine Records by Numeric Difficulty'
-                : 'Passed Charts by Numeric Difficulty';
+                ? 'Machine Records By Meter'
+                : 'Passed Charts By Meter';
 
         const distributions = currentPlayerProfile.meter_statistics[currentProfileMeterScope]?.[currentProfileMeterGraph] ?? [];
         const recordScope = currentProfileMeterScope === 'machine_records' ? 'machine records' : 'passed charts';
@@ -978,6 +1048,7 @@
         document.getElementById('playerCompletionSection').hidden = true;
         document.getElementById('playerStatisticsSection').hidden = true;
         document.getElementById('playerGradeStatisticsSection').hidden = false;
+        document.getElementById('playerComboStatisticsSection').hidden = true;
         updateProfileScoreControls();
 
         document.querySelectorAll('[data-grade-graph]').forEach(button => {
@@ -1004,6 +1075,54 @@
             distributions,
             `No ${recordScope} with a recognized grade in this category.`,
             'Each bar shows passed charts at that grade; colors identify the chart difficulty.'
+        );
+    }
+
+    function renderProfileComboStatistics() {
+        if (!currentPlayerProfile) return;
+        document.getElementById('playerProfileBreakdowns').hidden = true;
+        document.getElementById('playerScoreSection').hidden = true;
+        document.getElementById('playerCompletionSection').hidden = true;
+        document.getElementById('playerStatisticsSection').hidden = true;
+        document.getElementById('playerGradeStatisticsSection').hidden = true;
+        document.getElementById('playerComboStatisticsSection').hidden = false;
+        updateProfileScoreControls();
+
+        document.querySelectorAll('[data-combo-graph]').forEach(button => {
+            const isActive = button.dataset.comboGraph === currentProfileMeterGraph;
+            button.classList.toggle('active', isActive);
+            button.setAttribute('aria-pressed', String(isActive));
+        });
+        document.querySelectorAll('[data-combo-scope]').forEach(button => {
+            const isActive = button.dataset.comboScope === currentProfileMeterScope;
+            button.classList.toggle('active', isActive);
+            button.setAttribute('aria-pressed', String(isActive));
+        });
+        document.getElementById('playerComboChartTitle').textContent =
+            currentProfileMeterScope === 'machine_records'
+                ? 'Machine Records by Combo'
+                : 'Passed Charts by Combo';
+
+        const distributions = currentPlayerProfile.combo_statistics[currentProfileMeterScope]?.[currentProfileMeterGraph] ?? [];
+        const recordScope = currentProfileMeterScope === 'machine_records' ? 'machine records' : 'passed charts';
+        renderProfileStatisticsChart(
+            'playerComboChart',
+            'playerComboChartLegend',
+            'playerComboChartMessage',
+            distributions,
+            `No ${recordScope} in this category.`,
+            'Each bar shows passed charts by combo award; colors identify the chart difficulty.'
+        );
+
+        const meterDistributions = currentPlayerProfile.combo_meter_statistics[currentProfileMeterScope]?.[currentProfileMeterGraph] ?? [];
+        renderProfileStatisticsChart(
+            'playerComboMeterChart',
+            'playerComboMeterChartLegend',
+            'playerComboMeterChartMessage',
+            meterDistributions,
+            `No ${recordScope} with a numeric meter in this category.`,
+            `Each bar shows ${recordScope} at that meter; colors identify the combo award.`,
+            { comboByMeter: true }
         );
     }
 
@@ -1180,6 +1299,7 @@
         document.getElementById('playerCompletionSection').hidden = false;
         document.getElementById('playerStatisticsSection').hidden = true;
         document.getElementById('playerGradeStatisticsSection').hidden = true;
+        document.getElementById('playerComboStatisticsSection').hidden = true;
         updateProfileScoreControls();
 
         const query = completionKey(document.getElementById('completionSearch').value);
@@ -1345,7 +1465,7 @@
 
     function restoreLocationFromHash() {
         const hash = window.location.hash.slice(1);
-        const playerMatch = /^(.*?)-(grade-statistics|songs|courses|completion|statistics)$/.exec(hash);
+        const playerMatch = /^(.*?)-(combo-statistics|grade-statistics|songs|courses|completion|statistics)$/.exec(hash);
         if (playerMatch) {
             const playerId = playerProfileIdsByHashName.get(playerMatch[1]);
             if (playerId !== undefined) openPlayerProfile(playerId, false, playerMatch[2]);

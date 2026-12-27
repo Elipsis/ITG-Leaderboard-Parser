@@ -37878,8 +37878,8 @@
     position: 5
 - player_name: MLS
   initials:
-  - MLS
   - MONT
+  - MLS
   total_scores: 169
   top_scores: 46
   song_scores:
@@ -53001,8 +53001,8 @@
   course_scores: []
 - player_name: Sidhe
   initials:
-  - SNOW
   - RAIN
+  - SNOW
   total_scores: 10
   top_scores: 0
   song_scores:

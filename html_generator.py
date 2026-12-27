@@ -25,7 +25,7 @@ OUTPUT_CSS = OUTPUT_HTML.parent / "leaderboard.css"
 
 DIFFICULTY_ORDER = ("Novice", "Easy", "Medium", "Hard", "Expert", "Edit")
 DIFFICULTY_RANK = {difficulty: rank for rank, difficulty in enumerate(DIFFICULTY_ORDER)}
-DIFFICULTY_NAME_ALIASES = {"Beginner": "Novice", "Challenge": "Expert"}
+DIFFICULTY_NAME_ALIASES = {"beginner": "Novice", "challenge": "Expert"}
 GRADE_ORDER = tuple(f"Tier{tier:02d}" for tier in range(17, 0, -1))
 COMBO_ORDER = ("No Combo", "FC", "SDG", "1G", "FEC", "SDE", "1E", "FFC")
 COMBO_AWARD_LABELS = {
@@ -90,7 +90,11 @@ def build_course_difficulty_meters(difficulty_catalog):
     return meters
 
 def normalize_difficulty_name(difficulty):
-    return DIFFICULTY_NAME_ALIASES.get(difficulty, difficulty)
+    if not isinstance(difficulty, str) or not difficulty.strip():
+        return difficulty
+
+    label = difficulty.strip()
+    return DIFFICULTY_NAME_ALIASES.get(label.casefold(), label)
 
 def get_score_meter(score, meter_lookup, identity_keys):
     identity = tuple(score.get(key) for key in identity_keys)
@@ -382,12 +386,14 @@ def build_unrated_chart_report(song_catalog, course_catalog, song_meters, course
 
     return "\n".join(lines) + "\n"
 
-def build_hardest_difficulty_by_entity(players, score_key, identity_keys):
+def build_hardest_difficulty_by_entity(players, score_key, identity_keys, chart_type=None):
     hardest_difficulty_by_entity = {}
     for player in players:
         for score in player.get(score_key, []):
+            if chart_type is not None and score.get("type") != chart_type:
+                continue
             entity_key = tuple(score.get(key) for key in identity_keys)
-            difficulty = score.get("difficulty")
+            difficulty = normalize_difficulty_name(score.get("difficulty"))
             if difficulty in DIFFICULTY_RANK:
                 current_difficulty = hardest_difficulty_by_entity.get(entity_key)
                 if current_difficulty is None or DIFFICULTY_RANK[difficulty] > DIFFICULTY_RANK[current_difficulty]:
@@ -400,6 +406,7 @@ def build_entity_record_statistics(
     grouping_key,
     grouping_names,
     identity_keys,
+    chart_type,
     machine_records_only,
 ):
     score_totals = Counter()
@@ -408,11 +415,14 @@ def build_entity_record_statistics(
         players,
         score_key,
         identity_keys,
+        chart_type,
     )
 
     for player in players:
         player_name = player["player_name"]
         for score in player.get(score_key, []):
+            if score.get("type") != chart_type:
+                continue
             if machine_records_only and score.get("position") != 1:
                 continue
             score_totals[player_name] += 1
@@ -432,12 +442,15 @@ def build_entity_record_statistics(
         if player_name not in eligible_players:
             continue
 
-        difficulty = score.get("difficulty")
+        difficulty = normalize_difficulty_name(score.get("difficulty"))
         if difficulty in difficulty_counts:
             difficulty_counts[difficulty][player_name] += 1
 
         entity_key = tuple(score.get(key) for key in identity_keys)
-        if difficulty == hardest_difficulty_by_entity.get(entity_key):
+        if (
+            (not machine_records_only or score.get("position") == 1)
+            and difficulty == hardest_difficulty_by_entity.get(entity_key)
+        ):
             most_difficult_counts[player_name] += 1
 
         grouping_name = score.get(grouping_key)
@@ -497,24 +510,43 @@ def build_record_statistics(players, folder_whitelist, course_pack_whitelist):
                 grouping_key,
                 grouping_names,
                 identity_keys,
+                chart_type,
                 machine_records_only=scope == "machine_records",
             )
             for scope in ("all", "machine_records")
         }
-        for entity, score_key, grouping_key, grouping_names, identity_keys in (
+        for entity, score_key, grouping_key, grouping_names, identity_keys, chart_type in (
             (
-                "songs",
+                "song_singles",
                 "song_scores",
                 "section",
                 list(folder_whitelist),
                 ("section", "folder", "song"),
+                "single",
             ),
             (
-                "courses",
+                "song_doubles",
+                "song_scores",
+                "section",
+                list(folder_whitelist),
+                ("section", "folder", "song"),
+                "double",
+            ),
+            (
+                "course_singles",
                 "course_scores",
                 "classification",
                 list(course_pack_whitelist),
                 ("classification", "pack", "course"),
+                "single",
+            ),
+            (
+                "course_doubles",
+                "course_scores",
+                "classification",
+                list(course_pack_whitelist),
+                ("classification", "pack", "course"),
+                "double",
             ),
         )
     }
@@ -614,7 +646,7 @@ def build_player_profiles(
                     song_difficulty_meters,
                     ("section", "folder", "song"),
                 ),
-                "is_most_difficult": score.get("difficulty") == hardest_song_difficulty_by_entity.get(
+                "is_most_difficult": normalize_difficulty_name(score.get("difficulty")) == hardest_song_difficulty_by_entity.get(
                     (score.get("section"), score.get("folder"), score.get("song"))
                 ),
             }

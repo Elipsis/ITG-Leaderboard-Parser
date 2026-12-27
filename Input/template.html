@@ -280,19 +280,21 @@
             <button type="button" data-stat-scope-button="machine_records" onclick="showStatisticsScope('machine_records')">Machine Records</button>
         </div>
         <div class="statistics-controls" role="group" aria-label="Record type">
-            <button type="button" class="active" data-stat-entity-button="songs" onclick="showStatisticsEntity('songs')">Songs</button>
-            <button type="button" data-stat-entity-button="courses" onclick="showStatisticsEntity('courses')">Courses</button>
+            <button type="button" class="active" data-stat-entity-button="song_singles" onclick="showStatisticsEntity('song_singles')">Song Singles</button>
+            <button type="button" data-stat-entity-button="song_doubles" onclick="showStatisticsEntity('song_doubles')">Song Doubles</button>
+            <button type="button" data-stat-entity-button="course_singles" onclick="showStatisticsEntity('course_singles')">Course Singles</button>
+            <button type="button" data-stat-entity-button="course_doubles" onclick="showStatisticsEntity('course_doubles')">Course Doubles</button>
         </div>
 
         {% for scope, scope_label in [('all', 'All Scores'), ('machine_records', 'Machine Records')] %}
         <div class="statistics-scope-panel" data-stat-scope-panel="{{ scope }}" {% if scope != 'all' %}hidden{% endif %}>
-        {% for entity, entity_label, grouping_label in [('songs', 'song', 'By Mix'), ('courses', 'course', 'By Classification')] %}
+        {% for entity, entity_label, grouping_label in [('song_singles', 'Song Singles', 'By Mix'), ('song_doubles', 'Song Doubles', 'By Mix'), ('course_singles', 'Course Singles', 'By Classification'), ('course_doubles', 'Course Doubles', 'By Classification')] %}
         {% set stats = record_statistics[entity][scope] %}
-        <div id="statistics-{{ scope }}-entity-{{ entity }}" class="statistics-entity-panel" data-stat-entity-panel="{{ entity }}" {% if entity != 'songs' %}hidden{% endif %}>
-            <span class="statistics-note">{% if scope == 'machine_records' %}{{ stats.qualified_players }} players with {{ stats.minimum_scores }}+ {{ entity_label }} machine records{% else %}All {{ stats.qualified_players }} players with recorded {{ entity_label }} scores{% endif %}</span>
+        <div id="statistics-{{ scope }}-entity-{{ entity }}" class="statistics-entity-panel" data-stat-entity-panel="{{ entity }}" {% if entity != 'song_singles' %}hidden{% endif %}>
+            <span class="statistics-note">{% if scope == 'machine_records' %}{{ stats.qualified_players }} players with {{ stats.minimum_scores }}+ machine records in {{ entity_label }}{% else %}All {{ stats.qualified_players }} players with recorded scores in {{ entity_label }}{% endif %}</span>
             {% for mode, categories in [('difficulty', stats.difficulties), ('grouping', stats.groupings)] %}
             <section id="statistics-{{ scope }}-{{ entity }}-{{ mode }}" class="statistics-panel" {% if mode != 'difficulty' %}hidden{% endif %}>
-                <div class="statistics-controls" role="group" aria-label="{{ entity }} statistics view">
+                <div class="statistics-controls" role="group" aria-label="{{ entity_label }} statistics view">
                     <button type="button" class="{% if mode == 'difficulty' %}active{% endif %}" data-stat-mode-button="difficulty" onclick="showStatisticsMode('difficulty')">By Difficulty</button>
                     <button type="button" class="{% if mode == 'grouping' %}active{% endif %}" data-stat-mode-button="grouping" onclick="showStatisticsMode('grouping')">{{ grouping_label }}</button>
                 </div>

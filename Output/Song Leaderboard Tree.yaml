@@ -14479,17 +14479,44 @@
             date: '2013-01-19 07:37:24'
     - song_title: Try 2 Luv. U
       difficulties_single:
+      - Beginner
+      - Easy
+      - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Beginner (Single):
+          type: single
+          entries:
+          - player: Elipsis
+            percentage: '100.00'
+            grade: Tier01
+            award: FullComboW1
+            date: '2026-12-26 22:27:23'
+        Easy (Single):
+          type: single
+          entries:
+          - player: Elipsis
+            percentage: '100.00'
+            grade: Tier01
+            award: FullComboW1
+            date: '2026-12-26 22:23:19'
+        Medium (Single):
+          type: single
+          entries:
+          - player: Elipsis
+            percentage: '100.00'
+            grade: Tier01
+            award: FullComboW1
+            date: '2026-12-26 22:19:19'
         Hard (Single):
           type: single
           entries:
           - player: Elipsis
-            percentage: '99.77'
-            grade: Tier02
-            award: SingleDigitW2
-            date: '2026-12-25 00:30:31'
+            percentage: '100.00'
+            grade: Tier01
+            award: FullComboW1
+            date: '2026-12-26 22:15:33'
           - player: Ennui
             percentage: '96.35'
             grade: Tier04
@@ -16715,6 +16742,11 @@
         Medium (Single):
           type: single
           entries:
+          - player: Elipsis
+            percentage: '100.00'
+            grade: Tier01
+            award: FullComboW1
+            date: '2026-12-26 21:42:15'
           - player: LONE
             percentage: '90.36'
             grade: Tier07
@@ -39150,10 +39182,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '93.77'
-            grade: Tier06
-            award: null
-            date: '2026-12-25 18:50:23'
+            percentage: '97.68'
+            grade: Tier04
+            award: FullComboW2
+            date: '2026-12-26 22:30:17'
     - song_title: Uberrave
       difficulties_single:
       - Medium

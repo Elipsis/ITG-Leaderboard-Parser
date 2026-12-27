@@ -21,7 +21,16 @@ COURSE_CATALOG = SCRIPT_DIR / "Output" / "Course Leaderboard Tree.yaml"
 PLAYERS = SCRIPT_DIR / "Output" / "Player Data.yaml"
 ITG2_BLACKLIST = SCRIPT_DIR / "Output" / "ITG2 Purges.txt"
 
-DIFFICULTY_ORDER = ("Beginner", "Easy", "Medium", "Hard", "Challenge", "Edit")
+DIFFICULTY_ORDER = ("Novice", "Easy", "Medium", "Hard", "Expert", "Edit")
+LEGACY_DIFFICULTY_NAMES = {"beginner": "Novice", "challenge": "Expert"}
+
+
+def normalize_difficulty(difficulty):
+    if not isinstance(difficulty, str) or not difficulty.strip():
+        return difficulty
+
+    label = difficulty.strip()
+    return LEGACY_DIFFICULTY_NAMES.get(label.casefold(), label)
 
 class XML_Song_Record:
     def __init__(self, inits, folder, song, difficulty, type, percentage, grade, award, date):
@@ -934,7 +943,7 @@ def main():
         song_title = dir_path.split('/')[-2] if dir_path else "Unknown Song"
         
         for steps in song.findall('.//Steps'):
-            difficulty = steps.get('Difficulty')
+            difficulty = normalize_difficulty(steps.get('Difficulty'))
             type = steps.get('StepsType').split("-")[1]
             
             for high_score in steps.findall('.//HighScoreList/HighScore'):
@@ -956,7 +965,7 @@ def main():
         course_title = Path(course_path[-1]).stem if course_path else "Unknown Course"
 
         for trail in course.findall('.//Trail'):
-            difficulty = trail.get('CourseDifficulty')
+            difficulty = normalize_difficulty(trail.get('CourseDifficulty'))
             type = trail.get('StepsType').split("-")[1]
 
             for high_score in trail.findall('.//HighScoreList/HighScore'):

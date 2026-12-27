@@ -81,7 +81,7 @@
                                             <button class="badge-btn diff-{{ diff.lower() }}"
                                                     data-leaderboard-target="{{ drawer_id }}"
                                                     onclick="toggleLeaderboard('{{ drawer_id }}', this)">
-                                                {{ diff }}
+                                                {{ diff }}{% set meter = song_difficulty_meters.get((section.section_name, folder.folder_name, song.song_title, chart_type, diff)) %}{% if meter is not none %} ({{ meter }}){% endif %}
                                             </button>
                                             {% endfor %}
                                         </div>
@@ -176,7 +176,7 @@
                                             <button class="badge-btn diff-{{ diff.lower() }}"
                                                     data-leaderboard-target="{{ drawer_id }}"
                                                     onclick="toggleLeaderboard('{{ drawer_id }}', this)">
-                                                {{ diff }}
+                                                {{ diff }}{% set meter = course_difficulty_meters.get((classification.classification_name, pack.pack_name, course.course_name, chart_type, diff)) %}{% if meter is not none %} ({{ meter }}){% endif %}
                                             </button>
                                             {% endfor %}
                                         </div>
@@ -397,6 +397,7 @@
             <button type="button" class="active" data-profile-entity="completion" onclick="showProfileEntity('completion')">Song Completion</button>
             <button type="button" data-profile-entity="songs" onclick="showProfileEntity('songs')">Song Scores</button>
             <button type="button" data-profile-entity="courses" onclick="showProfileEntity('courses')">Course Scores</button>
+            <button type="button" data-profile-entity="statistics" onclick="showProfileEntity('statistics')">Player Statistics</button>
         </div>
         <div class="player-profile-breakdowns" id="playerProfileBreakdowns">
             <section>
@@ -414,6 +415,7 @@
                 <div class="statistics-controls" role="group" aria-label="Player score view">
                     <button type="button" class="active" data-profile-score-view="latest" onclick="showProfileScoreView('latest')">Latest</button>
                     <button type="button" data-profile-score-view="top" onclick="showProfileScoreView('top')">Top</button>
+                    <button type="button" data-profile-score-view="meter" onclick="showProfileScoreView('meter')">Meter</button>
                 </div>
             </div>
             <div class="statistics-controls" role="group" aria-label="Player score scope">
@@ -458,6 +460,24 @@
             </div>
             <div id="playerCompletionGrid" class="completion-grid"></div>
         </section>
+        <section class="player-profile-section" id="playerStatisticsSection" hidden>
+            <div class="statistics-controls" role="group" aria-label="Player statistics record scope">
+                <button type="button" class="active" aria-pressed="true" data-meter-scope="all_passes" onclick="showProfileMeterScope('all_passes')">All Passes</button>
+                <button type="button" aria-pressed="false" data-meter-scope="machine_records" onclick="showProfileMeterScope('machine_records')">Machine Records Only</button>
+            </div>
+            <h3 id="playerMeterChartTitle">Passed Charts by Numeric Difficulty</h3>
+            <div class="statistics-controls" role="group" aria-label="Player statistics chart type">
+                <button type="button" class="active" aria-pressed="true" data-meter-graph="song-single" onclick="showProfileMeterGraph('song-single')">Song Singles</button>
+                <button type="button" aria-pressed="false" data-meter-graph="song-double" onclick="showProfileMeterGraph('song-double')">Song Doubles</button>
+                <button type="button" aria-pressed="false" data-meter-graph="course-single" onclick="showProfileMeterGraph('course-single')">Course Singles</button>
+                <button type="button" aria-pressed="false" data-meter-graph="course-double" onclick="showProfileMeterGraph('course-double')">Course Doubles</button>
+            </div>
+            <div id="playerMeterChartLegend" class="player-meter-legend" aria-label="Difficulty color legend"></div>
+            <p id="playerMeterChartMessage" class="statistics-empty" aria-live="polite"></p>
+            <div class="player-meter-chart-scroll">
+                <div id="playerMeterChart" class="player-meter-bars" aria-label="Passed charts by numeric difficulty"></div>
+            </div>
+        </section>
     </div>
 </div>
 
@@ -480,6 +500,8 @@
     let currentPlayerProfile = null;
     let currentPlayerProfileId = null;
     let currentProfileEntity = 'completion';
+    let currentProfileMeterGraph = 'song-single';
+    let currentProfileMeterScope = 'all_passes';
     let currentProfileScoreView = 'latest';
     let currentProfileScoreScope = 'all';
     let currentProfileFilters = {difficulty: null, group: null};
@@ -544,6 +566,11 @@
         return link;
     }
 
+    function createProfileDifficultyLink(score) {
+        const meterLabel = Number.isFinite(score.meter) ? ` (${score.meter})` : '';
+        return createProfileLeaderboardLink(score, `${score.difficulty}${meterLabel}`);
+    }
+
     document.querySelectorAll('[data-latest-play-link]').forEach(element => {
         const link = createProfileLeaderboardLink(element.dataset, element.textContent);
         if (link instanceof Node) {
@@ -563,24 +590,28 @@
         document.getElementById('playerProfileName').textContent = profile.player_name;
         document.getElementById('playerProfileInitials').textContent = profile.initials.join(', ');
         document.getElementById('completionSearch').value = '';
-        currentProfileEntity = ['songs', 'courses', 'completion'].includes(entity) ? entity : 'completion';
+        currentProfileEntity = ['songs', 'courses', 'completion', 'statistics'].includes(entity) ? entity : 'completion';
         currentProfileScoreView = 'latest';
         currentProfileScoreScope = 'all';
+        currentProfileMeterGraph = 'song-single';
+        currentProfileMeterScope = 'all_passes';
         currentCompletionStyle = 'single';
         currentProfileFilters = {difficulty: null, group: null};
         currentCompletionMode = 'all';
         currentCompletionAwardFilter = null;
         switchView('player-profile');
         if (currentProfileEntity === 'completion') renderProfileCompletion();
+        else if (currentProfileEntity === 'statistics') renderProfileStatistics();
         else renderProfileScores();
         if (updateUrl) updateShareableHash(`#${encodeURIComponent(profile.player_name)}-${currentProfileEntity}`);
     }
 
     function showProfileEntity(entity) {
-        if (!['songs', 'courses', 'completion'].includes(entity)) return;
+        if (!['songs', 'courses', 'completion', 'statistics'].includes(entity)) return;
         currentProfileEntity = entity;
         currentProfileFilters = {difficulty: null, group: null};
         if (entity === 'completion') renderProfileCompletion();
+        else if (entity === 'statistics') renderProfileStatistics();
         else renderProfileScores();
         if (currentPlayerProfileId !== null) {
             updateShareableHash(`#${encodeURIComponent(currentPlayerProfile.player_name)}-${entity}`);
@@ -591,6 +622,18 @@
         if (style !== 'single' && style !== 'double') return;
         currentCompletionStyle = style;
         renderProfileCompletion();
+    }
+
+    function showProfileMeterGraph(graph) {
+        if (!['song-single', 'song-double', 'course-single', 'course-double'].includes(graph)) return;
+        currentProfileMeterGraph = graph;
+        renderProfileStatistics();
+    }
+
+    function showProfileMeterScope(scope) {
+        if (!['all_passes', 'machine_records'].includes(scope)) return;
+        currentProfileMeterScope = scope;
+        renderProfileStatistics();
     }
 
     function returnFromPlayerProfile() {
@@ -657,6 +700,15 @@
         return (second.date || '').localeCompare(first.date || '');
     }
 
+    function compareProfileMeters(first, second) {
+        const firstMeter = Number.isFinite(first.meter) ? first.meter : null;
+        const secondMeter = Number.isFinite(second.meter) ? second.meter : null;
+        if (firstMeter !== null && secondMeter === null) return -1;
+        if (firstMeter === null && secondMeter !== null) return 1;
+        if (firstMeter !== secondMeter) return secondMeter - firstMeter;
+        return Number(first.percentage) - Number(second.percentage) || compareProfileDates(first, second);
+    }
+
     function updateProfileScoreControls() {
         document.querySelectorAll('[data-profile-entity]').forEach(button => {
             button.classList.toggle('active', button.dataset.profileEntity === currentProfileEntity);
@@ -704,7 +756,9 @@
         document.getElementById('playerProfileBreakdowns').hidden = false;
         document.getElementById('playerScoreSection').hidden = false;
         document.getElementById('playerCompletionSection').hidden = true;
+        document.getElementById('playerStatisticsSection').hidden = true;
         const isLatest = currentProfileScoreView === 'latest';
+        const isMeter = currentProfileScoreView === 'meter';
         const isAll = currentProfileScoreScope === 'all';
         const isCourse = currentProfileEntity === 'courses';
         const scores = isCourse ? currentPlayerProfile.course_scores : currentPlayerProfile.song_scores;
@@ -737,7 +791,9 @@
         );
         entries.sort(isLatest
             ? compareProfileDates
-            : (first, second) => Number(second.percentage) - Number(first.percentage) || compareProfileDates(first, second));
+            : isMeter
+                ? compareProfileMeters
+                : (first, second) => Number(second.percentage) - Number(first.percentage) || compareProfileDates(first, second));
         const visibleEntries = entries.slice(0, playerProfileScoreLimit);
         const entityHeaders = isCourse
             ? ['Classification', 'Pack', 'Course']
@@ -754,14 +810,18 @@
             headerRow.appendChild(header);
         });
         const entityLabel = isCourse ? 'Course' : 'Song';
-        document.getElementById('playerScoresTitle').textContent = `${isLatest ? 'Latest' : 'Top'} ${entityLabel} Scores`;
+        const scoreViewLabel = isLatest ? 'Latest' : isMeter ? 'Meter' : 'Top';
+        document.getElementById('playerScoresTitle').textContent = `${scoreViewLabel} ${entityLabel} Scores`;
         const getCells = isLatest
             ? score => isCourse
-                ? [score.date, score.classification, score.pack, createProfileLeaderboardLink(score, score.course), createProfileLeaderboardLink(score, score.difficulty), `${score.percentage}%`]
-                : [score.date, score.section, score.folder, createProfileLeaderboardLink(score, score.song), createProfileLeaderboardLink(score, score.difficulty), `${score.percentage}%`]
-            : (score, index) => isCourse
-                ? [`#${index + 1}`, `${score.percentage}%`, score.classification, score.pack, createProfileLeaderboardLink(score, score.course), createProfileLeaderboardLink(score, score.difficulty), score.date]
-                : [`#${index + 1}`, `${score.percentage}%`, score.section, score.folder, createProfileLeaderboardLink(score, score.song), createProfileLeaderboardLink(score, score.difficulty), score.date];
+                ? [score.date, score.classification, score.pack, createProfileLeaderboardLink(score, score.course), createProfileDifficultyLink(score), `${score.percentage}%`]
+                : [score.date, score.section, score.folder, createProfileLeaderboardLink(score, score.song), createProfileDifficultyLink(score), `${score.percentage}%`]
+            : (score, index) => {
+                const cells = isCourse
+                    ? [`#${index + 1}`, `${score.percentage}%`, score.classification, score.pack, createProfileLeaderboardLink(score, score.course), createProfileDifficultyLink(score), score.date]
+                    : [`#${index + 1}`, `${score.percentage}%`, score.section, score.folder, createProfileLeaderboardLink(score, score.song), createProfileDifficultyLink(score), score.date];
+                return cells;
+            };
         populatePlayerRows('playerScores', visibleEntries, (score, index) => {
             const cells = getCells(score, index);
             if (isAll) cells.push(`#${score.position}`);
@@ -770,7 +830,98 @@
         updateProfileScoreControls();
     }
 
-    const completionDifficultyNames = ['Beginner', 'Easy', 'Medium', 'Hard', 'Challenge', 'Edit'];
+    function renderProfileStatistics() {
+        if (!currentPlayerProfile) return;
+        document.getElementById('playerProfileBreakdowns').hidden = true;
+        document.getElementById('playerScoreSection').hidden = true;
+        document.getElementById('playerCompletionSection').hidden = true;
+        document.getElementById('playerStatisticsSection').hidden = false;
+        updateProfileScoreControls();
+
+        document.querySelectorAll('[data-meter-graph]').forEach(button => {
+            const isActive = button.dataset.meterGraph === currentProfileMeterGraph;
+            button.classList.toggle('active', isActive);
+            button.setAttribute('aria-pressed', String(isActive));
+        });
+        document.querySelectorAll('[data-meter-scope]').forEach(button => {
+            const isActive = button.dataset.meterScope === currentProfileMeterScope;
+            button.classList.toggle('active', isActive);
+            button.setAttribute('aria-pressed', String(isActive));
+        });
+        document.getElementById('playerMeterChartTitle').textContent =
+            currentProfileMeterScope === 'machine_records'
+                ? 'Machine Records by Numeric Difficulty'
+                : 'Passed Charts by Numeric Difficulty';
+
+        const chart = document.getElementById('playerMeterChart');
+        const legend = document.getElementById('playerMeterChartLegend');
+        const message = document.getElementById('playerMeterChartMessage');
+        chart.replaceChildren();
+        legend.replaceChildren();
+
+        const distributions = currentPlayerProfile.meter_statistics[currentProfileMeterScope]?.[currentProfileMeterGraph] ?? [];
+        if (!distributions.length) {
+            const recordScope = currentProfileMeterScope === 'machine_records' ? 'machine records' : 'passed charts';
+            message.textContent = `No ${recordScope} with a numeric meter in this category.`;
+            return;
+        }
+        message.textContent = 'Each bar shows passed charts at that meter; colors identify the named difficulty.';
+
+        const difficultyOrder = ['Novice', 'Easy', 'Medium', 'Hard', 'Expert', 'Edit'];
+        const presentDifficulties = new Set(
+            distributions.flatMap(distribution => distribution.segments.map(segment => segment.difficulty))
+        );
+        difficultyOrder.filter(difficulty => presentDifficulties.has(difficulty)).forEach(difficulty => {
+            const item = document.createElement('span');
+            item.className = 'player-meter-legend-item';
+            const swatch = document.createElement('span');
+            swatch.className = `player-meter-legend-swatch bar-${difficulty.toLowerCase()}`;
+            swatch.setAttribute('aria-hidden', 'true');
+            const label = document.createElement('span');
+            label.textContent = difficulty;
+            item.append(swatch, label);
+            legend.appendChild(item);
+        });
+
+        const maximumCount = Math.max(...distributions.map(distribution => distribution.count));
+        distributions.forEach(distribution => {
+            const column = document.createElement('div');
+            column.className = 'player-meter-column';
+
+            const total = document.createElement('span');
+            total.className = 'player-meter-total';
+            total.textContent = distribution.count;
+
+            const track = document.createElement('div');
+            track.className = 'player-meter-track';
+            const stack = document.createElement('div');
+            stack.className = 'player-meter-stack';
+            stack.style.height = `${distribution.count / maximumCount * 100}%`;
+            stack.setAttribute('role', 'img');
+            stack.setAttribute(
+                'aria-label',
+                `${distribution.count} passed charts at meter ${distribution.meter}`
+            );
+
+            distribution.segments.forEach(segment => {
+                const bar = document.createElement('span');
+                bar.className = `player-meter-segment bar-${segment.difficulty.toLowerCase()}`;
+                bar.style.flexGrow = segment.count;
+                bar.title = `${segment.difficulty}: ${segment.count}`;
+                bar.setAttribute('aria-hidden', 'true');
+                stack.appendChild(bar);
+            });
+
+            track.appendChild(stack);
+            const label = document.createElement('span');
+            label.className = 'player-meter-label';
+            label.textContent = distribution.meter;
+            column.append(total, track, label);
+            chart.appendChild(column);
+        });
+    }
+
+    const completionDifficultyNames = ['Novice', 'Easy', 'Medium', 'Hard', 'Expert', 'Edit'];
     const completionGradeNames = {
         Tier01: '★★★★',
         Tier02: '★★★',
@@ -941,6 +1092,7 @@
         document.getElementById('playerProfileBreakdowns').hidden = true;
         document.getElementById('playerScoreSection').hidden = true;
         document.getElementById('playerCompletionSection').hidden = false;
+        document.getElementById('playerStatisticsSection').hidden = true;
         updateProfileScoreControls();
 
         const query = completionKey(document.getElementById('completionSearch').value);
@@ -951,11 +1103,11 @@
             const sectionFolders = section.folders.map(folder => {
                 const songs = folder.songs.filter(song =>
                     (!query || completionKey(song.song_title).includes(query))
-                    && (completionChartExists(song, 'Beginner', currentCompletionStyle)
+                    && (completionChartExists(song, 'Novice', currentCompletionStyle)
                     || completionChartExists(song, 'Easy', currentCompletionStyle)
                     || completionChartExists(song, 'Medium', currentCompletionStyle)
                     || completionChartExists(song, 'Hard', currentCompletionStyle)
-                    || completionChartExists(song, 'Challenge', currentCompletionStyle))
+                    || completionChartExists(song, 'Expert', currentCompletionStyle))
                     && completionSongMatchesMode(section.section_name, folder.folder_name, song)
                     && (currentCompletionAwardFilter === null
                     || completionSongHasAward(section.section_name, folder.folder_name, song))
@@ -1106,7 +1258,7 @@
 
     function restoreLocationFromHash() {
         const hash = window.location.hash.slice(1);
-        const playerMatch = /^(.*)-(songs|courses|completion)$/.exec(hash);
+        const playerMatch = /^(.*)-(songs|courses|completion|statistics)$/.exec(hash);
         if (playerMatch) {
             const playerId = playerProfileIdsByHashName.get(playerMatch[1]);
             if (playerId !== undefined) openPlayerProfile(playerId, false, playerMatch[2]);

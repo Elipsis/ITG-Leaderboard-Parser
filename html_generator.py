@@ -14,13 +14,16 @@ COURSE_CATALOG_PATH = SCRIPT_DIR / "Output" / "Course Leaderboard Tree.yaml"
 PLAYERS_PATH = SCRIPT_DIR / "Output" / "Player Data.yaml"
 FOLDER_WHITELIST_PATH = SCRIPT_DIR / "Input" / "Song Folder Whitelist.yaml"
 COURSE_PACK_WHITELIST_PATH = SCRIPT_DIR / "Input" / "Course Pack Whitelist.yaml"
+SONG_DIFFICULTIES_PATH = SCRIPT_DIR / "Input" / "Song Difficulties.yaml"
+COURSE_DIFFICULTIES_PATH = SCRIPT_DIR / "Input" / "Course Difficulties.yaml"
+UNRATED_CHARTS_PATH = SCRIPT_DIR / "Output" / "Unrated Charts.txt"
 
 #HTML
 OUTPUT_HTML = SCRIPT_DIR / "docs" / "index.html"
 SOURCE_CSS = SCRIPT_DIR / "Input" / "leaderboard.css"
 OUTPUT_CSS = OUTPUT_HTML.parent / "leaderboard.css"
 
-DIFFICULTY_ORDER = ("Beginner", "Easy", "Medium", "Hard", "Challenge")
+DIFFICULTY_ORDER = ("Novice", "Easy", "Medium", "Hard", "Expert", "Edit")
 DIFFICULTY_RANK = {difficulty: rank for rank, difficulty in enumerate(DIFFICULTY_ORDER)}
 PLAYER_PROFILE_SCORE_LIMIT = 20
 
@@ -37,6 +40,173 @@ def load_yaml_data():
     with open(COURSE_PACK_WHITELIST_PATH, "r", encoding="utf-8") as f:
         course_pack_whitelist = yaml.safe_load(f)
     return song_catalog, course_catalog, players, folder_whitelist, course_pack_whitelist
+
+def build_song_difficulty_meters(difficulty_catalog):
+    meters = {}
+    for section in difficulty_catalog:
+        for folder in section["folders"]:
+            for song in folder["songs"]:
+                for chart_type in ("single", "double"):
+                    for difficulty, meter in song[f"difficulties_{chart_type}"].items():
+                        key = (
+                            section["section_name"],
+                            folder["folder_name"],
+                            song["song_title"],
+                            chart_type,
+                            difficulty,
+                        )
+                        meters[key] = meter
+    return meters
+
+def build_course_difficulty_meters(difficulty_catalog):
+    meters = {}
+    for classification in difficulty_catalog:
+        for pack in classification["packs"]:
+            for course in pack["courses"]:
+                identity = (
+                    classification["classification_name"],
+                    pack["pack_name"],
+                    course["course_name"],
+                )
+                # CRS #METER values apply to the course regardless of chart mode.
+                for difficulty, meter in course["difficulties_single"].items():
+                    for chart_type in ("single", "double"):
+                        meters[(*identity, chart_type, difficulty)] = meter
+                for difficulty, meter in course["difficulties_double"].items():
+                    meters[(*identity, "double", difficulty)] = meter
+    return meters
+
+def get_score_meter(score, meter_lookup, identity_keys):
+    identity = tuple(score.get(key) for key in identity_keys)
+    return meter_lookup.get((*identity, score.get("type"), score.get("difficulty")))
+
+def build_meter_distribution(
+    scores,
+    meter_lookup,
+    identity_keys,
+    chart_type,
+    machine_records_only=False,
+):
+    meter_counts = Counter()
+    seen_charts = set()
+
+    for score in scores:
+        if score.get("type") != chart_type:
+            continue
+        if machine_records_only and score.get("position") != 1:
+            continue
+
+        identity = tuple(score.get(key) for key in identity_keys)
+        difficulty = score.get("difficulty")
+        chart_key = (*identity, chart_type, difficulty)
+        if chart_key in seen_charts:
+            continue
+        seen_charts.add(chart_key)
+
+        meter = meter_lookup.get(chart_key)
+        if meter is None:
+            continue
+        if not isinstance(meter, (int, float)) or meter < 1 or not float(meter).is_integer():
+            raise ValueError(f"Expected a positive integer chart meter, got {meter!r}")
+
+        meter_counts[(int(meter), difficulty)] += 1
+
+    if not meter_counts:
+        return []
+
+    distributions = []
+    for meter in range(1, max(value for value, _difficulty in meter_counts) + 1):
+        segments = [
+            {"difficulty": difficulty, "count": meter_counts[(meter, difficulty)]}
+            for difficulty in DIFFICULTY_ORDER
+            if meter_counts[(meter, difficulty)]
+        ]
+        distributions.append({
+            "meter": meter,
+            "count": sum(segment["count"] for segment in segments),
+            "segments": segments,
+        })
+    return distributions
+
+def build_unrated_chart_report(song_catalog, course_catalog, song_meters, course_meters):
+    unrated_songs = []
+    for section in song_catalog:
+        for folder in section["folders"]:
+            for song in folder["songs"]:
+                for chart_type in ("single", "double"):
+                    for difficulty in song[f"difficulties_{chart_type}"]:
+                        key = (
+                            section["section_name"],
+                            folder["folder_name"],
+                            song["song_title"],
+                            chart_type,
+                            difficulty,
+                        )
+                        if key not in song_meters:
+                            unrated_songs.append(
+                                (
+                                    section["section_name"],
+                                    folder["folder_name"],
+                                    song["song_title"],
+                                    chart_type,
+                                    difficulty,
+                                )
+                            )
+
+    unrated_courses = []
+    for classification in course_catalog:
+        for pack in classification["packs"]:
+            for course in pack["courses"]:
+                for chart_type in ("single", "double"):
+                    for difficulty in course[f"difficulties_{chart_type}"]:
+                        key = (
+                            classification["classification_name"],
+                            pack["pack_name"],
+                            course["course_name"],
+                            chart_type,
+                            difficulty,
+                        )
+                        if key not in course_meters:
+                            unrated_courses.append(
+                                (
+                                    classification["classification_name"],
+                                    pack["pack_name"],
+                                    course["course_name"],
+                                    chart_type,
+                                    difficulty,
+                                )
+                            )
+
+    lines = [
+        "Charts in the leaderboard catalogs with no matching numeric meter.",
+        "Charts without a recorded score are not included.",
+        "",
+        "Unrated song charts:",
+    ]
+    if unrated_songs:
+        lines.extend(
+            f"- {section} / {folder} / {song} | "
+            f"{chart_type.title()} | {difficulty}"
+            for section, folder, song, chart_type, difficulty in sorted(
+                unrated_songs, key=lambda chart: tuple(value.casefold() for value in chart)
+            )
+        )
+    else:
+        lines.append("- None")
+
+    lines.extend(("", "Unrated course charts:"))
+    if unrated_courses:
+        lines.extend(
+            f"- {classification} / {pack} / {course} | "
+            f"{chart_type.title()} | {difficulty}"
+            for classification, pack, course, chart_type, difficulty in sorted(
+                unrated_courses, key=lambda chart: tuple(value.casefold() for value in chart)
+            )
+        )
+    else:
+        lines.append("- None")
+
+    return "\n".join(lines) + "\n"
 
 def build_hardest_difficulty_by_entity(players, score_key, identity_keys):
     hardest_difficulty_by_entity = {}
@@ -221,7 +391,13 @@ def build_player_standings(players):
     )
     return standings
 
-def build_player_profiles(players, folder_whitelist, course_pack_whitelist):
+def build_player_profiles(
+    players,
+    folder_whitelist,
+    course_pack_whitelist,
+    song_difficulty_meters,
+    course_difficulty_meters,
+):
     profiles = []
     player_profile_ids = {}
     hardest_song_difficulty_by_entity = build_hardest_difficulty_by_entity(
@@ -236,6 +412,11 @@ def build_player_profiles(players, folder_whitelist, course_pack_whitelist):
             {
                 **score,
                 "record_type": "song",
+                "meter": get_score_meter(
+                    score,
+                    song_difficulty_meters,
+                    ("section", "folder", "song"),
+                ),
                 "is_most_difficult": score.get("difficulty") == hardest_song_difficulty_by_entity.get(
                     (score.get("section"), score.get("folder"), score.get("song"))
                 ),
@@ -243,9 +424,53 @@ def build_player_profiles(players, folder_whitelist, course_pack_whitelist):
             for score in player.get("song_scores", [])
         ]
         course_scores = [
-            {**score, "record_type": "course"}
+            {
+                **score,
+                "record_type": "course",
+                "meter": get_score_meter(
+                    score,
+                    course_difficulty_meters,
+                    ("classification", "pack", "course"),
+                ),
+            }
             for score in player.get("course_scores", [])
         ]
+        def build_meter_statistics(machine_records_only):
+            return {
+                "song-single": build_meter_distribution(
+                    song_scores,
+                    song_difficulty_meters,
+                    ("section", "folder", "song"),
+                    "single",
+                    machine_records_only,
+                ),
+                "song-double": build_meter_distribution(
+                    song_scores,
+                    song_difficulty_meters,
+                    ("section", "folder", "song"),
+                    "double",
+                    machine_records_only,
+                ),
+                "course-single": build_meter_distribution(
+                    course_scores,
+                    course_difficulty_meters,
+                    ("classification", "pack", "course"),
+                    "single",
+                    machine_records_only,
+                ),
+                "course-double": build_meter_distribution(
+                    course_scores,
+                    course_difficulty_meters,
+                    ("classification", "pack", "course"),
+                    "double",
+                    machine_records_only,
+                ),
+            }
+
+        meter_statistics = {
+            "all_passes": build_meter_statistics(False),
+            "machine_records": build_meter_statistics(True),
+        }
 
         def build_difficulty_counts(scores):
             counts = Counter(score.get("difficulty") for score in scores)
@@ -272,12 +497,26 @@ def build_player_profiles(players, folder_whitelist, course_pack_whitelist):
             ],
             "song_scores": song_scores,
             "course_scores": course_scores,
+            "meter_statistics": meter_statistics,
         })
 
     return profiles, player_profile_ids
 
 def generate_html_with_jinja():
     song_catalog, course_catalog, players, folder_whitelist, course_pack_whitelist = load_yaml_data()
+    with open(SONG_DIFFICULTIES_PATH, "r", encoding="utf-8") as f:
+        song_difficulty_catalog = yaml.safe_load(f)
+    with open(COURSE_DIFFICULTIES_PATH, "r", encoding="utf-8") as f:
+        course_difficulty_catalog = yaml.safe_load(f)
+    song_difficulty_meters = build_song_difficulty_meters(song_difficulty_catalog)
+    course_difficulty_meters = build_course_difficulty_meters(course_difficulty_catalog)
+    unrated_chart_report = build_unrated_chart_report(
+        song_catalog,
+        course_catalog,
+        song_difficulty_meters,
+        course_difficulty_meters,
+    )
+    UNRATED_CHARTS_PATH.write_text(unrated_chart_report, encoding="utf-8")
     record_statistics = build_record_statistics(players, folder_whitelist, course_pack_whitelist)
     latest_pbs = build_latest_pbs(players)
     player_standings = build_player_standings(players)
@@ -285,6 +524,8 @@ def generate_html_with_jinja():
         players,
         folder_whitelist,
         course_pack_whitelist,
+        song_difficulty_meters,
+        course_difficulty_meters,
     )
     
     # Configure Jinja environments to read your templates folder
@@ -299,6 +540,8 @@ def generate_html_with_jinja():
         last_updated=datetime.now().strftime("%Y-%m-%d @ %H:%M"),
         song_catalog=song_catalog,
         course_catalog=course_catalog,
+        song_difficulty_meters=song_difficulty_meters,
+        course_difficulty_meters=course_difficulty_meters,
         players=player_standings,
         record_statistics=record_statistics,
         latest_pbs=latest_pbs,

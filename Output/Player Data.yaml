@@ -7,7 +7,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: Try 2 Luv. U
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '100.00'
     grade: Tier01
@@ -47,7 +47,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Touch Me
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '100.00'
     grade: Tier01
@@ -57,7 +57,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Kind Lady
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '100.00'
     grade: Tier01
@@ -97,7 +97,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: KUNG FU FIGHTING
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '100.00'
     grade: Tier01
@@ -157,7 +157,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Hardcore of the North
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '100.00'
     grade: Tier01
@@ -427,7 +427,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: Kind Lady (interlude)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '99.42'
     grade: Tier02
@@ -777,7 +777,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: Do It Right (80's Electro Mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '99.16'
     grade: Tier02
@@ -1157,7 +1157,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Fleadh Uncut
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '98.90'
     grade: Tier03
@@ -1297,7 +1297,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: OPERATOR (Two Gees Mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.84'
     grade: Tier03
@@ -1407,7 +1407,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: Stomp to my beat
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.78'
     grade: Tier03
@@ -1517,7 +1517,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Birdie
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.71'
     grade: Tier03
@@ -1787,7 +1787,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: Silent Hill (3rd christmas mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.59'
     grade: Tier03
@@ -1947,7 +1947,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: SEXY PLANET (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.54'
     grade: Tier03
@@ -2007,7 +2007,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: love
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.50'
     grade: Tier03
@@ -2097,7 +2097,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: WILD RUSH (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.47'
     grade: Tier03
@@ -2157,7 +2157,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Da Roots
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.46'
     grade: Tier03
@@ -2197,7 +2197,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: MATSURI JAPAN (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.45'
     grade: Tier03
@@ -2217,7 +2217,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: DO IT ALL NIGHT
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.43'
     grade: Tier03
@@ -2487,7 +2487,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Flying High
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.33'
     grade: Tier03
@@ -2697,7 +2697,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: DYNAMITE RAVE(AIR Special)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.25'
     grade: Tier03
@@ -2867,7 +2867,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: SUPER STAR (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.16'
     grade: Tier03
@@ -2887,7 +2887,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: LITTLE BITCH
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.15'
     grade: Tier03
@@ -2907,7 +2907,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: CELEBRATE NITE (EURO TRANCE STYLE)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.14'
     grade: Tier03
@@ -2927,7 +2927,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: DJ Superstar
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.12'
     grade: Tier03
@@ -2957,7 +2957,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: Look To The Sky (Trance Mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.11'
     grade: Tier03
@@ -3007,7 +3007,7 @@
   - section: In The Groove
     folder: In The Groove
     song: I Think I Like That Sound
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.07'
     grade: Tier03
@@ -3097,7 +3097,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Bumble Bee
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.04'
     grade: Tier03
@@ -3347,7 +3347,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: DYNAMITE RAVE (B4 ZA BEAT MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.92'
     grade: Tier04
@@ -3357,7 +3357,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: AFRONOVA (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.91'
     grade: Tier04
@@ -3377,7 +3377,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Ride the Bass
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.91'
     grade: Tier04
@@ -3387,7 +3387,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Disconnected Disco
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.90'
     grade: Tier04
@@ -3477,7 +3477,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Coming Out
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.86'
     grade: Tier04
@@ -3497,7 +3497,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Spacy Crazy Girl
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.85'
     grade: Tier04
@@ -3527,7 +3527,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: STILL IN MY HEART (MOMO MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.83'
     grade: Tier04
@@ -3757,7 +3757,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: HIGHER (next morning mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.70'
     grade: Tier04
@@ -3807,7 +3807,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: BUTTERFLY
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.68'
     grade: Tier04
@@ -3817,7 +3817,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Psalm Pilot
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.67'
     grade: Tier04
@@ -3927,7 +3927,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: No Princess
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.61'
     grade: Tier04
@@ -3967,7 +3967,7 @@
   - section: In The Groove
     folder: In The Groove Rebirth
     song: Journey
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.58'
     grade: Tier04
@@ -3987,7 +3987,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Incognito
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.56'
     grade: Tier04
@@ -4087,7 +4087,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: LOVE LOVE SHINE
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.51'
     grade: Tier04
@@ -4177,7 +4177,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Why Me
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.48'
     grade: Tier04
@@ -4277,7 +4277,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Colors(for EXTREME)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.40'
     grade: Tier04
@@ -4437,7 +4437,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: This is Rock & Roll
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.29'
     grade: Tier04
@@ -4477,7 +4477,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Hip Hop Jam
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.27'
     grade: Tier04
@@ -4487,7 +4487,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: The Message
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.26'
     grade: Tier04
@@ -4517,7 +4517,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: V(for EXTREME)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.24'
     grade: Tier04
@@ -4687,7 +4687,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: AM-3P (AM EAST mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.13'
     grade: Tier04
@@ -4777,7 +4777,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Take My Time
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.08'
     grade: Tier04
@@ -4887,7 +4887,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: BUTTERFLY (UPSWING MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.96'
     grade: Tier04
@@ -4897,7 +4897,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: We Know What To Do
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.96'
     grade: Tier04
@@ -4927,7 +4927,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Music Pleeze
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.94'
     grade: Tier04
@@ -4957,7 +4957,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: The Promised Land
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.93'
     grade: Tier04
@@ -5047,7 +5047,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: High
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.84'
     grade: Tier04
@@ -5077,7 +5077,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Dance Dance Revolution
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.80'
     grade: Tier04
@@ -5137,7 +5137,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Moonstone
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.76'
     grade: Tier04
@@ -5147,7 +5147,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Online
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.75'
     grade: Tier04
@@ -5367,7 +5367,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: DROP OUT (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.56'
     grade: Tier04
@@ -5407,7 +5407,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Kiss Me Red
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.52'
     grade: Tier04
@@ -5417,7 +5417,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: HAVE YOU NEVER BEEN MELLOW
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.52'
     grade: Tier04
@@ -5437,7 +5437,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Kiss Me
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.51'
     grade: Tier04
@@ -5457,7 +5457,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Little Kitty Mine
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.49'
     grade: Tier04
@@ -5497,7 +5497,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Temple of Boom
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.46'
     grade: Tier04
@@ -5527,7 +5527,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Sunshine
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.42'
     grade: Tier04
@@ -5617,7 +5617,7 @@
   - section: In The Groove
     folder: In The Groove
     song: ROM-eo & Juli8
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.36'
     grade: Tier04
@@ -5627,7 +5627,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Charlene -Rock Mix-
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.36'
     grade: Tier04
@@ -5637,7 +5637,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Baby Don't You Want Me
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.35'
     grade: Tier04
@@ -5767,7 +5767,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Wake Up
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.22'
     grade: Tier04
@@ -5797,7 +5797,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: LET'S GET DOWN
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.19'
     grade: Tier04
@@ -5817,7 +5817,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: sync(EXTREME version)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.13'
     grade: Tier04
@@ -5877,7 +5877,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: My Love
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.06'
     grade: Tier04
@@ -5887,7 +5887,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Wham Bam Boogie
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.06'
     grade: Tier04
@@ -5897,7 +5897,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Typical Tropical
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.05'
     grade: Tier04
@@ -5917,7 +5917,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: MY SUMMER LOVE (TOMMY'S SMILE MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.01'
     grade: Tier04
@@ -5927,7 +5927,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Fleadh Uncut
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.01'
     grade: Tier04
@@ -5967,7 +5967,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: BRILLIANT 2U (K.O.G G3 MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.98'
     grade: Tier05
@@ -6027,7 +6027,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: MY FIRE
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.90'
     grade: Tier05
@@ -6107,7 +6107,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: DAM DARIRAM
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.83'
     grade: Tier05
@@ -6137,7 +6137,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: boys
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.79'
     grade: Tier05
@@ -6157,7 +6157,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Dragostea Din Tei
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.77'
     grade: Tier05
@@ -6167,7 +6167,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Round and Round
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.75'
     grade: Tier05
@@ -6217,7 +6217,7 @@
   - section: In The Groove
     folder: In The Groove
     song: The Game
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.72'
     grade: Tier05
@@ -6257,7 +6257,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Zodiac
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.63'
     grade: Tier05
@@ -6347,7 +6347,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Spin Chicken
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.55'
     grade: Tier05
@@ -6367,7 +6367,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Partyman
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.54'
     grade: Tier05
@@ -6387,7 +6387,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Get Up
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.53'
     grade: Tier05
@@ -6437,7 +6437,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Cryosleep
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.46'
     grade: Tier05
@@ -6447,7 +6447,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: BRILLIANT 2U
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.45'
     grade: Tier05
@@ -6457,7 +6457,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Hand of Time
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.44'
     grade: Tier05
@@ -6477,7 +6477,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Dance Vibrations
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.39'
     grade: Tier05
@@ -6507,7 +6507,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: HYSTERIA 2001
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.31'
     grade: Tier05
@@ -6557,7 +6557,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Fly With Me
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.27'
     grade: Tier05
@@ -6607,7 +6607,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Lemmings on the Run
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.17'
     grade: Tier05
@@ -6617,7 +6617,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Touch Me
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.12'
     grade: Tier05
@@ -6707,7 +6707,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Blow my Mind
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.98'
     grade: Tier05
@@ -6717,7 +6717,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Be my Friend
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.92'
     grade: Tier05
@@ -6737,7 +6737,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Sweet Things
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.86'
     grade: Tier05
@@ -6767,7 +6767,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Across the nightmare
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.84'
     grade: Tier05
@@ -6777,7 +6777,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: B4U (B4 ZA BEAT MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.82'
     grade: Tier05
@@ -6797,7 +6797,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: July -Euromix-
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.81'
     grade: Tier05
@@ -6837,7 +6837,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Funk Factory
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.77'
     grade: Tier05
@@ -6857,7 +6857,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Disconnected Zeo
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.75'
     grade: Tier05
@@ -6877,7 +6877,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Hispanic Panic
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.74'
     grade: Tier05
@@ -6897,7 +6897,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: ECSTASY (midnight blue mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.72'
     grade: Tier05
@@ -6917,7 +6917,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Art City
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.64'
     grade: Tier05
@@ -6947,7 +6947,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: Uranus
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.63'
     grade: Tier05
@@ -6967,7 +6967,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Wanna Do
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.60'
     grade: Tier05
@@ -6977,7 +6977,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Disconnected
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.58'
     grade: Tier05
@@ -6997,7 +6997,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Get Happy
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.56'
     grade: Tier05
@@ -7017,7 +7017,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Renaissance
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.53'
     grade: Tier05
@@ -7057,7 +7057,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: My Life Is So Crazy
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.49'
     grade: Tier05
@@ -7077,7 +7077,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Fly Away
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.45'
     grade: Tier05
@@ -7117,7 +7117,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: FOLLOW THE SUN (90' IN THE SHADE MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.40'
     grade: Tier05
@@ -7127,7 +7127,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Boogie Down
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.40'
     grade: Tier05
@@ -7227,7 +7227,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: BURNIN' THE FLOOR (BLUE FIRE mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.29'
     grade: Tier05
@@ -7247,7 +7247,7 @@
   - section: In The Groove
     folder: In The Groove
     song: My Favourite Game
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.20'
     grade: Tier05
@@ -7267,7 +7267,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: vol.4
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.15'
     grade: Tier05
@@ -7307,7 +7307,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: The Deep Unknown
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.10'
     grade: Tier05
@@ -7317,7 +7317,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Land of the Rising Sun (Diskowarp Mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.07'
     grade: Tier05
@@ -7357,7 +7357,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Do What You Wanna Do
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.92'
     grade: Tier06
@@ -7387,7 +7387,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Walking on Fire
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.84'
     grade: Tier06
@@ -7407,7 +7407,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Feels Just Like That Night
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.83'
     grade: Tier06
@@ -7417,7 +7417,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: xanadu
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.82'
     grade: Tier06
@@ -7437,7 +7437,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Remember December
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.79'
     grade: Tier06
@@ -7447,7 +7447,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Holy Guacamole
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.77'
     grade: Tier06
@@ -7497,7 +7497,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Hardkore Atomic
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.74'
     grade: Tier06
@@ -7507,7 +7507,7 @@
   - section: In The Groove
     folder: In The Groove
     song: While Tha Rekkid Spinz
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.66'
     grade: Tier06
@@ -7527,7 +7527,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Riders Unite!
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.62'
     grade: Tier06
@@ -7547,7 +7547,7 @@
   - section: In The Groove
     folder: In The Groove
     song: On a Day Like Today
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.57'
     grade: Tier06
@@ -7577,7 +7577,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Who
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.49'
     grade: Tier06
@@ -7587,7 +7587,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: DYNAMITE RAVE
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.44'
     grade: Tier06
@@ -7627,7 +7627,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Ize Pie
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.35'
     grade: Tier06
@@ -7647,7 +7647,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 9th Mix
     song: Xepher
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.28'
     grade: Tier06
@@ -7667,7 +7667,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Starfield
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.12'
     grade: Tier06
@@ -7707,7 +7707,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Anubis
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.05'
     grade: Tier06
@@ -7757,7 +7757,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Less Than Three
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.93'
     grade: Tier06
@@ -7767,7 +7767,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: One False Move
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.89'
     grade: Tier06
@@ -7777,7 +7777,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Queen of Light
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.85'
     grade: Tier06
@@ -7787,7 +7787,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: It's Over Now
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.68'
     grade: Tier06
@@ -7827,7 +7827,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: a
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.50'
     grade: Tier06
@@ -7837,7 +7837,7 @@
   - section: In The Groove
     folder: In The Groove Rebirth
     song: Shooting Star
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.43'
     grade: Tier06
@@ -7847,7 +7847,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: TSUGARU (APPLE MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.39'
     grade: Tier06
@@ -7867,7 +7867,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Hillbilly Hardcore
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.37'
     grade: Tier06
@@ -7877,7 +7877,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: D-Code
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.36'
     grade: Tier06
@@ -7897,7 +7897,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Drifting Away
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.34'
     grade: Tier06
@@ -7917,7 +7917,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Summer in Belize
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.29'
     grade: Tier06
@@ -7927,7 +7927,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Sundance
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.25'
     grade: Tier06
@@ -7967,7 +7967,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Tough Enough
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.13'
     grade: Tier06
@@ -7977,7 +7977,7 @@
   - section: Other
     folder: Unofficial
     song: Garden State
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.12'
     grade: Tier06
@@ -7987,7 +7987,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Hybrid
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.09'
     grade: Tier06
@@ -8027,7 +8027,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Living Without You
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.00'
     grade: Tier06
@@ -8037,7 +8037,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Amore
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.97'
     grade: Tier07
@@ -8047,7 +8047,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Chopstix
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.85'
     grade: Tier07
@@ -8067,7 +8067,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution Ultramixes
     song: Skulk
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.79'
     grade: Tier07
@@ -8077,7 +8077,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Lipstick Kiss
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.74'
     grade: Tier07
@@ -8097,7 +8097,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 9th Mix
     song: Video Killed The Radio Star
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.70'
     grade: Tier07
@@ -8107,7 +8107,7 @@
   - section: In The Groove
     folder: In The Groove
     song: No1 Nation
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.69'
     grade: Tier07
@@ -8137,7 +8137,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Aliens in our Midst
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.64'
     grade: Tier07
@@ -8147,7 +8147,7 @@
   - section: In The Groove
     folder: In The Groove Rebirth
     song: Wish
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.64'
     grade: Tier07
@@ -8167,7 +8167,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Groovin' Motion
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.57'
     grade: Tier07
@@ -8187,7 +8187,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Sweet World
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.45'
     grade: Tier07
@@ -8217,7 +8217,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: DAIKENKAI
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.29'
     grade: Tier07
@@ -8227,7 +8227,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Dance All Night
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.20'
     grade: Tier07
@@ -8237,7 +8237,7 @@
   - section: In The Groove
     folder: In The Groove
     song: The Beginning
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.11'
     grade: Tier07
@@ -8247,7 +8247,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Ra
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.03'
     grade: Tier07
@@ -8257,7 +8257,7 @@
   - section: In The Groove
     folder: In The Groove
     song: The Beginning
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '90.96'
     grade: Tier07
@@ -8277,7 +8277,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Hearts of Ice
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '90.93'
     grade: Tier07
@@ -8287,7 +8287,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Hanging On
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '90.92'
     grade: Tier07
@@ -8297,7 +8297,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Turn It On
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '90.85'
     grade: Tier07
@@ -8327,7 +8327,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Let My Love Go Blind
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '90.64'
     grade: Tier07
@@ -8347,7 +8347,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Always in My Heart
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '90.62'
     grade: Tier07
@@ -8377,7 +8377,7 @@
   - section: In The Groove
     folder: In The Groove Rebirth
     song: Dr. Doolittle
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '90.24'
     grade: Tier07
@@ -8387,7 +8387,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Tribal Style
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '90.16'
     grade: Tier07
@@ -8417,7 +8417,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Into my Dream
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '90.04'
     grade: Tier07
@@ -8427,7 +8427,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Dawn (Perpetual Mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '90.02'
     grade: Tier07
@@ -8457,7 +8457,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Don't Panic
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '89.84'
     grade: Tier07
@@ -8477,7 +8477,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Charlene
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '89.66'
     grade: Tier07
@@ -8497,7 +8497,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: DUB-I-DUB
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '89.52'
     grade: Tier07
@@ -8537,7 +8537,7 @@
   - section: In The Groove
     folder: In The Groove Rebirth
     song: Necropolis
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '89.27'
     grade: Tier07
@@ -8567,7 +8567,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Dawn
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '89.08'
     grade: Tier07
@@ -8577,7 +8577,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: BRILLIANT 2U(STREAM Special)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '89.08'
     grade: Tier07
@@ -8657,7 +8657,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: AM-3P(CHAOS Special)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '88.56'
     grade: Tier08
@@ -8667,7 +8667,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: TRIP MACHINE PhoeniX
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '88.49'
     grade: Tier08
@@ -8687,7 +8687,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Liquid Moon
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '88.46'
     grade: Tier08
@@ -8717,7 +8717,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Kagami
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '88.16'
     grade: Tier08
@@ -8727,7 +8727,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Radius
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '88.13'
     grade: Tier08
@@ -8737,7 +8737,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Agent Blatant
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '88.01'
     grade: Tier08
@@ -8767,7 +8767,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Destiny
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '87.80'
     grade: Tier08
@@ -8777,7 +8777,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Out Of The Dark
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '87.62'
     grade: Tier08
@@ -8787,7 +8787,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Hands Up
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '87.41'
     grade: Tier08
@@ -8797,7 +8797,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Stop! & Go
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '87.38'
     grade: Tier08
@@ -8807,7 +8807,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Tribe Attacker
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '87.38'
     grade: Tier08
@@ -8817,7 +8817,7 @@
   - section: In The Groove
     folder: In The Groove Rebirth
     song: Lady Bug
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '87.30'
     grade: Tier08
@@ -8837,7 +8837,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: BRILLIANT 2U (Orchestra Groove)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '87.12'
     grade: Tier08
@@ -8857,7 +8857,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Bagpipe
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '87.05'
     grade: Tier08
@@ -8887,7 +8887,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Esperanza
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '86.71'
     grade: Tier08
@@ -8897,7 +8897,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Disconnected -mobius-
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '86.65'
     grade: Tier08
@@ -8907,7 +8907,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Bend Your Mind
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '86.56'
     grade: Tier08
@@ -8917,7 +8917,7 @@
   - section: In The Groove
     folder: In The Groove Rebirth
     song: Vi Sitter I Ventrilo Och Spelar DotA
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '86.36'
     grade: Tier08
@@ -8927,7 +8927,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Utopia
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '86.32'
     grade: Tier08
@@ -8937,7 +8937,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Sun Son Sunday
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '86.28'
     grade: Tier08
@@ -8947,7 +8947,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Do U Love Me
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '86.27'
     grade: Tier08
@@ -8957,7 +8957,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Land of Imagination
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '86.16'
     grade: Tier08
@@ -8967,7 +8967,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: King Kong
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '86.11'
     grade: Tier08
@@ -8977,7 +8977,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Got To Have You
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '86.11'
     grade: Tier08
@@ -8987,7 +8987,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Disconnected -hyper-
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '86.05'
     grade: Tier08
@@ -9017,7 +9017,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: '!'
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '85.74'
     grade: Tier09
@@ -9047,7 +9047,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Fantasia
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '85.32'
     grade: Tier09
@@ -9077,7 +9077,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Xuxa
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '84.28'
     grade: Tier09
@@ -9087,7 +9087,7 @@
   - section: In The Groove
     folder: In The Groove Rebirth
     song: Baby Seal
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '84.27'
     grade: Tier09
@@ -9107,7 +9107,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Soapy Bubble
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '83.86'
     grade: Tier09
@@ -9117,7 +9117,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Spaceman
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '83.83'
     grade: Tier09
@@ -9127,7 +9127,7 @@
   - section: Other
     folder: Unofficial
     song: apOMEGA
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '83.41'
     grade: Tier09
@@ -9137,7 +9137,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Kahu
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '83.36'
     grade: Tier09
@@ -9147,7 +9147,7 @@
   - section: Other
     folder: Unofficial
     song: Determinator70
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '83.00'
     grade: Tier09
@@ -9167,7 +9167,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution Ultramixes
     song: Giudecca
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '82.75'
     grade: Tier10
@@ -9177,7 +9177,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Infection
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '82.62'
     grade: Tier10
@@ -9187,7 +9187,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Know Your Enemy
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '82.45'
     grade: Tier10
@@ -9207,7 +9207,7 @@
   - section: Other
     folder: Unofficial
     song: neoMAX (full version)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '81.78'
     grade: Tier10
@@ -9217,7 +9217,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Mythology
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '81.70'
     grade: Tier10
@@ -9227,7 +9227,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Tension
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '81.48'
     grade: Tier10
@@ -9247,7 +9247,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Sunshine
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '81.23'
     grade: Tier10
@@ -9257,7 +9257,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Delirium
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '81.21'
     grade: Tier10
@@ -9267,7 +9267,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Re-Rave
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '81.19'
     grade: Tier10
@@ -9277,7 +9277,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Supremacy
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '81.02'
     grade: Tier10
@@ -9287,7 +9287,7 @@
   - section: In The Groove
     folder: In The Groove Rebirth
     song: Banana Bay
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '81.01'
     grade: Tier10
@@ -9307,7 +9307,7 @@
   - section: Other
     folder: Unofficial
     song: Jig
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '80.92'
     grade: Tier10
@@ -9337,7 +9337,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: PARANOIA survivor MAX
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '80.16'
     grade: Tier10
@@ -9347,7 +9347,7 @@
   - section: In The Groove
     folder: In The Groove Rebirth
     song: Overdrive
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '79.84'
     grade: Tier11
@@ -9357,7 +9357,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: That is Fair
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '79.64'
     grade: Tier11
@@ -9387,7 +9387,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Vorsprung Durch Techno
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '78.60'
     grade: Tier11
@@ -9397,7 +9397,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Southcoast Calling
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '77.87'
     grade: Tier11
@@ -9407,7 +9407,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Driving Force Classical
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '77.68'
     grade: Tier11
@@ -9417,7 +9417,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Hardcore Symphony
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '77.59'
     grade: Tier11
@@ -9437,7 +9437,7 @@
   - section: In The Groove
     folder: In The Groove Rebirth
     song: Wish (Remix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '77.52'
     grade: Tier11
@@ -9457,7 +9457,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Clockwork Genesis
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '76.23'
     grade: Tier11
@@ -9467,7 +9467,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 9th Mix
     song: Flow (true style)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '76.07'
     grade: Tier11
@@ -9477,7 +9477,7 @@
   - section: Other
     folder: Unofficial
     song: Determinator80
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '76.01'
     grade: Tier11
@@ -9487,7 +9487,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Nightmoves
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '75.89'
     grade: Tier12
@@ -9517,7 +9517,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Heel and Toe
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '75.57'
     grade: Tier12
@@ -9537,7 +9537,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Oasis
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '75.21'
     grade: Tier12
@@ -9547,7 +9547,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Robotix
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '74.84'
     grade: Tier12
@@ -9557,7 +9557,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Spaceman
-    difficulty: Challenge
+    difficulty: Expert
     type: double
     percentage: '74.24'
     grade: Tier12
@@ -9567,7 +9567,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Spacy Crazy Girl
-    difficulty: Challenge
+    difficulty: Expert
     type: double
     percentage: '73.37'
     grade: Tier12
@@ -9587,7 +9587,7 @@
   - section: In The Groove
     folder: In The Groove
     song: July
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '72.68'
     grade: Tier12
@@ -9607,7 +9607,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Euphoria
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '71.86'
     grade: Tier13
@@ -9617,7 +9617,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Go 60 Go
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '71.25'
     grade: Tier13
@@ -9667,7 +9667,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Hardcore of the North
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '70.40'
     grade: Tier13
@@ -9677,7 +9677,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Energizer
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '70.34'
     grade: Tier13
@@ -9687,7 +9687,7 @@
   - section: Other
     folder: Unofficial
     song: Not For Sale
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '69.80'
     grade: Tier13
@@ -9727,7 +9727,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Monolith
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '68.98'
     grade: Tier13
@@ -9747,7 +9747,7 @@
   - section: In The Groove
     folder: In The Groove
     song: VerTex
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '67.75'
     grade: Tier14
@@ -9767,7 +9767,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Tell
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '66.56'
     grade: Tier14
@@ -9777,7 +9777,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Max. (period)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '66.42'
     grade: Tier14
@@ -9787,7 +9787,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Frozen Fire
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '66.26'
     grade: Tier14
@@ -9797,7 +9797,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Hasse Mich
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '63.78'
     grade: Tier15
@@ -9817,7 +9817,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: ngo
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '58.37'
     grade: Tier16
@@ -10514,7 +10514,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: DYNAMITE RAVE(AIR Special)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.02'
     grade: Tier05
@@ -11184,7 +11184,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: Kind Lady (interlude)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.26'
     grade: Tier06
@@ -12054,7 +12054,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: Do It Right (80's Electro Mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.37'
     grade: Tier07
@@ -12644,7 +12644,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: WILD RUSH (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '90.36'
     grade: Tier07
@@ -13144,7 +13144,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Ride the Bass
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '89.34'
     grade: Tier07
@@ -13154,7 +13154,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: DAM DARIRAM
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '89.34'
     grade: Tier07
@@ -13574,7 +13574,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: MY SUMMER LOVE (TOMMY'S SMILE MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '88.69'
     grade: Tier08
@@ -13604,7 +13604,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: SUPER STAR (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '88.60'
     grade: Tier08
@@ -13624,7 +13624,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: CELEBRATE NITE (EURO TRANCE STYLE)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '88.55'
     grade: Tier08
@@ -13764,7 +13764,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: HAVE YOU NEVER BEEN MELLOW
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '88.31'
     grade: Tier08
@@ -13994,7 +13994,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: LET'S GET DOWN
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '87.91'
     grade: Tier08
@@ -14204,7 +14204,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: DYNAMITE RAVE (B4 ZA BEAT MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '87.58'
     grade: Tier08
@@ -14894,7 +14894,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: DJ Superstar
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '86.21'
     grade: Tier08
@@ -15434,7 +15434,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Spacy Crazy Girl
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '85.18'
     grade: Tier09
@@ -15514,7 +15514,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: xanadu
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '85.07'
     grade: Tier09
@@ -15524,7 +15524,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: MATSURI JAPAN (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '85.02'
     grade: Tier09
@@ -15534,7 +15534,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Baby Don't You Want Me
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '85.00'
     grade: Tier09
@@ -15674,7 +15674,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Coming Out
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '84.74'
     grade: Tier09
@@ -15704,7 +15704,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: DROP OUT (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '84.70'
     grade: Tier09
@@ -15724,7 +15724,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: love
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '84.67'
     grade: Tier09
@@ -15814,7 +15814,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Bumble Bee
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '84.49'
     grade: Tier09
@@ -15994,7 +15994,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: BRILLIANT 2U (K.O.G G3 MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '84.24'
     grade: Tier09
@@ -16104,7 +16104,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: kakumei
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '84.01'
     grade: Tier09
@@ -16164,7 +16164,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: BRILLIANT 2U
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '83.86'
     grade: Tier09
@@ -16504,7 +16504,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: LITTLE BITCH
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '82.91'
     grade: Tier10
@@ -16544,7 +16544,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: BUTTERFLY
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '82.87'
     grade: Tier10
@@ -16824,7 +16824,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Dance Dance Revolution
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '82.28'
     grade: Tier10
@@ -16914,7 +16914,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: TSUGARU (APPLE MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '82.11'
     grade: Tier10
@@ -17184,7 +17184,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Got To Have You
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '81.45'
     grade: Tier10
@@ -17284,7 +17284,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: STILL IN MY HEART (MOMO MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '81.28'
     grade: Tier10
@@ -17424,7 +17424,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: MY FIRE
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '81.08'
     grade: Tier10
@@ -17464,7 +17464,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: V(for EXTREME)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '80.92'
     grade: Tier10
@@ -17514,7 +17514,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Wham Bam Boogie
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '80.77'
     grade: Tier10
@@ -17554,7 +17554,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: Look To The Sky (Trance Mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '80.63'
     grade: Tier10
@@ -17594,7 +17594,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: DO IT ALL NIGHT
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '80.38'
     grade: Tier10
@@ -17624,7 +17624,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Colors(for EXTREME)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '80.36'
     grade: Tier10
@@ -17724,7 +17724,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: We Know What To Do
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '80.16'
     grade: Tier10
@@ -18054,7 +18054,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Take My Time
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '79.50'
     grade: Tier11
@@ -18154,7 +18154,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: OPERATOR (Two Gees Mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '79.13'
     grade: Tier11
@@ -18174,7 +18174,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: DUB-I-DUB
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '79.12'
     grade: Tier11
@@ -18254,7 +18254,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: AM-3P (AM EAST mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '78.84'
     grade: Tier11
@@ -18294,7 +18294,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: sync(EXTREME version)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '78.57'
     grade: Tier11
@@ -18354,7 +18354,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Into my Dream
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '78.40'
     grade: Tier11
@@ -18524,7 +18524,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Da Roots
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '78.01'
     grade: Tier11
@@ -18634,7 +18634,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Kiss Me Red
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '77.70'
     grade: Tier11
@@ -18674,7 +18674,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Dance All Night
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '77.59'
     grade: Tier11
@@ -18854,7 +18854,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: July -Euromix-
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '77.33'
     grade: Tier11
@@ -18894,7 +18894,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: ECSTASY (midnight blue mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '77.25'
     grade: Tier11
@@ -19004,7 +19004,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: My Love
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '76.93'
     grade: Tier11
@@ -19114,7 +19114,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Typical Tropical
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '76.53'
     grade: Tier11
@@ -19124,7 +19124,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Why Me
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '76.53'
     grade: Tier11
@@ -19164,7 +19164,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: D-Code
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '76.28'
     grade: Tier11
@@ -19464,7 +19464,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Flying High
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '75.64'
     grade: Tier12
@@ -19474,7 +19474,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Online
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '75.64'
     grade: Tier12
@@ -19514,7 +19514,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Kiss Me
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '75.54'
     grade: Tier12
@@ -19554,7 +19554,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Do What You Wanna Do
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '75.48'
     grade: Tier12
@@ -19674,7 +19674,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: This is Rock & Roll
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '75.08'
     grade: Tier12
@@ -19734,7 +19734,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: HYSTERIA 2001
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '74.98'
     grade: Tier12
@@ -19744,7 +19744,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: AFRONOVA (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '74.96'
     grade: Tier12
@@ -19834,7 +19834,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Music Pleeze
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '74.68'
     grade: Tier12
@@ -19974,7 +19974,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Hip Hop Jam
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '74.27'
     grade: Tier12
@@ -19984,7 +19984,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution Ultramixes
     song: Skulk
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '74.25'
     grade: Tier12
@@ -20334,7 +20334,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: DAIKENKAI
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '72.74'
     grade: Tier12
@@ -20434,7 +20434,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: High
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '72.47'
     grade: Tier12
@@ -20464,7 +20464,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: Stomp to my beat
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '72.43'
     grade: Tier12
@@ -20534,7 +20534,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Fly Away
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '72.23'
     grade: Tier12
@@ -20544,7 +20544,7 @@
   - section: In The Groove
     folder: In The Groove
     song: I Think I Like That Sound
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '72.21'
     grade: Tier12
@@ -20614,7 +20614,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Art City
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '72.00'
     grade: Tier12
@@ -20634,7 +20634,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Across the nightmare
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '71.88'
     grade: Tier13
@@ -20654,7 +20654,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Be my Friend
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '71.86'
     grade: Tier13
@@ -20734,7 +20734,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Funk Factory
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '71.55'
     grade: Tier13
@@ -20784,7 +20784,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: BURNIN' THE FLOOR (BLUE FIRE mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '71.50'
     grade: Tier13
@@ -20804,7 +20804,7 @@
   - section: In The Groove
     folder: In The Groove
     song: ROM-eo & Juli8
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '71.48'
     grade: Tier13
@@ -21054,7 +21054,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Get Up
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '70.64'
     grade: Tier13
@@ -21134,7 +21134,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: BUTTERFLY (UPSWING MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '70.26'
     grade: Tier13
@@ -21204,7 +21204,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Riders Unite!
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '70.05'
     grade: Tier13
@@ -21224,7 +21224,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Sun Son Sunday
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '69.98'
     grade: Tier13
@@ -21414,7 +21414,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Tough Enough
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '69.11'
     grade: Tier13
@@ -21524,7 +21524,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Drifting Away
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '68.67'
     grade: Tier13
@@ -21634,7 +21634,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: The Deep Unknown
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '68.38'
     grade: Tier13
@@ -21644,7 +21644,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Spaceman
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '68.36'
     grade: Tier13
@@ -21654,7 +21654,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Boogie Down
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '68.35'
     grade: Tier13
@@ -21664,7 +21664,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: LOVE LOVE SHINE
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '68.23'
     grade: Tier13
@@ -21734,7 +21734,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Birdie
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '67.82'
     grade: Tier14
@@ -21764,7 +21764,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Disconnected Disco
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '67.68'
     grade: Tier14
@@ -21824,7 +21824,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: boys
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '67.36'
     grade: Tier14
@@ -21854,7 +21854,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 9th Mix
     song: Video Killed The Radio Star
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '67.25'
     grade: Tier14
@@ -21874,7 +21874,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Sunshine
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '67.25'
     grade: Tier14
@@ -21894,7 +21894,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: Uranus
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '67.06'
     grade: Tier14
@@ -21914,7 +21914,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Incognito
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '66.92'
     grade: Tier14
@@ -21944,7 +21944,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: No Princess
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '66.79'
     grade: Tier14
@@ -21974,7 +21974,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: B4U (B4 ZA BEAT MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '66.69'
     grade: Tier14
@@ -22034,7 +22034,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Dance Vibrations
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '66.61'
     grade: Tier14
@@ -22114,7 +22114,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Renaissance
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '66.12'
     grade: Tier14
@@ -22124,7 +22124,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: The Message
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '66.12'
     grade: Tier14
@@ -22334,7 +22334,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Turn It On
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '65.15'
     grade: Tier14
@@ -22394,7 +22394,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Baby Don't You Want Me
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '64.43'
     grade: Tier14
@@ -22404,7 +22404,7 @@
   - section: In The Groove
     folder: In The Groove
     song: The Game
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '64.35'
     grade: Tier14
@@ -22444,7 +22444,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Little Kitty Mine
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '64.03'
     grade: Tier14
@@ -22514,7 +22514,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: a
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '63.87'
     grade: Tier15
@@ -22544,7 +22544,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: HIGHER (next morning mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '63.48'
     grade: Tier15
@@ -22554,7 +22554,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: BRILLIANT 2U(STREAM Special)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '63.35'
     grade: Tier15
@@ -22684,7 +22684,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: FOLLOW THE SUN (90' IN THE SHADE MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '62.07'
     grade: Tier15
@@ -22694,7 +22694,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Lipstick Kiss
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '62.06'
     grade: Tier15
@@ -22714,7 +22714,7 @@
   - section: In The Groove
     folder: In The Groove
     song: No1 Nation
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '61.80'
     grade: Tier15
@@ -22824,7 +22824,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Ize Pie
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '60.84'
     grade: Tier15
@@ -22874,7 +22874,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: BRILLIANT 2U (Orchestra Groove)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '60.19'
     grade: Tier15
@@ -22884,7 +22884,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Psalm Pilot
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '60.17'
     grade: Tier15
@@ -22964,7 +22964,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Land of the Rising Sun (Diskowarp Mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '58.77'
     grade: Tier16
@@ -23014,7 +23014,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Charlene -Rock Mix-
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '58.32'
     grade: Tier16
@@ -23054,7 +23054,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: My Life Is So Crazy
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '57.45'
     grade: Tier16
@@ -23184,7 +23184,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Get Happy
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '54.04'
     grade: Tier17
@@ -24921,7 +24921,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: BRILLIANT 2U (K.O.G G3 MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '83.05'
     grade: Tier09
@@ -25021,7 +25021,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: Look To The Sky (Trance Mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '82.76'
     grade: Tier10
@@ -25401,7 +25401,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 6th Mix
     song: MAX 300
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '81.65'
     grade: Tier10
@@ -25941,7 +25941,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: MY SUMMER LOVE (TOMMY'S SMILE MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '80.13'
     grade: Tier10
@@ -26751,7 +26751,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: WILD RUSH (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '77.84'
     grade: Tier11
@@ -27391,7 +27391,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: MATSURI JAPAN (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '76.04'
     grade: Tier11
@@ -28351,7 +28351,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Ride the Bass
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '73.43'
     grade: Tier12
@@ -28561,7 +28561,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: HIGHER (next morning mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '72.89'
     grade: Tier12
@@ -28681,7 +28681,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: LET'S GET DOWN
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '72.61'
     grade: Tier12
@@ -29391,7 +29391,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: SEXY PLANET (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '70.40'
     grade: Tier13
@@ -29661,7 +29661,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: CELEBRATE NITE (EURO TRANCE STYLE)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '69.45'
     grade: Tier13
@@ -29991,7 +29991,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: Do It Right (80's Electro Mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '68.14'
     grade: Tier13
@@ -30561,7 +30561,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: LITTLE BITCH
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '66.16'
     grade: Tier14
@@ -31001,7 +31001,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: This is Rock & Roll
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '63.77'
     grade: Tier15
@@ -32258,7 +32258,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: Silent Hill (3rd christmas mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '88.27'
     grade: Tier08
@@ -33318,7 +33318,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: LET'S GET DOWN
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '82.46'
     grade: Tier10
@@ -33968,7 +33968,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Ride the Bass
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '79.61'
     grade: Tier11
@@ -34138,7 +34138,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: Look To The Sky (Trance Mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '78.82'
     grade: Tier11
@@ -34508,7 +34508,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: DJ Superstar
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '77.04'
     grade: Tier11
@@ -34538,7 +34538,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: AFRONOVA (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '77.00'
     grade: Tier11
@@ -34808,7 +34808,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: BRILLIANT 2U (Orchestra Groove)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '75.92'
     grade: Tier12
@@ -34818,7 +34818,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: MY SUMMER LOVE (TOMMY'S SMILE MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '75.88'
     grade: Tier12
@@ -35238,7 +35238,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: OPERATOR (Two Gees Mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '73.70'
     grade: Tier12
@@ -35388,7 +35388,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: DAM DARIRAM
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '73.25'
     grade: Tier12
@@ -35498,7 +35498,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: DO IT ALL NIGHT
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '72.66'
     grade: Tier12
@@ -35538,7 +35538,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: BUTTERFLY
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '72.60'
     grade: Tier12
@@ -35738,7 +35738,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: sync(EXTREME version)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '71.19'
     grade: Tier13
@@ -35768,7 +35768,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: It's Over Now
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '71.00'
     grade: Tier13
@@ -36678,7 +36678,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: xanadu
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '66.10'
     grade: Tier14
@@ -36778,7 +36778,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Take My Time
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '65.49'
     grade: Tier14
@@ -36808,7 +36808,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Da Roots
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '65.27'
     grade: Tier14
@@ -36838,7 +36838,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution Ultramixes
     song: Skulk
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '64.90'
     grade: Tier14
@@ -36868,7 +36868,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 9th Mix
     song: Video Killed The Radio Star
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '64.77'
     grade: Tier14
@@ -36968,7 +36968,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Into my Dream
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '64.02'
     grade: Tier14
@@ -37018,7 +37018,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Dance Dance Revolution
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '63.36'
     grade: Tier15
@@ -37108,7 +37108,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Why Me
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '62.79'
     grade: Tier15
@@ -37208,7 +37208,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: ECSTASY (midnight blue mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '62.30'
     grade: Tier15
@@ -37308,7 +37308,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: MY FIRE
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '61.39'
     grade: Tier15
@@ -37358,7 +37358,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: Stomp to my beat
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '61.01'
     grade: Tier15
@@ -37568,7 +37568,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Birdie
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '59.14'
     grade: Tier16
@@ -37598,7 +37598,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: HAVE YOU NEVER BEEN MELLOW
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '58.90'
     grade: Tier16
@@ -38046,7 +38046,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: This is Rock & Roll
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.94'
     grade: Tier03
@@ -38216,7 +38216,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Da Roots
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.30'
     grade: Tier03
@@ -38326,7 +38326,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: July -Euromix-
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.69'
     grade: Tier04
@@ -38396,7 +38396,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Flying High
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.48'
     grade: Tier04
@@ -38416,7 +38416,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Disconnected Disco
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.46'
     grade: Tier04
@@ -38426,7 +38426,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: Stomp to my beat
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.43'
     grade: Tier04
@@ -38476,7 +38476,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: MATSURI JAPAN (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.17'
     grade: Tier04
@@ -38496,7 +38496,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: BUTTERFLY (UPSWING MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.01'
     grade: Tier04
@@ -38546,7 +38546,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Music Pleeze
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.80'
     grade: Tier04
@@ -38636,7 +38636,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Spacy Crazy Girl
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.44'
     grade: Tier04
@@ -38646,7 +38646,7 @@
   - section: In The Groove
     folder: In The Groove
     song: The Game
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.41'
     grade: Tier04
@@ -38666,7 +38666,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Ride the Bass
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.30'
     grade: Tier04
@@ -38676,7 +38676,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Boogie Down
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.22'
     grade: Tier04
@@ -38746,7 +38746,7 @@
   - section: In The Groove
     folder: In The Groove
     song: My Favourite Game
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.85'
     grade: Tier05
@@ -38766,7 +38766,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Lemmings on the Run
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.79'
     grade: Tier05
@@ -38816,7 +38816,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Little Kitty Mine
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.60'
     grade: Tier05
@@ -38856,7 +38856,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Tribal Style
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.31'
     grade: Tier05
@@ -38876,7 +38876,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Hand of Time
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.28'
     grade: Tier05
@@ -38956,7 +38956,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: LOVE LOVE SHINE
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.92'
     grade: Tier05
@@ -38976,7 +38976,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: boys
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.72'
     grade: Tier05
@@ -39006,7 +39006,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Bumble Bee
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.67'
     grade: Tier05
@@ -39066,7 +39066,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Do U Love Me
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.73'
     grade: Tier06
@@ -39076,7 +39076,7 @@
   - section: Other
     folder: Maurice
     song: Cry For You (Darren Styles Remix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.47'
     grade: Tier06
@@ -39086,7 +39086,7 @@
   - section: Other
     folder: Unofficial
     song: Garden State
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.22'
     grade: Tier06
@@ -39106,7 +39106,7 @@
   - section: Other
     folder: Maurice
     song: Mr. Simple
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.07'
     grade: Tier06
@@ -39196,7 +39196,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Vorsprung Durch Techno
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '90.98'
     grade: Tier07
@@ -39206,7 +39206,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: STILL IN MY HEART (MOMO MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '90.64'
     grade: Tier07
@@ -39216,7 +39216,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Cryosleep
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '90.62'
     grade: Tier07
@@ -39226,7 +39226,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Temple of Boom
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '90.37'
     grade: Tier07
@@ -39236,7 +39236,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Anubis
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '90.19'
     grade: Tier07
@@ -39256,7 +39256,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Zodiac
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '89.91'
     grade: Tier07
@@ -39276,7 +39276,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: AFRONOVA (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '89.17'
     grade: Tier07
@@ -39286,7 +39286,7 @@
   - section: Other
     folder: Maurice
     song: Electric Shock
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '88.80'
     grade: Tier08
@@ -39306,7 +39306,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Charlene
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '88.66'
     grade: Tier08
@@ -39326,7 +39326,7 @@
   - section: Other
     folder: Maurice
     song: Day _N_ Nite (Crookers Remix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '88.31'
     grade: Tier08
@@ -39356,7 +39356,7 @@
   - section: Other
     folder: Maurice
     song: Neverland
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '87.64'
     grade: Tier08
@@ -39376,7 +39376,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: BUTTERFLY
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '87.58'
     grade: Tier08
@@ -39396,7 +39396,7 @@
   - section: Other
     folder: Maurice
     song: Can't Nobody
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '86.84'
     grade: Tier08
@@ -39436,7 +39436,7 @@
   - section: Other
     folder: Maurice
     song: Shades of Blue
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '85.41'
     grade: Tier09
@@ -39456,7 +39456,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Remember December
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '83.24'
     grade: Tier09
@@ -39466,7 +39466,7 @@
   - section: Other
     folder: Unofficial
     song: Jig
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '82.79'
     grade: Tier10
@@ -39476,7 +39476,7 @@
   - section: Other
     folder: Maurice
     song: I Am The Best
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '82.53'
     grade: Tier10
@@ -39496,7 +39496,7 @@
   - section: In The Groove
     folder: In The Groove Rebirth
     song: Baby Seal
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '81.20'
     grade: Tier10
@@ -39526,7 +39526,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Sunshine
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '80.17'
     grade: Tier10
@@ -39536,7 +39536,7 @@
   - section: Other
     folder: Maurice
     song: '[Tier 1] Crazy Loop [Insane Steve & Mandodo]'
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '78.44'
     grade: Tier11
@@ -39546,7 +39546,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Robotix
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '77.87'
     grade: Tier11
@@ -39566,7 +39566,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: a
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '74.62'
     grade: Tier12
@@ -39596,7 +39596,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Wanna Do
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '50.23'
     grade: Tier17
@@ -39606,7 +39606,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution Ultramixes
     song: THE STRONG JAEGER UFO! Remix
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '33.14'
     grade: Tier17
@@ -39933,7 +39933,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Why Me
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.03'
     grade: Tier04
@@ -40163,7 +40163,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Funk Factory
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.05'
     grade: Tier04
@@ -40273,7 +40273,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Baby Don't You Want Me
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.62'
     grade: Tier05
@@ -40543,7 +40543,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: V(for EXTREME)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.86'
     grade: Tier06
@@ -40663,7 +40663,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Zodiac
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.10'
     grade: Tier06
@@ -40693,7 +40693,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: DROP OUT (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.63'
     grade: Tier06
@@ -40843,7 +40843,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Disconnected Disco
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.07'
     grade: Tier07
@@ -41033,7 +41033,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Wake Up
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '88.97'
     grade: Tier08
@@ -41153,7 +41153,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Esperanza
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '78.55'
     grade: Tier11
@@ -41200,7 +41200,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Da Roots
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '90.16'
     grade: Tier07
@@ -41210,7 +41210,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Little Kitty Mine
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '89.55'
     grade: Tier07
@@ -41220,7 +41220,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Touch Me
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '89.45'
     grade: Tier07
@@ -41230,7 +41230,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Bumble Bee
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '89.35'
     grade: Tier07
@@ -41240,7 +41240,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Bubble Dancer
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '88.64'
     grade: Tier08
@@ -41250,7 +41250,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Life of a Butterfly
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '88.42'
     grade: Tier08
@@ -41260,7 +41260,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Zodiac
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '87.27'
     grade: Tier08
@@ -41270,7 +41270,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Torn
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '86.90'
     grade: Tier08
@@ -41280,7 +41280,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Fly With Me
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '86.77'
     grade: Tier08
@@ -41290,7 +41290,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Renaissance
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '86.76'
     grade: Tier08
@@ -41300,7 +41300,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: High
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '86.55'
     grade: Tier08
@@ -41310,7 +41310,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Birdie
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '86.25'
     grade: Tier08
@@ -41320,7 +41320,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: D-Code
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '85.76'
     grade: Tier09
@@ -41330,7 +41330,7 @@
   - section: Other
     folder: Unofficial
     song: Throat Goat
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '85.21'
     grade: Tier09
@@ -41340,7 +41340,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Hillbilly Hardcore
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '85.16'
     grade: Tier09
@@ -41350,7 +41350,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Flying High
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '84.59'
     grade: Tier09
@@ -41360,7 +41360,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Ride the Bass
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '84.41'
     grade: Tier09
@@ -41370,7 +41370,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Fleadh Uncut
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '84.36'
     grade: Tier09
@@ -41380,7 +41380,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: My Life Is So Crazy
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '84.22'
     grade: Tier09
@@ -41390,7 +41390,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Lemmings on the Run
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '83.28'
     grade: Tier09
@@ -41400,7 +41400,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Get Happy
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '82.81'
     grade: Tier10
@@ -41410,7 +41410,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Pick Me Up & Tango
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '82.80'
     grade: Tier10
@@ -41420,7 +41420,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Ize Pie
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '82.53'
     grade: Tier10
@@ -41430,7 +41430,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: BUTTERFLY
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '82.04'
     grade: Tier10
@@ -41440,7 +41440,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Sweet World
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '81.63'
     grade: Tier10
@@ -41450,7 +41450,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Baby Baby
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '81.28'
     grade: Tier10
@@ -41460,7 +41460,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Dawn
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '81.15'
     grade: Tier10
@@ -41470,7 +41470,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: Be in my paradise
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '81.08'
     grade: Tier10
@@ -41480,7 +41480,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Walking on Fire
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '81.01'
     grade: Tier10
@@ -41490,7 +41490,7 @@
   - section: In The Groove
     folder: In The Groove
     song: VerTex
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '78.66'
     grade: Tier11
@@ -41500,7 +41500,7 @@
   - section: Other
     folder: Unofficial
     song: Not For Sale
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '77.81'
     grade: Tier11
@@ -41510,7 +41510,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Habanera 1
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '77.28'
     grade: Tier11
@@ -41520,7 +41520,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Boogie Down
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '77.07'
     grade: Tier11
@@ -41530,7 +41530,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Crazy
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '76.71'
     grade: Tier11
@@ -41540,7 +41540,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Happiness Comes
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '75.93'
     grade: Tier12
@@ -41550,7 +41550,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Disconnected Disco
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '74.70'
     grade: Tier12
@@ -41560,7 +41560,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Baby Don't You Want Me
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '73.57'
     grade: Tier12
@@ -41570,7 +41570,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Pandemonium
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '72.50'
     grade: Tier12
@@ -41580,7 +41580,7 @@
   - section: In The Groove
     folder: In The Groove
     song: While Tha Rekkid Spinz
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '70.73'
     grade: Tier13
@@ -41590,7 +41590,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Don't Promise Me
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '68.61'
     grade: Tier13
@@ -41610,7 +41610,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Energizer
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '63.42'
     grade: Tier15
@@ -41620,7 +41620,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Hardcore of the North
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '59.72'
     grade: Tier16
@@ -41630,7 +41630,7 @@
   - section: In The Groove
     folder: In The Groove Rebirth
     song: Banana Bay
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '45.41'
     grade: Tier17
@@ -41787,7 +41787,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: Stomp to my beat
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.30'
     grade: Tier04
@@ -41817,7 +41817,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: SUPER STAR (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.20'
     grade: Tier04
@@ -41857,7 +41857,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: MATSURI JAPAN (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.89'
     grade: Tier04
@@ -42197,7 +42197,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Ride the Bass
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.94'
     grade: Tier05
@@ -42247,7 +42247,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Wham Bam Boogie
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.68'
     grade: Tier05
@@ -42267,7 +42267,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Moonstone
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.61'
     grade: Tier05
@@ -42317,7 +42317,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Incognito
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.50'
     grade: Tier05
@@ -42407,7 +42407,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: sync(EXTREME version)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.15'
     grade: Tier06
@@ -42447,7 +42447,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Music Pleeze
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.75'
     grade: Tier06
@@ -42537,7 +42537,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: July -Euromix-
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.19'
     grade: Tier06
@@ -42557,7 +42557,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Charlene -Rock Mix-
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.06'
     grade: Tier06
@@ -42637,7 +42637,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: DYNAMITE RAVE
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.38'
     grade: Tier07
@@ -42727,7 +42727,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Disconnected Disco
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '90.59'
     grade: Tier07
@@ -42757,7 +42757,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: The Message
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '90.45'
     grade: Tier07
@@ -42797,7 +42797,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 9th Mix
     song: Xepher
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '89.87'
     grade: Tier07
@@ -42807,7 +42807,7 @@
   - section: In The Groove
     folder: In The Groove
     song: While Tha Rekkid Spinz
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '89.87'
     grade: Tier07
@@ -42847,7 +42847,7 @@
   - section: Other
     folder: Maurice
     song: I Am The Best
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '89.53'
     grade: Tier07
@@ -42867,7 +42867,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Less Than Three
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '89.44'
     grade: Tier07
@@ -42917,7 +42917,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: D-Code
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '88.89'
     grade: Tier08
@@ -42977,7 +42977,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Sweet Things
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '88.43'
     grade: Tier08
@@ -43037,7 +43037,7 @@
   - section: In The Groove
     folder: In The Groove Rebirth
     song: Journey
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '87.95'
     grade: Tier08
@@ -43077,7 +43077,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Queen of Light
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '87.79'
     grade: Tier08
@@ -43147,7 +43147,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: LOVE LOVE SHINE
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '86.91'
     grade: Tier08
@@ -43157,7 +43157,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Dawn (Perpetual Mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '86.84'
     grade: Tier08
@@ -43207,7 +43207,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Disconnected Zeo
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '86.55'
     grade: Tier08
@@ -43237,7 +43237,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: B4U (B4 ZA BEAT MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '85.65'
     grade: Tier09
@@ -43267,7 +43267,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution Ultramixes
     song: Skulk
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '85.30'
     grade: Tier09
@@ -43297,7 +43297,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Chopstix
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '85.07'
     grade: Tier09
@@ -43317,7 +43317,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Dynamite
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '84.85'
     grade: Tier09
@@ -43377,7 +43377,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Dragostea Din Tei
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '84.11'
     grade: Tier09
@@ -43427,7 +43427,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Autoload
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '83.66'
     grade: Tier09
@@ -43447,7 +43447,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Utopia
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '83.39'
     grade: Tier09
@@ -43527,7 +43527,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Sunshine
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '82.46'
     grade: Tier10
@@ -43567,7 +43567,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Hillbilly Hardcore
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '81.40'
     grade: Tier10
@@ -43597,7 +43597,7 @@
   - section: In The Groove
     folder: In The Groove
     song: My Favourite Game
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '81.21'
     grade: Tier10
@@ -43617,7 +43617,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Land of the Rising Sun (Diskowarp Mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '81.13'
     grade: Tier10
@@ -43647,7 +43647,7 @@
   - section: In The Groove
     folder: In The Groove Rebirth
     song: Dr. Doolittle
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '79.92'
     grade: Tier11
@@ -43667,7 +43667,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Disconnected -mobius-
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '79.78'
     grade: Tier11
@@ -43687,7 +43687,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Fly Away
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '78.83'
     grade: Tier11
@@ -43727,7 +43727,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Renaissance
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '78.31'
     grade: Tier11
@@ -43767,7 +43767,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Tribal Style
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '76.43'
     grade: Tier11
@@ -43787,7 +43787,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: DJ Superstar
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '76.00'
     grade: Tier11
@@ -43797,7 +43797,7 @@
   - section: In The Groove
     folder: In The Groove Rebirth
     song: Vi Sitter I Ventrilo Och Spelar DotA
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '75.63'
     grade: Tier12
@@ -43837,7 +43837,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: TRIP MACHINE PhoeniX
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '74.71'
     grade: Tier12
@@ -43857,7 +43857,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Summer in Belize
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '74.20'
     grade: Tier12
@@ -43887,7 +43887,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Charlene
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '73.77'
     grade: Tier12
@@ -43907,7 +43907,7 @@
   - section: In The Groove
     folder: In The Groove Rebirth
     song: Shooting Star
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '73.35'
     grade: Tier12
@@ -43917,7 +43917,7 @@
   - section: In The Groove
     folder: In The Groove
     song: No1 Nation
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '73.30'
     grade: Tier12
@@ -43957,7 +43957,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Xuxa
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '72.30'
     grade: Tier12
@@ -43967,7 +43967,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Solina
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '71.62'
     grade: Tier13
@@ -44007,7 +44007,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Go 60 Go
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '70.29'
     grade: Tier13
@@ -44067,7 +44067,7 @@
   - section: In The Groove
     folder: In The Groove
     song: July
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '68.62'
     grade: Tier13
@@ -44107,7 +44107,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Destiny
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '67.20'
     grade: Tier14
@@ -44127,7 +44127,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Wake Up
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '66.74'
     grade: Tier14
@@ -44137,7 +44137,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Fantasia
-    difficulty: Challenge
+    difficulty: Expert
     type: double
     percentage: '65.36'
     grade: Tier14
@@ -44167,7 +44167,7 @@
   - section: In The Groove
     folder: In The Groove Rebirth
     song: Banana Bay
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '64.00'
     grade: Tier14
@@ -44187,7 +44187,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Fleadh Uncut
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '62.52'
     grade: Tier15
@@ -44197,7 +44197,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: V(for EXTREME)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '62.19'
     grade: Tier15
@@ -44544,7 +44544,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: WILD RUSH (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.47'
     grade: Tier03
@@ -44834,7 +44834,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: SEXY PLANET (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.48'
     grade: Tier04
@@ -44894,7 +44894,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Ride the Bass
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.37'
     grade: Tier04
@@ -45144,7 +45144,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: BRILLIANT 2U (K.O.G G3 MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.80'
     grade: Tier04
@@ -45154,7 +45154,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Birdie
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.66'
     grade: Tier04
@@ -45324,7 +45324,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Da Roots
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.98'
     grade: Tier05
@@ -45544,7 +45544,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: AM-3P (AM EAST mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.68'
     grade: Tier05
@@ -45824,7 +45824,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: BUTTERFLY
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.60'
     grade: Tier06
@@ -45864,7 +45864,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: LOVE LOVE SHINE
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.60'
     grade: Tier07
@@ -45874,7 +45874,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Dance Dance Revolution
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.60'
     grade: Tier07
@@ -45984,7 +45984,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Funk Factory
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '88.99'
     grade: Tier08
@@ -46034,7 +46034,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Baby Don't You Want Me
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '87.34'
     grade: Tier08
@@ -46134,7 +46134,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Temple of Boom
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '83.43'
     grade: Tier09
@@ -46164,7 +46164,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: V(for EXTREME)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '82.81'
     grade: Tier10
@@ -46204,7 +46204,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Wake Up
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '76.44'
     grade: Tier11
@@ -46222,7 +46222,7 @@
     award: null
     date: '2011-05-20 22:09:32'
     position: 5
-- player_name: BDDD
+- player_name: Bendarake
   initials:
   - BDDD
   total_scores: 57
@@ -46978,7 +46978,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Happy Wedding
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '75.58'
     grade: Tier12
@@ -47168,7 +47168,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: Take Me Away (into the night)(radio vocal)
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '68.38'
     grade: Tier13
@@ -47725,7 +47725,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Kind Lady
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '51.64'
     grade: Tier17
@@ -47762,7 +47762,7 @@
   - section: In The Groove
     folder: In The Groove
     song: ROM-eo & Juli8
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '97.60'
     grade: Tier04
@@ -47832,7 +47832,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
     song: DAM DARIRAM
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.62'
     grade: Tier04
@@ -47852,7 +47852,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Colors(for EXTREME)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.58'
     grade: Tier05
@@ -47942,7 +47942,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: The Message
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.13'
     grade: Tier05
@@ -47952,7 +47952,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: kakumei
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.01'
     grade: Tier05
@@ -47972,7 +47972,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Spaceman
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.95'
     grade: Tier06
@@ -48012,7 +48012,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: a
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.41'
     grade: Tier06
@@ -48032,7 +48032,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Bumble Bee
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '93.32'
     grade: Tier06
@@ -48092,7 +48092,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Across the nightmare
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.29'
     grade: Tier07
@@ -48112,7 +48112,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: We Know What To Do
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.08'
     grade: Tier07
@@ -48142,7 +48142,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: V(for EXTREME)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '89.96'
     grade: Tier07
@@ -48202,7 +48202,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Moonstone
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '86.76'
     grade: Tier08
@@ -48212,7 +48212,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Tribal Style
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '86.27'
     grade: Tier08
@@ -48272,7 +48272,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Remember December
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '76.24'
     grade: Tier11
@@ -48486,7 +48486,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Little Kitty Mine
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '80.59'
     grade: Tier10
@@ -48723,7 +48723,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: Look To The Sky (Trance Mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '85.98'
     grade: Tier09
@@ -49083,7 +49083,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: STILL IN MY HEART (MOMO MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '70.47'
     grade: Tier13
@@ -49160,7 +49160,7 @@
   - section: In The Groove
     folder: In The Groove
     song: The Game
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '82.33'
     grade: Tier10
@@ -49170,7 +49170,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Bubble Dancer
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '74.32'
     grade: Tier12
@@ -49180,7 +49180,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Spin Chicken
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '68.39'
     grade: Tier13
@@ -49190,7 +49190,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Spacy Crazy Girl
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '68.07'
     grade: Tier13
@@ -49220,7 +49220,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Exotica
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '49.66'
     grade: Tier17
@@ -49571,7 +49571,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: TSUGARU (APPLE MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '90.33'
     grade: Tier07
@@ -49601,7 +49601,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Baby Baby
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '88.86'
     grade: Tier08
@@ -49731,7 +49731,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Solina
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '83.03'
     grade: Tier09
@@ -49751,7 +49751,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Spacy Crazy Girl
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '82.15'
     grade: Tier10
@@ -49771,7 +49771,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Disconnected Disco
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '81.36'
     grade: Tier10
@@ -49891,7 +49891,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: MATSURI JAPAN (FROM NONSTOP MEGAMIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '70.60'
     grade: Tier13
@@ -49938,7 +49938,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Bloodrush
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '69.66'
     grade: Tier13
@@ -49948,7 +49948,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Agent Blatant
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '63.57'
     grade: Tier15
@@ -49958,7 +49958,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Destiny
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '62.19'
     grade: Tier15
@@ -49968,7 +49968,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: CUTIE CHASER (MORNING MIX)
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '58.63'
     grade: Tier16
@@ -49978,7 +49978,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Energizer
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '57.71'
     grade: Tier16
@@ -49995,7 +49995,7 @@
   - section: In The Groove
     folder: In The Groove
     song: ROM-eo & Juli8
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '99.44'
     grade: Tier02
@@ -50035,7 +50035,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Birdie
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '98.01'
     grade: Tier03
@@ -50085,7 +50085,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: The Message
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '92.69'
     grade: Tier06
@@ -50095,7 +50095,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Land of the Rising Sun (Diskowarp Mix)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '90.28'
     grade: Tier07
@@ -50122,7 +50122,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 6th Mix
     song: LET'S GROOVE
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '58.15'
     grade: Tier16
@@ -50132,7 +50132,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 6th Mix
     song: Let the beat hit em! (CLASSIC R&B STYLE)
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '32.30'
     grade: Tier17
@@ -50142,7 +50142,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 6th Mix
     song: Do It Right
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '20.65'
     grade: Tier17
@@ -50152,7 +50152,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 6th Mix
     song: Share My Love
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '15.77'
     grade: Tier17
@@ -50169,7 +50169,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Hardcore Symphony
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '84.05'
     grade: Tier09
@@ -50179,7 +50179,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Monolith
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '74.25'
     grade: Tier12
@@ -50199,7 +50199,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: A Little Bit Of Ecstasy
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '50.55'
     grade: Tier17
@@ -50363,7 +50363,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution Ultramixes
     song: Giudecca
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '85.23'
     grade: Tier09
@@ -50393,7 +50393,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: Across the nightmare
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '81.94'
     grade: Tier10
@@ -50564,7 +50564,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Don't Promise Me
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '44.61'
     grade: Tier17
@@ -50678,7 +50678,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: Blind Justice ~Torn souls Hurt Faiths~
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '78.20'
     grade: Tier11
@@ -51003,7 +51003,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Sweet World
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '72.13'
     grade: Tier12
@@ -51013,7 +51013,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Funk Factory
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '72.12'
     grade: Tier12
@@ -51023,7 +51023,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: BUTTERFLY
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '71.59'
     grade: Tier13
@@ -51033,7 +51033,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Pick Me Up & Tango
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '69.60'
     grade: Tier13
@@ -51043,7 +51043,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: D-Code
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '62.03'
     grade: Tier15
@@ -51053,7 +51053,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Amore
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '57.45'
     grade: Tier16
@@ -51070,7 +51070,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution Ultramixes
     song: Alphabet Aerobics
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '74.06'
     grade: Tier12
@@ -51154,7 +51154,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: THE WHISTLE SONG (Blow My Whistle Bitch)
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '81.06'
     grade: Tier10
@@ -51164,7 +51164,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: Heaven
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '74.11'
     grade: Tier12
@@ -51181,7 +51181,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 5th Mix
     song: AFRONOVA PRIMEVAL
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '62.91'
     grade: Tier15
@@ -51208,7 +51208,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 2nd Mix
     song: BOOM BOOM DOLLAR
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '82.60'
     grade: Tier10
@@ -51218,7 +51218,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Bumble Bee
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '72.86'
     grade: Tier12
@@ -51228,7 +51228,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
     song: BUTTERFLY
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '70.00'
     grade: Tier13
@@ -51238,7 +51238,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Destiny
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '60.00'
     grade: Tier15
@@ -51265,7 +51265,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: THE WHISTLE SONG (Blow My Whistle Bitch)
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '73.62'
     grade: Tier12
@@ -51275,7 +51275,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Hardcore Symphony
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '72.97'
     grade: Tier12
@@ -51285,7 +51285,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: DROP THE BOMB (System S.F. Mix)
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '72.53'
     grade: Tier12
@@ -51342,7 +51342,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: Blind Justice ~Torn souls Hurt Faiths~
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '53.60'
     grade: Tier17
@@ -51647,7 +51647,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Torn
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '78.18'
     grade: Tier11
@@ -51657,7 +51657,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Flying High
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '74.09'
     grade: Tier12
@@ -51667,7 +51667,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Let My Love Go Blind
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '73.88'
     grade: Tier12
@@ -51677,7 +51677,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Walking on Fire
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '71.52'
     grade: Tier13
@@ -51687,7 +51687,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Don't Promise Me
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '67.38'
     grade: Tier14
@@ -51697,7 +51697,7 @@
   - section: In The Groove
     folder: In The Groove
     song: The Beginning
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '65.48'
     grade: Tier14
@@ -51724,7 +51724,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Hardcore Symphony
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '90.27'
     grade: Tier07
@@ -51929,7 +51929,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: more deep (ver.2.1)
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '56.05'
     grade: Tier16
@@ -51946,7 +51946,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Life of a Butterfly
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '70.53'
     grade: Tier13
@@ -52013,7 +52013,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Bagpipe
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '72.63'
     grade: Tier12
@@ -52124,7 +52124,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Disconnected Disco
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '96.47'
     grade: Tier04
@@ -52134,7 +52134,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Spacy Crazy Girl
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.97'
     grade: Tier05
@@ -52144,7 +52144,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: Always in My Heart
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '95.62'
     grade: Tier05
@@ -52174,7 +52174,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: July -Euromix-
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '91.00'
     grade: Tier07
@@ -52204,7 +52204,7 @@
   - section: In The Groove
     folder: In The Groove
     song: ROM-eo & Juli8
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '77.76'
     grade: Tier11
@@ -52214,7 +52214,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Infection
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '74.78'
     grade: Tier12
@@ -52258,7 +52258,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: D-Code
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '47.79'
     grade: Tier17
@@ -52720,7 +52720,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Ride the Bass
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '69.05'
     grade: Tier13
@@ -52790,7 +52790,7 @@
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 7th Mix
     song: STILL IN MY HEART (MOMO MIX)
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '66.24'
     grade: Tier14
@@ -52860,7 +52860,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Birdie
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '59.25'
     grade: Tier16
@@ -53079,7 +53079,7 @@
   - section: In The Groove
     folder: In The Groove 3
     song: DJ Superstar
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '77.32'
     grade: Tier11
@@ -53193,7 +53193,7 @@
   - section: Other
     folder: Unofficial
     song: Garden State
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '80.37'
     grade: Tier10
@@ -53210,7 +53210,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Lemmings on the Run
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '49.55'
     grade: Tier17
@@ -53220,7 +53220,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Da Roots
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '6.44'
     grade: Tier17
@@ -53432,7 +53432,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Bumble Bee
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '67.86'
     grade: Tier14
@@ -53442,7 +53442,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Disconnected Disco
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '66.47'
     grade: Tier14
@@ -53516,7 +53516,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Bloodrush
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '64.48'
     grade: Tier14
@@ -53526,7 +53526,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Bumble Bee
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '40.71'
     grade: Tier17
@@ -53570,7 +53570,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Dawn
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '73.91'
     grade: Tier12
@@ -53587,7 +53587,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Monolith
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '69.50'
     grade: Tier13
@@ -53597,7 +53597,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Hardcore Symphony
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '64.59'
     grade: Tier14
@@ -53658,7 +53658,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: High
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '73.77'
     grade: Tier12
@@ -53790,7 +53790,7 @@
   - section: In The Groove
     folder: In The Groove
     song: ROM-eo & Juli8
-    difficulty: Challenge
+    difficulty: Expert
     type: single
     percentage: '94.64'
     grade: Tier05
@@ -53827,7 +53827,7 @@
   - section: In The Groove
     folder: In The Groove
     song: Boogie Down
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '66.74'
     grade: Tier14
@@ -53945,7 +53945,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Bumble Bee
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '61.07'
     grade: Tier15
@@ -53962,7 +53962,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Bumble Bee
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '88.93'
     grade: Tier08
@@ -53989,7 +53989,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Bumble Bee
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '78.93'
     grade: Tier11
@@ -54050,7 +54050,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Habanera 1
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '67.12'
     grade: Tier14
@@ -54067,7 +54067,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Get Happy
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '61.56'
     grade: Tier15
@@ -54077,7 +54077,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Hillbilly Hardcore
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '58.06'
     grade: Tier16
@@ -54145,7 +54145,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Disconnected Disco
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '65.00'
     grade: Tier14
@@ -54239,7 +54239,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Little Kitty Mine
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '65.97'
     grade: Tier14
@@ -54249,7 +54249,7 @@
   - section: In The Groove
     folder: In The Groove 2
     song: Amore
-    difficulty: Beginner
+    difficulty: Novice
     type: single
     percentage: '42.98'
     grade: Tier17

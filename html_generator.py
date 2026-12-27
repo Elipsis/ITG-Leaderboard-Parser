@@ -25,6 +25,7 @@ OUTPUT_CSS = OUTPUT_HTML.parent / "leaderboard.css"
 
 DIFFICULTY_ORDER = ("Novice", "Easy", "Medium", "Hard", "Expert", "Edit")
 DIFFICULTY_RANK = {difficulty: rank for rank, difficulty in enumerate(DIFFICULTY_ORDER)}
+GRADE_ORDER = tuple(f"Tier{tier:02d}" for tier in range(17, 0, -1))
 PLAYER_PROFILE_SCORE_LIMIT = 20
 
 def load_yaml_data():
@@ -123,6 +124,53 @@ def build_meter_distribution(
         ]
         distributions.append({
             "meter": meter,
+            "count": sum(segment["count"] for segment in segments),
+            "segments": segments,
+        })
+    return distributions
+
+def build_grade_distribution(
+    scores,
+    identity_keys,
+    chart_type,
+    machine_records_only=False,
+):
+    grade_counts = Counter()
+    seen_charts = set()
+
+    for score in scores:
+        if score.get("type") != chart_type:
+            continue
+        if machine_records_only and score.get("position") != 1:
+            continue
+
+        grade = score.get("grade")
+        if grade not in GRADE_ORDER:
+            continue
+
+        identity = tuple(score.get(key) for key in identity_keys)
+        difficulty = score.get("difficulty")
+        if difficulty not in DIFFICULTY_ORDER:
+            continue
+        chart_key = (*identity, chart_type, difficulty)
+        if chart_key in seen_charts:
+            continue
+        seen_charts.add(chart_key)
+        grade_counts[(grade, difficulty)] += 1
+
+    if not grade_counts:
+        return []
+
+    highest_grade = max(GRADE_ORDER.index(grade) for grade, _ in grade_counts)
+    distributions = []
+    for grade in GRADE_ORDER[:highest_grade + 1]:
+        segments = [
+            {"difficulty": difficulty, "count": grade_counts[(grade, difficulty)]}
+            for difficulty in DIFFICULTY_ORDER
+            if grade_counts[(grade, difficulty)]
+        ]
+        distributions.append({
+            "grade": grade,
             "count": sum(segment["count"] for segment in segments),
             "segments": segments,
         })
@@ -345,15 +393,38 @@ def build_record_statistics(players, folder_whitelist, course_pack_whitelist):
         )
     }
 
-def build_latest_pbs(players, limit=100):
+def build_latest_pbs(
+    players,
+    song_difficulty_meters,
+    course_difficulty_meters,
+    limit=100,
+):
     entries = []
     for player in players:
         entries.extend(
-            {**score, "player": player["player_name"], "record_type": "Song"}
+            {
+                **score,
+                "player": player["player_name"],
+                "record_type": "Song",
+                "meter": get_score_meter(
+                    score,
+                    song_difficulty_meters,
+                    ("section", "folder", "song"),
+                ),
+            }
             for score in player.get("song_scores", [])
         )
         entries.extend(
-            {**score, "player": player["player_name"], "record_type": "Course"}
+            {
+                **score,
+                "player": player["player_name"],
+                "record_type": "Course",
+                "meter": get_score_meter(
+                    score,
+                    course_difficulty_meters,
+                    ("classification", "pack", "course"),
+                ),
+            }
             for score in player.get("course_scores", [])
         )
     entries.sort(key=date_sort_key, reverse=True)
@@ -472,6 +543,39 @@ def build_player_profiles(
             "machine_records": build_meter_statistics(True),
         }
 
+        def build_grade_statistics(machine_records_only):
+            return {
+                "song-single": build_grade_distribution(
+                    song_scores,
+                    ("section", "folder", "song"),
+                    "single",
+                    machine_records_only,
+                ),
+                "song-double": build_grade_distribution(
+                    song_scores,
+                    ("section", "folder", "song"),
+                    "double",
+                    machine_records_only,
+                ),
+                "course-single": build_grade_distribution(
+                    course_scores,
+                    ("classification", "pack", "course"),
+                    "single",
+                    machine_records_only,
+                ),
+                "course-double": build_grade_distribution(
+                    course_scores,
+                    ("classification", "pack", "course"),
+                    "double",
+                    machine_records_only,
+                ),
+            }
+
+        grade_statistics = {
+            "all_passes": build_grade_statistics(False),
+            "machine_records": build_grade_statistics(True),
+        }
+
         def build_difficulty_counts(scores):
             counts = Counter(score.get("difficulty") for score in scores)
             ordered = [difficulty for difficulty in DIFFICULTY_ORDER if counts[difficulty]]
@@ -498,6 +602,7 @@ def build_player_profiles(
             "song_scores": song_scores,
             "course_scores": course_scores,
             "meter_statistics": meter_statistics,
+            "grade_statistics": grade_statistics,
         })
 
     return profiles, player_profile_ids
@@ -518,7 +623,11 @@ def generate_html_with_jinja():
     )
     UNRATED_CHARTS_PATH.write_text(unrated_chart_report, encoding="utf-8")
     record_statistics = build_record_statistics(players, folder_whitelist, course_pack_whitelist)
-    latest_pbs = build_latest_pbs(players)
+    latest_pbs = build_latest_pbs(
+        players,
+        song_difficulty_meters,
+        course_difficulty_meters,
+    )
     player_standings = build_player_standings(players)
     player_profiles, player_profile_ids = build_player_profiles(
         players,

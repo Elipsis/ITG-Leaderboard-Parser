@@ -363,12 +363,12 @@
                             <td>{{ entry.section }}</td>
                             <td>{{ entry.folder }}</td>
                             <td><span data-latest-play-link data-record-type="song" data-section="{{ entry.section }}" data-folder="{{ entry.folder }}" data-song="{{ entry.song }}" data-difficulty="{{ entry.difficulty }}" data-type="{{ entry.type }}">{{ entry.song }}</span></td>
-                            <td><span data-latest-play-link data-record-type="song" data-section="{{ entry.section }}" data-folder="{{ entry.folder }}" data-song="{{ entry.song }}" data-difficulty="{{ entry.difficulty }}" data-type="{{ entry.type }}">{{ entry.difficulty }}</span></td>
+                            <td><span data-latest-play-link data-record-type="song" data-section="{{ entry.section }}" data-folder="{{ entry.folder }}" data-song="{{ entry.song }}" data-difficulty="{{ entry.difficulty }}" data-type="{{ entry.type }}">{{ entry.difficulty }}{% if entry.meter is number %} ({{ entry.meter }}){% endif %}</span></td>
                             {% else %}
                             <td>{{ entry.classification }}</td>
                             <td>{{ entry.pack }}</td>
                             <td><span data-latest-play-link data-record-type="course" data-classification="{{ entry.classification }}" data-pack="{{ entry.pack }}" data-course="{{ entry.course }}" data-difficulty="{{ entry.difficulty }}" data-type="{{ entry.type }}">{{ entry.course }}</span></td>
-                            <td><span data-latest-play-link data-record-type="course" data-classification="{{ entry.classification }}" data-pack="{{ entry.pack }}" data-course="{{ entry.course }}" data-difficulty="{{ entry.difficulty }}" data-type="{{ entry.type }}">{{ entry.difficulty }}</span></td>
+                            <td><span data-latest-play-link data-record-type="course" data-classification="{{ entry.classification }}" data-pack="{{ entry.pack }}" data-course="{{ entry.course }}" data-difficulty="{{ entry.difficulty }}" data-type="{{ entry.type }}">{{ entry.difficulty }}{% if entry.meter is number %} ({{ entry.meter }}){% endif %}</span></td>
                             {% endif %}
                             <td><button type="button" class="player-link" data-player-id="{{ player_profile_ids[entry.player] }}">{{ entry.player }}</button></td>
                             <td class="latest-play-score">{{ entry.percentage }}%</td>
@@ -397,7 +397,8 @@
             <button type="button" class="active" data-profile-entity="completion" onclick="showProfileEntity('completion')">Song Completion</button>
             <button type="button" data-profile-entity="songs" onclick="showProfileEntity('songs')">Song Scores</button>
             <button type="button" data-profile-entity="courses" onclick="showProfileEntity('courses')">Course Scores</button>
-            <button type="button" data-profile-entity="statistics" onclick="showProfileEntity('statistics')">Player Statistics</button>
+            <button type="button" data-profile-entity="statistics" onclick="showProfileEntity('statistics')">Difficulty Statistics</button>
+            <button type="button" data-profile-entity="grade-statistics" onclick="showProfileEntity('grade-statistics')">Grade Statistics</button>
         </div>
         <div class="player-profile-breakdowns" id="playerProfileBreakdowns">
             <section>
@@ -461,12 +462,12 @@
             <div id="playerCompletionGrid" class="completion-grid"></div>
         </section>
         <section class="player-profile-section" id="playerStatisticsSection" hidden>
-            <div class="statistics-controls" role="group" aria-label="Player statistics record scope">
+            <div class="statistics-controls" role="group" aria-label="Difficulty statistics record scope">
                 <button type="button" class="active" aria-pressed="true" data-meter-scope="all_passes" onclick="showProfileMeterScope('all_passes')">All Passes</button>
                 <button type="button" aria-pressed="false" data-meter-scope="machine_records" onclick="showProfileMeterScope('machine_records')">Machine Records Only</button>
             </div>
             <h3 id="playerMeterChartTitle">Passed Charts by Numeric Difficulty</h3>
-            <div class="statistics-controls" role="group" aria-label="Player statistics chart type">
+            <div class="statistics-controls" role="group" aria-label="Difficulty statistics chart type">
                 <button type="button" class="active" aria-pressed="true" data-meter-graph="song-single" onclick="showProfileMeterGraph('song-single')">Song Singles</button>
                 <button type="button" aria-pressed="false" data-meter-graph="song-double" onclick="showProfileMeterGraph('song-double')">Song Doubles</button>
                 <button type="button" aria-pressed="false" data-meter-graph="course-single" onclick="showProfileMeterGraph('course-single')">Course Singles</button>
@@ -476,6 +477,24 @@
             <p id="playerMeterChartMessage" class="statistics-empty" aria-live="polite"></p>
             <div class="player-meter-chart-scroll">
                 <div id="playerMeterChart" class="player-meter-bars" aria-label="Passed charts by numeric difficulty"></div>
+            </div>
+        </section>
+        <section class="player-profile-section" id="playerGradeStatisticsSection" hidden>
+            <div class="statistics-controls" role="group" aria-label="Grade statistics record scope">
+                <button type="button" class="active" aria-pressed="true" data-grade-scope="all_passes" onclick="showProfileGradeScope('all_passes')">All Passes</button>
+                <button type="button" aria-pressed="false" data-grade-scope="machine_records" onclick="showProfileGradeScope('machine_records')">Machine Records Only</button>
+            </div>
+            <h3 id="playerGradeChartTitle">Passed Charts by Grade</h3>
+            <div class="statistics-controls" role="group" aria-label="Grade statistics chart type">
+                <button type="button" class="active" aria-pressed="true" data-grade-graph="song-single" onclick="showProfileGradeGraph('song-single')">Song Singles</button>
+                <button type="button" aria-pressed="false" data-grade-graph="song-double" onclick="showProfileGradeGraph('song-double')">Song Doubles</button>
+                <button type="button" aria-pressed="false" data-grade-graph="course-single" onclick="showProfileGradeGraph('course-single')">Course Singles</button>
+                <button type="button" aria-pressed="false" data-grade-graph="course-double" onclick="showProfileGradeGraph('course-double')">Course Doubles</button>
+            </div>
+            <div id="playerGradeChartLegend" class="player-meter-legend" aria-label="Difficulty color legend"></div>
+            <p id="playerGradeChartMessage" class="statistics-empty" aria-live="polite"></p>
+            <div class="player-meter-chart-scroll">
+                <div id="playerGradeChart" class="player-meter-bars player-grade-bars" aria-label="Passed charts by grade"></div>
             </div>
         </section>
     </div>
@@ -590,7 +609,7 @@
         document.getElementById('playerProfileName').textContent = profile.player_name;
         document.getElementById('playerProfileInitials').textContent = profile.initials.join(', ');
         document.getElementById('completionSearch').value = '';
-        currentProfileEntity = ['songs', 'courses', 'completion', 'statistics'].includes(entity) ? entity : 'completion';
+        currentProfileEntity = ['songs', 'courses', 'completion', 'statistics', 'grade-statistics'].includes(entity) ? entity : 'completion';
         currentProfileScoreView = 'latest';
         currentProfileScoreScope = 'all';
         currentProfileMeterGraph = 'song-single';
@@ -602,16 +621,18 @@
         switchView('player-profile');
         if (currentProfileEntity === 'completion') renderProfileCompletion();
         else if (currentProfileEntity === 'statistics') renderProfileStatistics();
+        else if (currentProfileEntity === 'grade-statistics') renderProfileGradeStatistics();
         else renderProfileScores();
         if (updateUrl) updateShareableHash(`#${encodeURIComponent(profile.player_name)}-${currentProfileEntity}`);
     }
 
     function showProfileEntity(entity) {
-        if (!['songs', 'courses', 'completion', 'statistics'].includes(entity)) return;
+        if (!['songs', 'courses', 'completion', 'statistics', 'grade-statistics'].includes(entity)) return;
         currentProfileEntity = entity;
         currentProfileFilters = {difficulty: null, group: null};
         if (entity === 'completion') renderProfileCompletion();
         else if (entity === 'statistics') renderProfileStatistics();
+        else if (entity === 'grade-statistics') renderProfileGradeStatistics();
         else renderProfileScores();
         if (currentPlayerProfileId !== null) {
             updateShareableHash(`#${encodeURIComponent(currentPlayerProfile.player_name)}-${entity}`);
@@ -634,6 +655,18 @@
         if (!['all_passes', 'machine_records'].includes(scope)) return;
         currentProfileMeterScope = scope;
         renderProfileStatistics();
+    }
+
+    function showProfileGradeGraph(graph) {
+        if (!['song-single', 'song-double', 'course-single', 'course-double'].includes(graph)) return;
+        currentProfileMeterGraph = graph;
+        renderProfileGradeStatistics();
+    }
+
+    function showProfileGradeScope(scope) {
+        if (!['all_passes', 'machine_records'].includes(scope)) return;
+        currentProfileMeterScope = scope;
+        renderProfileGradeStatistics();
     }
 
     function returnFromPlayerProfile() {
@@ -757,6 +790,7 @@
         document.getElementById('playerScoreSection').hidden = false;
         document.getElementById('playerCompletionSection').hidden = true;
         document.getElementById('playerStatisticsSection').hidden = true;
+        document.getElementById('playerGradeStatisticsSection').hidden = true;
         const isLatest = currentProfileScoreView === 'latest';
         const isMeter = currentProfileScoreView === 'meter';
         const isAll = currentProfileScoreScope === 'all';
@@ -830,42 +864,18 @@
         updateProfileScoreControls();
     }
 
-    function renderProfileStatistics() {
-        if (!currentPlayerProfile) return;
-        document.getElementById('playerProfileBreakdowns').hidden = true;
-        document.getElementById('playerScoreSection').hidden = true;
-        document.getElementById('playerCompletionSection').hidden = true;
-        document.getElementById('playerStatisticsSection').hidden = false;
-        updateProfileScoreControls();
-
-        document.querySelectorAll('[data-meter-graph]').forEach(button => {
-            const isActive = button.dataset.meterGraph === currentProfileMeterGraph;
-            button.classList.toggle('active', isActive);
-            button.setAttribute('aria-pressed', String(isActive));
-        });
-        document.querySelectorAll('[data-meter-scope]').forEach(button => {
-            const isActive = button.dataset.meterScope === currentProfileMeterScope;
-            button.classList.toggle('active', isActive);
-            button.setAttribute('aria-pressed', String(isActive));
-        });
-        document.getElementById('playerMeterChartTitle').textContent =
-            currentProfileMeterScope === 'machine_records'
-                ? 'Machine Records by Numeric Difficulty'
-                : 'Passed Charts by Numeric Difficulty';
-
-        const chart = document.getElementById('playerMeterChart');
-        const legend = document.getElementById('playerMeterChartLegend');
-        const message = document.getElementById('playerMeterChartMessage');
+    function renderProfileStatisticsChart(chartId, legendId, messageId, distributions, emptyMessage, barMessage) {
+        const chart = document.getElementById(chartId);
+        const legend = document.getElementById(legendId);
+        const message = document.getElementById(messageId);
         chart.replaceChildren();
         legend.replaceChildren();
 
-        const distributions = currentPlayerProfile.meter_statistics[currentProfileMeterScope]?.[currentProfileMeterGraph] ?? [];
         if (!distributions.length) {
-            const recordScope = currentProfileMeterScope === 'machine_records' ? 'machine records' : 'passed charts';
-            message.textContent = `No ${recordScope} with a numeric meter in this category.`;
+            message.textContent = emptyMessage;
             return;
         }
-        message.textContent = 'Each bar shows passed charts at that meter; colors identify the named difficulty.';
+        message.textContent = barMessage;
 
         const difficultyOrder = ['Novice', 'Easy', 'Medium', 'Hard', 'Expert', 'Edit'];
         const presentDifficulties = new Set(
@@ -885,6 +895,10 @@
 
         const maximumCount = Math.max(...distributions.map(distribution => distribution.count));
         distributions.forEach(distribution => {
+            const isGrade = distribution.grade !== undefined;
+            const labelText = isGrade
+                ? completionGradeNames[distribution.grade] ?? distribution.grade
+                : distribution.meter;
             const column = document.createElement('div');
             column.className = 'player-meter-column';
 
@@ -900,7 +914,7 @@
             stack.setAttribute('role', 'img');
             stack.setAttribute(
                 'aria-label',
-                `${distribution.count} passed charts at meter ${distribution.meter}`
+                `${distribution.count} passed charts ${isGrade ? 'with grade' : 'at meter'} ${labelText}`
             );
 
             distribution.segments.forEach(segment => {
@@ -915,10 +929,82 @@
             track.appendChild(stack);
             const label = document.createElement('span');
             label.className = 'player-meter-label';
-            label.textContent = distribution.meter;
+            label.textContent = labelText;
             column.append(total, track, label);
             chart.appendChild(column);
         });
+    }
+
+    function renderProfileStatistics() {
+        if (!currentPlayerProfile) return;
+        document.getElementById('playerProfileBreakdowns').hidden = true;
+        document.getElementById('playerScoreSection').hidden = true;
+        document.getElementById('playerCompletionSection').hidden = true;
+        document.getElementById('playerStatisticsSection').hidden = false;
+        document.getElementById('playerGradeStatisticsSection').hidden = true;
+        updateProfileScoreControls();
+
+        document.querySelectorAll('[data-meter-graph]').forEach(button => {
+            const isActive = button.dataset.meterGraph === currentProfileMeterGraph;
+            button.classList.toggle('active', isActive);
+            button.setAttribute('aria-pressed', String(isActive));
+        });
+        document.querySelectorAll('[data-meter-scope]').forEach(button => {
+            const isActive = button.dataset.meterScope === currentProfileMeterScope;
+            button.classList.toggle('active', isActive);
+            button.setAttribute('aria-pressed', String(isActive));
+        });
+        document.getElementById('playerMeterChartTitle').textContent =
+            currentProfileMeterScope === 'machine_records'
+                ? 'Machine Records by Numeric Difficulty'
+                : 'Passed Charts by Numeric Difficulty';
+
+        const distributions = currentPlayerProfile.meter_statistics[currentProfileMeterScope]?.[currentProfileMeterGraph] ?? [];
+        const recordScope = currentProfileMeterScope === 'machine_records' ? 'machine records' : 'passed charts';
+        renderProfileStatisticsChart(
+            'playerMeterChart',
+            'playerMeterChartLegend',
+            'playerMeterChartMessage',
+            distributions,
+            `No ${recordScope} with a numeric meter in this category.`,
+            'Each bar shows passed charts at that meter; colors identify the named difficulty.'
+        );
+    }
+
+    function renderProfileGradeStatistics() {
+        if (!currentPlayerProfile) return;
+        document.getElementById('playerProfileBreakdowns').hidden = true;
+        document.getElementById('playerScoreSection').hidden = true;
+        document.getElementById('playerCompletionSection').hidden = true;
+        document.getElementById('playerStatisticsSection').hidden = true;
+        document.getElementById('playerGradeStatisticsSection').hidden = false;
+        updateProfileScoreControls();
+
+        document.querySelectorAll('[data-grade-graph]').forEach(button => {
+            const isActive = button.dataset.gradeGraph === currentProfileMeterGraph;
+            button.classList.toggle('active', isActive);
+            button.setAttribute('aria-pressed', String(isActive));
+        });
+        document.querySelectorAll('[data-grade-scope]').forEach(button => {
+            const isActive = button.dataset.gradeScope === currentProfileMeterScope;
+            button.classList.toggle('active', isActive);
+            button.setAttribute('aria-pressed', String(isActive));
+        });
+        document.getElementById('playerGradeChartTitle').textContent =
+            currentProfileMeterScope === 'machine_records'
+                ? 'Machine Records by Grade'
+                : 'Passed Charts by Grade';
+
+        const distributions = currentPlayerProfile.grade_statistics[currentProfileMeterScope]?.[currentProfileMeterGraph] ?? [];
+        const recordScope = currentProfileMeterScope === 'machine_records' ? 'machine records' : 'passed charts';
+        renderProfileStatisticsChart(
+            'playerGradeChart',
+            'playerGradeChartLegend',
+            'playerGradeChartMessage',
+            distributions,
+            `No ${recordScope} with a recognized grade in this category.`,
+            'Each bar shows passed charts at that grade; colors identify the chart difficulty.'
+        );
     }
 
     const completionDifficultyNames = ['Novice', 'Easy', 'Medium', 'Hard', 'Expert', 'Edit'];
@@ -1093,6 +1179,7 @@
         document.getElementById('playerScoreSection').hidden = true;
         document.getElementById('playerCompletionSection').hidden = false;
         document.getElementById('playerStatisticsSection').hidden = true;
+        document.getElementById('playerGradeStatisticsSection').hidden = true;
         updateProfileScoreControls();
 
         const query = completionKey(document.getElementById('completionSearch').value);
@@ -1258,7 +1345,7 @@
 
     function restoreLocationFromHash() {
         const hash = window.location.hash.slice(1);
-        const playerMatch = /^(.*)-(songs|courses|completion|statistics)$/.exec(hash);
+        const playerMatch = /^(.*?)-(grade-statistics|songs|courses|completion|statistics)$/.exec(hash);
         if (playerMatch) {
             const playerId = playerProfileIdsByHashName.get(playerMatch[1]);
             if (playerId !== undefined) openPlayerProfile(playerId, false, playerMatch[2]);

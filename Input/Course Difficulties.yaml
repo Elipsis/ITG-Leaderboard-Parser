@@ -1,0 +1,274 @@
+- classification_name: "ITG"
+  packs:
+  - pack_name: "Marathon"
+    courses:
+    - course_name: "A Good Start"
+      difficulties_single:
+        Medium: 6
+        Hard: 9
+      difficulties_double: {}
+    - course_name: "Around 200"
+      difficulties_single:
+        Medium: 7
+        Hard: 10
+      difficulties_double: {}
+    - course_name: "Bounce"
+      difficulties_single:
+        Medium: 6
+        Hard: 8
+      difficulties_double: {}
+    - course_name: "Breaking Point"
+      difficulties_single:
+        Medium: 10
+        Hard: 13
+      difficulties_double: {}
+    - course_name: "Caddywhompus"
+      difficulties_single:
+        Medium: 8
+        Hard: 11
+      difficulties_double: {}
+    - course_name: "Do You Mine?"
+      difficulties_single:
+        Medium: 8
+        Hard: 11
+      difficulties_double: {}
+    - course_name: "Energy"
+      difficulties_single:
+        Medium: 8
+        Hard: 12
+      difficulties_double: {}
+    - course_name: "Far East"
+      difficulties_single:
+        Medium: 8
+        Hard: 10
+      difficulties_double: {}
+    - course_name: "Fractious"
+      difficulties_single:
+        Medium: 8
+        Hard: 10
+      difficulties_double: {}
+    - course_name: "Freedom"
+      difficulties_single:
+        Medium: 6
+        Hard: 8
+      difficulties_double: {}
+    - course_name: "Get Groov'n"
+      difficulties_single:
+        Medium: 2
+        Hard: 5
+      difficulties_double: {}
+    - course_name: "Hardcore Galore!"
+      difficulties_single:
+        Medium: 6
+        Hard: 9
+      difficulties_double: {}
+    - course_name: "Just Dance"
+      difficulties_single:
+        Medium: 7
+        Hard: 10
+      difficulties_double: {}
+    - course_name: "KeeL Over"
+      difficulties_single:
+        Medium: 8
+        Hard: 12
+      difficulties_double: {}
+    - course_name: "Most Popular"
+      difficulties_single: {}
+      difficulties_double: {}
+    - course_name: "Outer World"
+      difficulties_single:
+        Medium: 6
+        Hard: 8
+      difficulties_double: {}
+    - course_name: "Party"
+      difficulties_single:
+        Medium: 5
+        Hard: 7
+      difficulties_double: {}
+    - course_name: "Rock Out"
+      difficulties_single:
+        Medium: 7
+        Hard: 10
+      difficulties_double: {}
+    - course_name: "Sisters"
+      difficulties_single:
+        Medium: 6
+        Hard: 8
+      difficulties_double: {}
+    - course_name: "The Legend"
+      difficulties_single:
+        Medium: 7
+        Hard: 9
+      difficulties_double: {}
+    - course_name: "Trance"
+      difficulties_single:
+        Medium: 8
+        Hard: 11
+      difficulties_double: {}
+    - course_name: "Wings"
+      difficulties_single:
+        Medium: 7
+        Hard: 9
+      difficulties_double: {}
+  - pack_name: "Marathon2"
+    courses:
+    - course_name: "Animal"
+      difficulties_single:
+        Medium: 9
+        Hard: 11
+      difficulties_double: {}
+    - course_name: "Automation"
+      difficulties_single:
+        Medium: 9
+        Hard: 11
+      difficulties_double: {}
+    - course_name: "Awakening"
+      difficulties_single:
+        Medium: 9
+        Hard: 11
+      difficulties_double: {}
+    - course_name: "Bubblegum Pop"
+      difficulties_single:
+        Medium: 6
+        Hard: 8
+      difficulties_double: {}
+    - course_name: "Caliente"
+      difficulties_single:
+        Medium: 8
+        Hard: 10
+      difficulties_double: {}
+    - course_name: "Celebrate"
+      difficulties_single:
+        Medium: 9
+        Hard: 10
+      difficulties_double: {}
+    - course_name: "Chill Out"
+      difficulties_single:
+        Medium: 9
+        Hard: 10
+      difficulties_double: {}
+    - course_name: "Digital"
+      difficulties_single:
+        Medium: 10
+        Hard: 12
+      difficulties_double: {}
+    - course_name: "Driven"
+      difficulties_single:
+        Medium: 9
+        Hard: 11
+      difficulties_double: {}
+    - course_name: "Eat Your Feet"
+      difficulties_single:
+        Medium: 8
+        Hard: 9
+      difficulties_double: {}
+    - course_name: "Funkitude"
+      difficulties_single:
+        Medium: 7
+        Hard: 10
+      difficulties_double: {}
+    - course_name: "Fusion"
+      difficulties_single:
+        Medium: 6
+        Hard: 9
+      difficulties_double: {}
+    - course_name: "Getting Started"
+      difficulties_single:
+        Medium: 4
+        Hard: 7
+      difficulties_double: {}
+    - course_name: "Hot in the Sun"
+      difficulties_single:
+        Medium: 9
+        Hard: 11
+      difficulties_double: {}
+    - course_name: "Inside Out"
+      difficulties_single:
+        Medium: 10
+        Hard: 13
+      difficulties_double: {}
+    - course_name: "Nightmare"
+      difficulties_single:
+        Medium: 10
+        Hard: 13
+      difficulties_double: {}
+    - course_name: "Street Beat"
+      difficulties_single:
+        Medium: 7
+        Hard: 9
+      difficulties_double: {}
+    - course_name: "Transience"
+      difficulties_single:
+        Medium: 9
+        Hard: 11
+      difficulties_double: {}
+    - course_name: "Universal"
+      difficulties_single:
+        Medium: 9
+        Hard: 10
+      difficulties_double: {}
+    - course_name: "Wildside"
+      difficulties_single:
+        Medium: 9
+        Hard: 10
+      difficulties_double: {}
+- classification_name: "Unofficial"
+  packs:
+  - pack_name: "Unofficial"
+    courses:
+    - course_name: "Afronova Roots"
+      difficulties_single:
+        Medium: 8
+        Hard: 9
+      difficulties_double: {}
+    - course_name: "Alphabet Aerobics (The Course!)"
+      difficulties_single:
+        Easy: 7
+        Medium: 9
+        Hard: 10
+      difficulties_double: {}
+    - course_name: "DDR 1st Mix"
+      difficulties_single:
+        Medium: 8
+        Hard: 9
+      difficulties_double: {}
+    - course_name: "Expert Eleven Extinguisher"
+      difficulties_single:
+        Medium: 10
+        Hard: 12
+      difficulties_double: {}
+    - course_name: "Hardcore Set"
+      difficulties_single:
+        Medium: 9
+        Hard: 12
+      difficulties_double: {}
+    - course_name: "Maxed Out"
+      difficulties_single:
+        Medium: 9
+        Hard: 11
+      difficulties_double: {}
+    - course_name: "Paranoia Universe"
+      difficulties_single:
+        Medium: 10
+        Hard: 12
+      difficulties_double: {}
+    - course_name: "Power Nines-1"
+      difficulties_single:
+        Medium: 7
+        Hard: 10
+      difficulties_double: {}
+    - course_name: "Power Nines-2"
+      difficulties_single:
+        Medium: 7
+        Hard: 10
+      difficulties_double: {}
+    - course_name: "The Max 3300"
+      difficulties_single:
+        Medium: 10
+        Hard: 12
+      difficulties_double: {}
+    - course_name: "Trip Machine Everybody"
+      difficulties_single:
+        Medium: 9
+        Hard: 10
+      difficulties_double: {}

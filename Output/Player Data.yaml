@@ -585,6 +585,16 @@
     date: '2026-11-04 22:23:45'
     position: 1
   - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 3rd Mix
+    song: DROP THE BOMB
+    difficulty: Medium
+    type: single
+    percentage: '99.24'
+    grade: Tier02
+    award: SingleDigitW2
+    date: '2026-12-26 21:09:12'
+    position: 1
+  - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: DROP THE BOMB (System S.F. Mix)
     difficulty: Hard
@@ -753,6 +763,16 @@
     grade: Tier02
     award: FullComboW2
     date: '2011-06-08 21:21:06'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution Ultramixes
+    song: Rubberneckin' Paul Oakenfold Remix Radio Edit
+    difficulty: Hard
+    type: single
+    percentage: '99.13'
+    grade: Tier02
+    award: FullComboW2
+    date: '2026-12-26 21:20:52'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 3rd Mix
@@ -1444,6 +1464,16 @@
     award: FullComboW3
     date: '2011-06-08 17:42:06'
     position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution Ultramixes
+    song: MEANING OF LIFE
+    difficulty: Hard
+    type: single
+    percentage: '98.73'
+    grade: Tier03
+    award: FullComboW2
+    date: '2026-12-26 21:14:19'
+    position: 1
   - section: In The Groove
     folder: In The Groove 2
     song: Birdie
@@ -2004,6 +2034,16 @@
     award: FullComboW2
     date: '2011-04-25 20:59:11'
     position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Delirium
+    difficulty: Hard
+    type: single
+    percentage: '98.48'
+    grade: Tier03
+    award: FullComboW2
+    date: '2026-12-26 21:32:14'
+    position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: HYPER EUROBEAT
@@ -2154,6 +2194,16 @@
     award: FullComboW3
     date: '2011-05-01 15:49:16'
     position: 3
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution Ultramixes
+    song: Sana Mollete Ne Ente BLT STYLE
+    difficulty: Hard
+    type: single
+    percentage: '98.42'
+    grade: Tier03
+    award: FullComboW2
+    date: '2026-12-26 21:26:12'
+    position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
     song: AOI SHOUDOU (for EXTREME)
@@ -2403,16 +2453,6 @@
     grade: Tier03
     award: FullComboW2
     date: '2011-06-15 18:17:54'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution Ultramixes
-    song: MEANING OF LIFE
-    difficulty: Hard
-    type: single
-    percentage: '98.33'
-    grade: Tier03
-    award: OneW3
-    date: '2026-10-25 14:33:58'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution Ultramixes
@@ -2685,16 +2725,6 @@
     date: '2012-01-30 23:49:03'
     position: 1
   - section: Dance Dance Revolution
-    folder: Dance Dance Revolution Ultramixes
-    song: Rubberneckin' Paul Oakenfold Remix Radio Edit
-    difficulty: Hard
-    type: single
-    percentage: '98.20'
-    grade: Tier03
-    award: OneW3
-    date: '2026-11-24 19:44:24'
-    position: 1
-  - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
     song: Freeway Shuffle
     difficulty: Hard
@@ -2813,16 +2843,6 @@
     grade: Tier03
     award: FullComboW2
     date: '2026-02-24 20:14:25'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 3rd Mix
-    song: DROP THE BOMB
-    difficulty: Medium
-    type: single
-    percentage: '98.15'
-    grade: Tier03
-    award: OneW3
-    date: '2026-12-25 00:40:01'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 1st Mix
@@ -3203,16 +3223,6 @@
     grade: Tier04
     award: null
     date: '2026-11-04 18:08:17'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Delirium
-    difficulty: Hard
-    type: single
-    percentage: '97.96'
-    grade: Tier04
-    award: OneW3
-    date: '2026-11-04 18:13:55'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
@@ -4923,16 +4933,6 @@
     grade: Tier04
     award: FullComboW3
     date: '2012-02-06 21:13:07'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution Ultramixes
-    song: Sana Mollete Ne Ente BLT STYLE
-    difficulty: Hard
-    type: single
-    percentage: '96.91'
-    grade: Tier04
-    award: OneW3
-    date: '2026-12-05 14:46:14'
     position: 1
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 10th Mix
@@ -37878,8 +37878,8 @@
     position: 5
 - player_name: MLS
   initials:
-  - MONT
   - MLS
+  - MONT
   total_scores: 169
   top_scores: 46
   song_scores:
@@ -53001,8 +53001,8 @@
   course_scores: []
 - player_name: Sidhe
   initials:
-  - RAIN
   - SNOW
+  - RAIN
   total_scores: 10
   top_scores: 0
   song_scores:

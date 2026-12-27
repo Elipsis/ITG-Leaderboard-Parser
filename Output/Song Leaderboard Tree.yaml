@@ -3760,10 +3760,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '98.15'
-            grade: Tier03
-            award: OneW3
-            date: '2026-12-25 00:40:01'
+            percentage: '99.24'
+            grade: Tier02
+            award: SingleDigitW2
+            date: '2026-12-26 21:09:12'
           - player: LONE
             percentage: '79.50'
             grade: Tier11
@@ -25995,10 +25995,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '98.33'
+            percentage: '98.73'
             grade: Tier03
-            award: OneW3
-            date: '2026-10-25 14:33:58'
+            award: FullComboW2
+            date: '2026-12-26 21:14:19'
           - player: LONE
             percentage: '88.37'
             grade: Tier08
@@ -26670,10 +26670,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '98.20'
-            grade: Tier03
-            award: OneW3
-            date: '2026-11-24 19:44:24'
+            percentage: '99.13'
+            grade: Tier02
+            award: FullComboW2
+            date: '2026-12-26 21:20:52'
           - player: LONE
             percentage: '86.80'
             grade: Tier08
@@ -26702,10 +26702,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '96.91'
-            grade: Tier04
-            award: OneW3
-            date: '2026-12-05 14:46:14'
+            percentage: '98.42'
+            grade: Tier03
+            award: FullComboW2
+            date: '2026-12-26 21:26:12'
           - player: Ennui
             percentage: '90.93'
             grade: Tier07
@@ -28061,10 +28061,10 @@
           type: single
           entries:
           - player: Elipsis
-            percentage: '97.96'
-            grade: Tier04
-            award: OneW3
-            date: '2026-11-04 18:13:55'
+            percentage: '98.48'
+            grade: Tier03
+            award: FullComboW2
+            date: '2026-12-26 21:32:14'
           - player: CRIP
             percentage: '95.49'
             grade: Tier05

@@ -3871,7 +3871,6 @@
         Easy: 3
         Medium: 6
         Hard: 7
-        Expert: 7
       difficulties_double:
         Easy: 3
         Medium: 6
@@ -10706,13 +10705,6 @@
         Hard: 9
         Expert: 11
       difficulties_double: {}
-    - song_title: "neoMAX - Fake Version"
-      difficulties_single:
-        Easy: 4
-        Medium: 7
-        Hard: 9
-        Expert: 11
-      difficulties_double: {}
     - song_title: "Not For Sale"
       difficulties_single:
         Novice: 1
@@ -10767,6 +10759,13 @@
         Medium: 8
         Hard: 10
       difficulties_double: {}
+    - song_title: "Throat Goat"
+      difficulties_single:
+        Novice: 1
+        Easy: 4
+        Medium: 6
+        Hard: 8
+      difficulties_double: {}
     - song_title: "Uberrave"
       difficulties_single:
         Medium: 8
@@ -10775,4 +10774,816 @@
     - song_title: "Vook"
       difficulties_single:
         Hard: 12
+      difficulties_double: {}
+  - folder_name: "Maurice"
+    songs:
+    - song_title: "100_ minimoo-G"
+      difficulties_single:
+        Expert: 13
+      difficulties_double: {}
+    - song_title: "[Tier 1] Boten Anna (MIDI)"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "[Tier 1] Crazy Loop [Insane Steve & Mandodo]"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "[Tier 1] Eskimo"
+      difficulties_single:
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "[Tier 1] Heaven [Dan23]"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "[Tier 1] I Can Walk On Water [Mootz]"
+      difficulties_single:
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "[Tier 1] In And Out Of Love [zimlord]"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "[Tier 1] Johanna (Mandodo)"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "[Tier 1] Loituma [Insane Steve]"
+      difficulties_single:
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "[Tier 1] Lucky (V01DKeng07)"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "[Tier 1] Papinsky"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "[Tier 2] Bubble Pop! [Mudkyp]"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "[Tier 2] Cross Time"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "[Tier 2] Fer Sure"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "[Tier 2] Light Emitting Diode M (mute)"
+      difficulties_single:
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "[Tier 2] Live Forever (Ceder)"
+      difficulties_single:
+        Expert: 13
+      difficulties_double: {}
+    - song_title: "[Tier 2] Quasar [Eggman]"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "[Tier 2] REM III"
+      difficulties_single:
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "[Tier 2] The Final Hour [Mad Matt]"
+      difficulties_single:
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "[Tier 2] The Lunatic Princess (Hatena Zubon)"
+      difficulties_single:
+        Expert: 13
+      difficulties_double: {}
+    - song_title: "[Tier 2] Welcome to Rainbow"
+      difficulties_single:
+        Hard: 13
+      difficulties_double: {}
+    - song_title: "[Tier 2] Why Did You Go Away (Mandodo)"
+      difficulties_single:
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "[Tier 3] Air (Reach)"
+      difficulties_single:
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "[Tier 3] Boss On Parade (JH) [TheCosmicPope]"
+      difficulties_single:
+        Expert: 14
+      difficulties_double: {}
+    - song_title: "[Tier 3] How To Save A Life (Gammer Remix)"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "[Tier 3] Infernoplex"
+      difficulties_single:
+        Expert: 13
+      difficulties_double: {}
+    - song_title: "[Tier 3] Streamline"
+      difficulties_single:
+        Expert: 15
+      difficulties_double: {}
+    - song_title: "[Tier 3] The Shining Polaris [TheCosmicPope]"
+      difficulties_single:
+        Expert: 13
+      difficulties_double: {}
+    - song_title: "[Tier 3] Uber Rave (-joe-)"
+      difficulties_single:
+        Hard: 12
+      difficulties_double: {}
+    - song_title: "[Tier 3] We Killed The Rave"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "[Tier 4] Blue Army"
+      difficulties_single:
+        Hard: 15
+        Expert: 16
+        Edit: 16
+      difficulties_double: {}
+    - song_title: "[Tier 4] Dokudenpa [Skor]"
+      difficulties_single:
+        Expert: 14
+      difficulties_double: {}
+    - song_title: "[Tier 4] Emerald Sword [Skor]"
+      difficulties_single:
+        Expert: 14
+      difficulties_double: {}
+    - song_title: "[Tier 4] Gravity Blast"
+      difficulties_single:
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "[Tier 4] Idol"
+      difficulties_single:
+        Novice: 1
+        Easy: 4
+        Medium: 7
+        Hard: 9
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "[Tier 4] L K"
+      difficulties_single:
+        Expert: 16
+      difficulties_double: {}
+    - song_title: "[Tier 4] One Winged Angel AC (Darkmage)"
+      difficulties_single:
+        Expert: 14
+      difficulties_double: {}
+    - song_title: "[Tier 4] Superluminal"
+      difficulties_single:
+        Easy: 10
+        Medium: 13
+        Hard: 15
+        Expert: 16
+      difficulties_double: {}
+    - song_title: "[Tier 4] World Sound"
+      difficulties_single:
+        Hard: 13
+        Expert: 15
+      difficulties_double: {}
+    - song_title: "[Tier 5] 3y3s [zimlord]"
+      difficulties_single:
+        Expert: 14
+      difficulties_double: {}
+    - song_title: "[Tier 5] Cyber Inductance"
+      difficulties_single:
+        Medium: 11
+        Hard: 15
+        Expert: 16
+      difficulties_double: {}
+    - song_title: "[Tier 5] Fuwatanity"
+      difficulties_single:
+        Hard: 13
+        Expert: 15
+      difficulties_double: {}
+    - song_title: "[Tier 5] Gate Openerz"
+      difficulties_single:
+        Expert: 16
+      difficulties_double: {}
+    - song_title: "[Tier 5] Moonearth"
+      difficulties_single:
+        Expert: 17
+      difficulties_double: {}
+    - song_title: "[Tier 5] The Big Crunch - [Aoreo]"
+      difficulties_single:
+        Expert: 14
+      difficulties_double: {}
+    - song_title: "[Tier 5] The Power of Underground"
+      difficulties_single:
+        Medium: 14
+        Hard: 15
+        Expert: 17
+      difficulties_double: {}
+    - song_title: "[Tier 6] Holy Orders (DukAmok)"
+      difficulties_single:
+        Expert: 14
+      difficulties_double: {}
+    - song_title: "[Tier 6] Marunouchi Surviver"
+      difficulties_single:
+        Easy: 15
+        Medium: 16
+        Hard: 17
+        Expert: 18
+      difficulties_double: {}
+    - song_title: "[Tier 6] One More Lovely [Eggman]"
+      difficulties_single:
+        Hard: 11
+        Expert: 13
+      difficulties_double: {}
+    - song_title: "[Tier 6] The Battle of Lil' Slugger [Gazebo]"
+      difficulties_single:
+        Expert: 13
+      difficulties_double: {}
+    - song_title: "[Tier 6] Through The Fire And Flames"
+      difficulties_single:
+        Expert: 15
+      difficulties_double: {}
+    - song_title: "A Raw Understanding"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "A-Cha"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Abracadabra"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Access Codes"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Amen Iraq"
+      difficulties_single:
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "Angel Eyes"
+      difficulties_single:
+        Hard: 10
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "Arcadepunk"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "As Vivid As Possible"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "Autumn Insomnia Session"
+      difficulties_single:
+        Expert: 13
+      difficulties_double: {}
+    - song_title: "Becoming Insane"
+      difficulties_single:
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "Bling Bling"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Boss Machine"
+      difficulties_single:
+        Expert: 11
+        Edit: 12
+      difficulties_double: {}
+    - song_title: "Broken Angel (Dark Heaven Radio Mix)"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Bubble Pop!"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "Bucephalus Bouncing Ball"
+      difficulties_single:
+        Novice: 1
+        Easy: 3
+        Medium: 5
+        Hard: 8
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Buggie Running Beeps"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Bumble"
+      difficulties_single:
+        Easy: 13
+      difficulties_double: {}
+    - song_title: "By Sundown"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "Can o_ Salt"
+      difficulties_single:
+        Expert: 13
+      difficulties_double: {}
+    - song_title: "Can We Talk"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Can't Nobody"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Cartape Memo"
+      difficulties_single:
+        Novice: 1
+        Easy: 3
+        Medium: 5
+        Hard: 7
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Cherokee"
+      difficulties_single:
+        Novice: 1
+        Easy: 4
+        Medium: 6
+        Hard: 9
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Chipmusic is dead"
+      difficulties_single:
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "Cloudsmasher"
+      difficulties_single:
+        Expert: 13
+      difficulties_double: {}
+    - song_title: "Contra (Medley Mix)"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "Cosmic Unconsciousness"
+      difficulties_single:
+        Novice: 2
+        Easy: 4
+        Medium: 6
+        Hard: 8
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Cry For You (Darren Styles Remix)"
+      difficulties_single:
+        Expert: 9
+        Edit: 11
+      difficulties_double: {}
+    - song_title: "Danger (Pinocchio)"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Darfang"
+      difficulties_single:
+        Novice: 1
+        Easy: 3
+        Medium: 5
+        Hard: 9
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Day _N_ Nite (Crookers Remix)"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Delhi Ill"
+      difficulties_single:
+        Hard: 9
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Downtown Psychedelic"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Drop The Dodongo"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Electric Shock"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Electronics"
+      difficulties_single:
+        Novice: 1
+        Easy: 3
+        Medium: 6
+        Hard: 8
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Epileptic Crisis"
+      difficulties_single:
+        Expert: 13
+      difficulties_double: {}
+    - song_title: "Fantastic Baby"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Fermion"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "Fever"
+      difficulties_single:
+        Novice: 1
+        Easy: 2
+        Medium: 6
+        Hard: 9
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "First Crush"
+      difficulties_single:
+        Hard: 9
+        Expert: 10
+        Edit: 12
+      difficulties_double: {}
+    - song_title: "Flow (Unique_s Direction Mix)"
+      difficulties_single:
+        Novice: 2
+        Easy: 4
+        Medium: 7
+        Hard: 9
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "Fly Above (Electrance Mix)"
+      difficulties_single:
+        Hard: 9
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "Forest of Fellatio"
+      difficulties_single:
+        Expert: 13
+      difficulties_double: {}
+    - song_title: "Galactic Olympics Opening Ceremony Theme"
+      difficulties_single:
+        Expert: 13
+      difficulties_double: {}
+    - song_title: "Get Stronger"
+      difficulties_single:
+        Hard: 13
+        Expert: 14
+      difficulties_double: {}
+    - song_title: "Ghetto Burnin_"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Golden Sphinx"
+      difficulties_single:
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "Heut Ist Mein Tag"
+      difficulties_single:
+        Hard: 9
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "Hexad"
+      difficulties_single:
+        Novice: 1
+        Easy: 3
+        Medium: 7
+        Hard: 9
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "Hip Hop A Lula"
+      difficulties_single:
+        Novice: 1
+        Easy: 2
+        Medium: 5
+        Hard: 8
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Hop! Hop! Donut Lifts (Remix)"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "I Am The Best"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "I Love Love You (Hideki Naganuma LLSD Mix)"
+      difficulties_single:
+        Novice: 2
+        Easy: 4
+        Medium: 6
+        Hard: 8
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Intensive Care Unit"
+      difficulties_single:
+        Hard: 10
+        Expert: 13
+      difficulties_double: {}
+    - song_title: "Kind Lady (Future Trance Mix)"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Kiss From A Rose"
+      difficulties_single:
+        Expert: 8
+        Edit: 12
+      difficulties_double: {}
+    - song_title: "Kitty Cat Dance"
+      difficulties_single:
+        Expert: 9001
+      difficulties_double: {}
+    - song_title: "Less Talk More Rokk"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Love Is In Danger"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "LUNCHABLEZ"
+      difficulties_single:
+        Expert: 420
+      difficulties_double: {}
+    - song_title: "Lupin"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Madskillz (Mic Chekka)"
+      difficulties_single:
+        Expert: 11
+        Edit: 11
+      difficulties_double: {}
+    - song_title: "Meadow Crush"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Melonball Bounce"
+      difficulties_single:
+        Expert: 9
+        Edit: 2007
+      difficulties_double: {}
+    - song_title: "Milkman"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Mothership (Mutaytor Dublab Remix)"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Mr. Simple"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Mute Megamix"
+      difficulties_single:
+        Novice: 2
+        Easy: 5
+        Medium: 8
+        Hard: 10
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "Nanrina"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Narcissus at Oasis"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "Nautical Exploration System"
+      difficulties_single:
+        Hard: 8
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Nemeton"
+      difficulties_single:
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "Neverland"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "New Castle Legions"
+      difficulties_single:
+        Expert: 12
+        Edit: 12
+      difficulties_double: {}
+    - song_title: "Nintendon_t"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "No One"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Oh! My God"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Out The Club"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Paparazzi"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Papi"
+      difficulties_single:
+        Expert: 69
+      difficulties_double: {}
+    - song_title: "Papi Megamix"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "Pop Pop Pop"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Predator (Cyberoptix Remix)"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Qin Ancient Capital"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Raatid Fiah! (Nice Up Ravestep Remix)"
+      difficulties_single:
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "Rakuen"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "Red Alert"
+      difficulties_single:
+        Hard: 9
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Rez"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "Robotica"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Roly Poly"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Second Wind"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "Shades of Blue"
+      difficulties_single:
+        Novice: 2
+        Easy: 4
+        Medium: 6
+        Hard: 8
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Shakawkaw (Mayumana Remake)"
+      difficulties_single:
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "Sharp"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "Sharper"
+      difficulties_single:
+        Expert: 14
+      difficulties_double: {}
+    - song_title: "Sharpest"
+      difficulties_single:
+        Expert: 19
+      difficulties_double: {}
+    - song_title: "Sixth Sense"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Smoky Quartz"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Sonic 3 MegaD Mix"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Space Dog"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Speedy"
+      difficulties_single:
+        Expert: 13
+      difficulties_double: {}
+    - song_title: "Sphere"
+      difficulties_single:
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "Step"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Studio 54"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Super Lovely"
+      difficulties_single:
+        Novice: 2
+        Easy: 5
+        Medium: 8
+        Hard: 10
+        Expert: 13
+        Edit: 14
+      difficulties_double: {}
+    - song_title: "Surfing on a Sine Wave"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Take Me Back"
+      difficulties_single:
+        Expert: 12
+      difficulties_double: {}
+    - song_title: "Take Me Higher"
+      difficulties_single:
+        Expert: 11
+        Edit: 11
+      difficulties_double: {}
+    - song_title: "Talk! Talk!"
+      difficulties_single:
+        Novice: 1
+        Easy: 4
+        Medium: 7
+        Hard: 9
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "Tarantallegra"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "The Grasshopper Song"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "The Son and the Star"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "Twinkle Twinkle"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Uhn Tiss Uhn Tiss Uhn Tiss"
+      difficulties_single:
+        Novice: 1
+        Easy: 3
+        Medium: 6
+        Hard: 8
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "Ukigumo"
+      difficulties_single:
+        Hard: 9
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "Underground Communication"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "Venus"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "WhiteBlue"
+      difficulties_single:
+        Novice: 1
+        Easy: 3
+        Medium: 6
+        Hard: 8
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "Why I Became a Witch"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Won't Meet You"
+      difficulties_single:
+        Expert: 9
+      difficulties_double: {}
+    - song_title: "Xepher"
+      difficulties_single:
+        Expert: 13
+      difficulties_double: {}
+    - song_title: "You and I"
+      difficulties_single:
+        Expert: 10
+      difficulties_double: {}
+    - song_title: "You_re Streaming Again"
+      difficulties_single:
+        Expert: 11
+      difficulties_double: {}
+    - song_title: "Your Rights To Leave"
+      difficulties_single:
+        Expert: 11
       difficulties_double: {}

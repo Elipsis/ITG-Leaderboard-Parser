@@ -189,6 +189,11 @@
             grade: Tier01
             award: FullComboW1
             date: '2026-11-24 20:45:42'
+          - player: FAE
+            percentage: '90.13'
+            grade: Tier07
+            award: SingleDigitW3
+            date: '2026-12-29 23:08:38'
         Easy (Single):
           type: single
           entries:
@@ -197,6 +202,11 @@
             grade: Tier01
             award: FullComboW1
             date: '2026-11-24 22:41:26'
+          - player: FAE
+            percentage: '83.95'
+            grade: Tier09
+            award: null
+            date: '2026-12-29 23:10:56'
         Medium (Single):
           type: single
           entries:
@@ -14493,6 +14503,11 @@
             grade: Tier01
             award: FullComboW1
             date: '2026-12-26 22:27:23'
+          - player: FAE
+            percentage: '84.24'
+            grade: Tier09
+            award: FullComboW3
+            date: '2026-12-29 23:04:00'
         Easy (Single):
           type: single
           entries:
@@ -14501,6 +14516,11 @@
             grade: Tier01
             award: FullComboW1
             date: '2026-12-26 22:23:19'
+          - player: FAE
+            percentage: '82.63'
+            grade: Tier10
+            award: FullComboW3
+            date: '2026-12-29 23:05:37'
         Medium (Single):
           type: single
           entries:
@@ -39315,6 +39335,11 @@
             grade: Tier07
             award: SingleDigitW3
             date: '2026-12-28 23:16:25'
+          - player: Nynaeve
+            percentage: '43.76'
+            grade: Tier17
+            award: null
+            date: '2026-12-29 23:00:12'
         Medium (Single):
           type: single
           entries:

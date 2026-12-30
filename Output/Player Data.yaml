@@ -32012,7 +32012,7 @@
 - player_name: FAE
   initials:
   - FAE
-  total_scores: 61
+  total_scores: 65
   top_scores: 57
   song_scores:
   - section: In The Groove
@@ -32095,6 +32095,16 @@
     award: SingleDigitW3
     date: '2026-12-25 18:42:14'
     position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 1st Mix
+    song: KUNG FU FIGHTING
+    difficulty: Novice
+    type: single
+    percentage: '90.13'
+    grade: Tier07
+    award: SingleDigitW3
+    date: '2026-12-29 23:08:38'
+    position: 2
   - section: Other
     folder: Unofficial
     song: Throat Goat
@@ -32315,6 +32325,16 @@
     award: null
     date: '2026-12-26 04:30:24'
     position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 7th Mix
+    song: Try 2 Luv. U
+    difficulty: Novice
+    type: single
+    percentage: '84.24'
+    grade: Tier09
+    award: FullComboW3
+    date: '2026-12-29 23:04:00'
+    position: 2
   - section: In The Groove
     folder: In The Groove 2
     song: My Life Is So Crazy
@@ -32335,6 +32355,16 @@
     award: null
     date: '2026-12-28 21:41:03'
     position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 1st Mix
+    song: KUNG FU FIGHTING
+    difficulty: Easy
+    type: single
+    percentage: '83.95'
+    grade: Tier09
+    award: null
+    date: '2026-12-29 23:10:56'
+    position: 2
   - section: In The Groove
     folder: In The Groove 2
     song: Get Happy
@@ -32355,6 +32385,16 @@
     award: null
     date: '2026-12-26 05:36:22'
     position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 7th Mix
+    song: Try 2 Luv. U
+    difficulty: Easy
+    type: single
+    percentage: '82.63'
+    grade: Tier10
+    award: FullComboW3
+    date: '2026-12-29 23:05:37'
+    position: 2
   - section: In The Groove
     folder: In The Groove 2
     song: Ize Pie
@@ -38535,8 +38575,8 @@
     position: 5
 - player_name: MLS
   initials:
-  - MONT
   - MLS
+  - MONT
   total_scores: 169
   top_scores: 46
   song_scores:
@@ -53134,8 +53174,8 @@
   course_scores: []
 - player_name: Sidhe
   initials:
-  - RAIN
   - SNOW
+  - RAIN
   total_scores: 10
   top_scores: 0
   song_scores:
@@ -53297,7 +53337,7 @@
 - player_name: Nynaeve
   initials:
   - JENY
-  total_scores: 7
+  total_scores: 8
   top_scores: 0
   song_scores:
   - section: In The Groove
@@ -53359,6 +53399,16 @@
     grade: Tier14
     award: null
     date: '2026-12-09 20:01:44'
+    position: 2
+  - section: Other
+    folder: Unofficial
+    song: Throat Goat
+    difficulty: Novice
+    type: single
+    percentage: '43.76'
+    grade: Tier17
+    award: null
+    date: '2026-12-29 23:00:12'
     position: 2
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 9th Mix

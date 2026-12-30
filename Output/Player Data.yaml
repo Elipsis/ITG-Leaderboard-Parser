@@ -23236,7 +23236,7 @@
   initials:
   - JILL
   total_scores: 877
-  top_scores: 296
+  top_scores: 295
   song_scores:
   - section: Dance Dance Revolution
     folder: Dance Dance Revolution 8th Mix
@@ -30417,7 +30417,7 @@
     grade: Tier14
     award: null
     date: '2011-01-21 21:32:29'
-    position: 1
+    position: 2
   - section: In The Groove
     folder: In The Groove 2
     song: Hispanic Panic
@@ -32008,6 +32008,623 @@
     award: null
     date: '2011-05-20 22:24:26'
     position: 2
+  course_scores: []
+- player_name: FAE
+  initials:
+  - FAE
+  total_scores: 61
+  top_scores: 57
+  song_scores:
+  - section: In The Groove
+    folder: In The Groove
+    song: Let Me Be the One
+    difficulty: Novice
+    type: single
+    percentage: '94.09'
+    grade: Tier05
+    award: SingleDigitW3
+    date: '2026-12-28 21:32:31'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Mythology
+    difficulty: Novice
+    type: single
+    percentage: '93.33'
+    grade: Tier06
+    award: SingleDigitW3
+    date: '2026-12-28 21:47:23'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Let My Love Go Blind
+    difficulty: Novice
+    type: single
+    percentage: '93.33'
+    grade: Tier06
+    award: SingleDigitW3
+    date: '2026-12-28 21:35:51'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Oasis
+    difficulty: Novice
+    type: single
+    percentage: '93.22'
+    grade: Tier06
+    award: OneW3
+    date: '2026-12-28 21:52:31'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Mellow
+    difficulty: Novice
+    type: single
+    percentage: '92.39'
+    grade: Tier06
+    award: SingleDigitW3
+    date: '2026-12-28 21:38:23'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: On a Day Like Today
+    difficulty: Novice
+    type: single
+    percentage: '91.23'
+    grade: Tier07
+    award: SingleDigitW3
+    date: '2026-12-28 21:56:44'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Not Worth the Paper
+    difficulty: Novice
+    type: single
+    percentage: '90.50'
+    grade: Tier07
+    award: SingleDigitW3
+    date: '2026-12-28 21:50:05'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Da Roots
+    difficulty: Novice
+    type: single
+    percentage: '90.16'
+    grade: Tier07
+    award: SingleDigitW3
+    date: '2026-12-25 18:42:14'
+    position: 1
+  - section: Other
+    folder: Unofficial
+    song: Throat Goat
+    difficulty: Novice
+    type: single
+    percentage: '89.85'
+    grade: Tier07
+    award: SingleDigitW3
+    date: '2026-12-28 23:16:25'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Little Kitty Mine
+    difficulty: Novice
+    type: single
+    percentage: '89.55'
+    grade: Tier07
+    award: SingleDigitW3
+    date: '2026-12-26 04:49:12'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Touch Me
+    difficulty: Novice
+    type: single
+    percentage: '89.45'
+    grade: Tier07
+    award: SingleDigitW3
+    date: '2026-12-26 06:22:30'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Bumble Bee
+    difficulty: Novice
+    type: single
+    percentage: '89.35'
+    grade: Tier07
+    award: SingleDigitW3
+    date: '2026-12-26 04:22:37'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Bubble Dancer
+    difficulty: Novice
+    type: single
+    percentage: '88.64'
+    grade: Tier08
+    award: SingleDigitW3
+    date: '2026-12-26 05:50:20'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Life of a Butterfly
+    difficulty: Novice
+    type: single
+    percentage: '88.42'
+    grade: Tier08
+    award: SingleDigitW3
+    date: '2026-12-26 04:41:31'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: July
+    difficulty: Novice
+    type: single
+    percentage: '88.20'
+    grade: Tier08
+    award: SingleDigitW3
+    date: '2026-12-28 21:23:30'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Zodiac
+    difficulty: Novice
+    type: single
+    percentage: '87.27'
+    grade: Tier08
+    award: SingleDigitW3
+    date: '2026-12-16 02:50:05'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Lemmings on the Run
+    difficulty: Novice
+    type: single
+    percentage: '87.16'
+    grade: Tier08
+    award: SingleDigitW3
+    date: '2026-12-28 21:28:30'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Torn
+    difficulty: Novice
+    type: single
+    percentage: '86.90'
+    grade: Tier08
+    award: SingleDigitW3
+    date: '2026-12-16 01:39:47'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: I Think I Like That Sound
+    difficulty: Novice
+    type: single
+    percentage: '86.88'
+    grade: Tier08
+    award: SingleDigitW3
+    date: '2026-12-28 21:17:26'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Fly With Me
+    difficulty: Novice
+    type: single
+    percentage: '86.77'
+    grade: Tier08
+    award: null
+    date: '2026-12-26 06:35:53'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Renaissance
+    difficulty: Novice
+    type: single
+    percentage: '86.76'
+    grade: Tier08
+    award: null
+    date: '2026-12-26 05:38:32'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: High
+    difficulty: Novice
+    type: single
+    percentage: '86.55'
+    grade: Tier08
+    award: SingleDigitW3
+    date: '2026-12-26 05:27:08'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Birdie
+    difficulty: Novice
+    type: single
+    percentage: '86.25'
+    grade: Tier08
+    award: null
+    date: '2026-12-26 04:20:19'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: D-Code
+    difficulty: Novice
+    type: single
+    percentage: '85.76'
+    grade: Tier09
+    award: null
+    date: '2026-12-26 04:25:04'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: My Favourite Game
+    difficulty: Novice
+    type: single
+    percentage: '85.51'
+    grade: Tier09
+    award: null
+    date: '2026-12-28 21:44:25'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: PA Theme
+    difficulty: Novice
+    type: single
+    percentage: '85.43'
+    grade: Tier09
+    award: null
+    date: '2026-12-28 22:01:51'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Hillbilly Hardcore
+    difficulty: Novice
+    type: single
+    percentage: '85.16'
+    grade: Tier09
+    award: SingleDigitW3
+    date: '2026-12-26 05:29:28'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Flying High
+    difficulty: Novice
+    type: single
+    percentage: '84.59'
+    grade: Tier09
+    award: SingleDigitW3
+    date: '2026-12-26 06:03:58'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Ride the Bass
+    difficulty: Novice
+    type: single
+    percentage: '84.41'
+    grade: Tier09
+    award: null
+    date: '2026-12-26 04:59:48'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Fleadh Uncut
+    difficulty: Novice
+    type: single
+    percentage: '84.36'
+    grade: Tier09
+    award: null
+    date: '2026-12-26 04:30:24'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove 2
+    song: My Life Is So Crazy
+    difficulty: Novice
+    type: single
+    percentage: '84.22'
+    grade: Tier09
+    award: FullComboW3
+    date: '2026-12-26 04:54:22'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Mouth
+    difficulty: Novice
+    type: single
+    percentage: '84.16'
+    grade: Tier09
+    award: null
+    date: '2026-12-28 21:41:03'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Get Happy
+    difficulty: Novice
+    type: single
+    percentage: '82.81'
+    grade: Tier10
+    award: FullComboW3
+    date: '2026-12-26 04:35:39'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Pick Me Up & Tango
+    difficulty: Novice
+    type: single
+    percentage: '82.80'
+    grade: Tier10
+    award: null
+    date: '2026-12-26 05:36:22'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Ize Pie
+    difficulty: Novice
+    type: single
+    percentage: '82.53'
+    grade: Tier10
+    award: null
+    date: '2026-12-26 05:32:35'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: I'll Get There Anyway
+    difficulty: Novice
+    type: single
+    percentage: '82.50'
+    grade: Tier10
+    award: FullComboW3
+    date: '2026-12-28 21:19:47'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Land of the Rising Sun
+    difficulty: Novice
+    type: single
+    percentage: '82.05'
+    grade: Tier10
+    award: null
+    date: '2026-12-28 21:26:13'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 1st Mix
+    song: BUTTERFLY
+    difficulty: Novice
+    type: single
+    percentage: '82.04'
+    grade: Tier10
+    award: null
+    date: '2026-12-16 01:15:58'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Hardcore of the North
+    difficulty: Novice
+    type: single
+    percentage: '81.89'
+    grade: Tier10
+    award: FullComboW3
+    date: '2026-12-28 21:09:56'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Sweet World
+    difficulty: Novice
+    type: single
+    percentage: '81.63'
+    grade: Tier10
+    award: null
+    date: '2026-12-26 05:43:32'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Baby Baby
+    difficulty: Novice
+    type: single
+    percentage: '81.28'
+    grade: Tier10
+    award: null
+    date: '2026-12-26 04:18:13'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Dawn
+    difficulty: Novice
+    type: single
+    percentage: '81.15'
+    grade: Tier10
+    award: null
+    date: '2026-12-26 05:56:08'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 2nd Mix
+    song: Be in my paradise
+    difficulty: Novice
+    type: single
+    percentage: '81.08'
+    grade: Tier10
+    award: SingleDigitW3
+    date: '2026-12-25 18:37:52'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Walking on Fire
+    difficulty: Novice
+    type: single
+    percentage: '81.01'
+    grade: Tier10
+    award: null
+    date: '2026-12-26 06:26:28'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Pandemonium
+    difficulty: Novice
+    type: single
+    percentage: '78.92'
+    grade: Tier11
+    award: null
+    date: '2026-12-28 22:19:39'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: VerTex
+    difficulty: Novice
+    type: single
+    percentage: '78.66'
+    grade: Tier11
+    award: FullComboW3
+    date: '2026-12-26 03:31:21'
+    position: 1
+  - section: Other
+    folder: Unofficial
+    song: Not For Sale
+    difficulty: Novice
+    type: single
+    percentage: '77.81'
+    grade: Tier11
+    award: null
+    date: '2026-12-26 04:05:09'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Hybrid
+    difficulty: Novice
+    type: single
+    percentage: '77.35'
+    grade: Tier11
+    award: null
+    date: '2026-12-28 21:15:11'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Habanera 1
+    difficulty: Novice
+    type: single
+    percentage: '77.28'
+    grade: Tier11
+    award: null
+    date: '2026-12-26 04:33:20'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Boogie Down
+    difficulty: Novice
+    type: single
+    percentage: '77.07'
+    grade: Tier11
+    award: null
+    date: '2026-12-26 05:47:02'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Crazy
+    difficulty: Novice
+    type: single
+    percentage: '76.71'
+    grade: Tier11
+    award: FullComboW3
+    date: '2026-12-26 05:52:57'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Happiness Comes
+    difficulty: Novice
+    type: single
+    percentage: '75.93'
+    grade: Tier12
+    award: null
+    date: '2026-12-26 06:33:25'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Hip Hop Jam
+    difficulty: Novice
+    type: single
+    percentage: '74.88'
+    grade: Tier12
+    award: null
+    date: '2026-12-28 21:12:29'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Disconnected Disco
+    difficulty: Novice
+    type: single
+    percentage: '74.70'
+    grade: Tier12
+    award: null
+    date: '2026-12-26 05:24:17'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Baby Don't You Want Me
+    difficulty: Novice
+    type: single
+    percentage: '73.57'
+    grade: Tier12
+    award: null
+    date: '2026-12-16 01:19:20'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove
+    song: While Tha Rekkid Spinz
+    difficulty: Novice
+    type: single
+    percentage: '70.73'
+    grade: Tier13
+    award: null
+    date: '2026-12-16 02:47:28'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Don't Promise Me
+    difficulty: Novice
+    type: single
+    percentage: '68.61'
+    grade: Tier13
+    award: null
+    date: '2026-12-26 05:58:45'
+    position: 1
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 10th Mix
+    song: angelus
+    difficulty: Easy
+    type: single
+    percentage: '68.08'
+    grade: Tier13
+    award: null
+    date: '2026-12-28 23:37:47'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove
+    song: Zodiac
+    difficulty: Easy
+    type: single
+    percentage: '65.00'
+    grade: Tier14
+    award: null
+    date: '2026-12-16 03:00:19'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove 2
+    song: Energizer
+    difficulty: Novice
+    type: single
+    percentage: '63.42'
+    grade: Tier15
+    award: null
+    date: '2026-12-16 01:24:50'
+    position: 1
+  - section: In The Groove
+    folder: In The Groove Rebirth
+    song: Banana Bay
+    difficulty: Novice
+    type: single
+    percentage: '45.41'
+    grade: Tier17
+    award: null
+    date: '2026-12-26 03:35:34'
+    position: 1
   course_scores: []
 - player_name: MXI
   initials:
@@ -41191,453 +41808,6 @@
     award: null
     date: '2013-04-04 15:25:38'
     position: 1
-- player_name: FAE
-  initials:
-  - FAE
-  total_scores: 44
-  top_scores: 40
-  song_scores:
-  - section: In The Groove
-    folder: In The Groove
-    song: Da Roots
-    difficulty: Novice
-    type: single
-    percentage: '90.16'
-    grade: Tier07
-    award: SingleDigitW3
-    date: '2026-12-25 18:42:14'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Little Kitty Mine
-    difficulty: Novice
-    type: single
-    percentage: '89.55'
-    grade: Tier07
-    award: SingleDigitW3
-    date: '2026-12-26 04:49:12'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Touch Me
-    difficulty: Novice
-    type: single
-    percentage: '89.45'
-    grade: Tier07
-    award: SingleDigitW3
-    date: '2026-12-26 06:22:30'
-    position: 2
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Bumble Bee
-    difficulty: Novice
-    type: single
-    percentage: '89.35'
-    grade: Tier07
-    award: SingleDigitW3
-    date: '2026-12-26 04:22:37'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Bubble Dancer
-    difficulty: Novice
-    type: single
-    percentage: '88.64'
-    grade: Tier08
-    award: SingleDigitW3
-    date: '2026-12-26 05:50:20'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Life of a Butterfly
-    difficulty: Novice
-    type: single
-    percentage: '88.42'
-    grade: Tier08
-    award: SingleDigitW3
-    date: '2026-12-26 04:41:31'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Zodiac
-    difficulty: Novice
-    type: single
-    percentage: '87.27'
-    grade: Tier08
-    award: SingleDigitW3
-    date: '2026-12-16 02:50:05'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Torn
-    difficulty: Novice
-    type: single
-    percentage: '86.90'
-    grade: Tier08
-    award: SingleDigitW3
-    date: '2026-12-16 01:39:47'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Fly With Me
-    difficulty: Novice
-    type: single
-    percentage: '86.77'
-    grade: Tier08
-    award: null
-    date: '2026-12-26 06:35:53'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Renaissance
-    difficulty: Novice
-    type: single
-    percentage: '86.76'
-    grade: Tier08
-    award: null
-    date: '2026-12-26 05:38:32'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: High
-    difficulty: Novice
-    type: single
-    percentage: '86.55'
-    grade: Tier08
-    award: SingleDigitW3
-    date: '2026-12-26 05:27:08'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Birdie
-    difficulty: Novice
-    type: single
-    percentage: '86.25'
-    grade: Tier08
-    award: null
-    date: '2026-12-26 04:20:19'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: D-Code
-    difficulty: Novice
-    type: single
-    percentage: '85.76'
-    grade: Tier09
-    award: null
-    date: '2026-12-26 04:25:04'
-    position: 1
-  - section: Other
-    folder: Unofficial
-    song: Throat Goat
-    difficulty: Novice
-    type: single
-    percentage: '85.21'
-    grade: Tier09
-    award: FullComboW3
-    date: '2026-12-26 03:48:38'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Hillbilly Hardcore
-    difficulty: Novice
-    type: single
-    percentage: '85.16'
-    grade: Tier09
-    award: SingleDigitW3
-    date: '2026-12-26 05:29:28'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Flying High
-    difficulty: Novice
-    type: single
-    percentage: '84.59'
-    grade: Tier09
-    award: SingleDigitW3
-    date: '2026-12-26 06:03:58'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Ride the Bass
-    difficulty: Novice
-    type: single
-    percentage: '84.41'
-    grade: Tier09
-    award: null
-    date: '2026-12-26 04:59:48'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Fleadh Uncut
-    difficulty: Novice
-    type: single
-    percentage: '84.36'
-    grade: Tier09
-    award: null
-    date: '2026-12-26 04:30:24'
-    position: 2
-  - section: In The Groove
-    folder: In The Groove 2
-    song: My Life Is So Crazy
-    difficulty: Novice
-    type: single
-    percentage: '84.22'
-    grade: Tier09
-    award: FullComboW3
-    date: '2026-12-26 04:54:22'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Lemmings on the Run
-    difficulty: Novice
-    type: single
-    percentage: '83.28'
-    grade: Tier09
-    award: null
-    date: '2026-12-25 18:45:38'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Get Happy
-    difficulty: Novice
-    type: single
-    percentage: '82.81'
-    grade: Tier10
-    award: FullComboW3
-    date: '2026-12-26 04:35:39'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Pick Me Up & Tango
-    difficulty: Novice
-    type: single
-    percentage: '82.80'
-    grade: Tier10
-    award: null
-    date: '2026-12-26 05:36:22'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Ize Pie
-    difficulty: Novice
-    type: single
-    percentage: '82.53'
-    grade: Tier10
-    award: null
-    date: '2026-12-26 05:32:35'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 1st Mix
-    song: BUTTERFLY
-    difficulty: Novice
-    type: single
-    percentage: '82.04'
-    grade: Tier10
-    award: null
-    date: '2026-12-16 01:15:58'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Sweet World
-    difficulty: Novice
-    type: single
-    percentage: '81.63'
-    grade: Tier10
-    award: null
-    date: '2026-12-26 05:43:32'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Baby Baby
-    difficulty: Novice
-    type: single
-    percentage: '81.28'
-    grade: Tier10
-    award: null
-    date: '2026-12-26 04:18:13'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Dawn
-    difficulty: Novice
-    type: single
-    percentage: '81.15'
-    grade: Tier10
-    award: null
-    date: '2026-12-26 05:56:08'
-    position: 1
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 2nd Mix
-    song: Be in my paradise
-    difficulty: Novice
-    type: single
-    percentage: '81.08'
-    grade: Tier10
-    award: SingleDigitW3
-    date: '2026-12-25 18:37:52'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Walking on Fire
-    difficulty: Novice
-    type: single
-    percentage: '81.01'
-    grade: Tier10
-    award: null
-    date: '2026-12-26 06:26:28'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: VerTex
-    difficulty: Novice
-    type: single
-    percentage: '78.66'
-    grade: Tier11
-    award: FullComboW3
-    date: '2026-12-26 03:31:21'
-    position: 1
-  - section: Other
-    folder: Unofficial
-    song: Not For Sale
-    difficulty: Novice
-    type: single
-    percentage: '77.81'
-    grade: Tier11
-    award: null
-    date: '2026-12-26 04:05:09'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Habanera 1
-    difficulty: Novice
-    type: single
-    percentage: '77.28'
-    grade: Tier11
-    award: null
-    date: '2026-12-26 04:33:20'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Boogie Down
-    difficulty: Novice
-    type: single
-    percentage: '77.07'
-    grade: Tier11
-    award: null
-    date: '2026-12-26 05:47:02'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Crazy
-    difficulty: Novice
-    type: single
-    percentage: '76.71'
-    grade: Tier11
-    award: FullComboW3
-    date: '2026-12-26 05:52:57'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Happiness Comes
-    difficulty: Novice
-    type: single
-    percentage: '75.93'
-    grade: Tier12
-    award: null
-    date: '2026-12-26 06:33:25'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Disconnected Disco
-    difficulty: Novice
-    type: single
-    percentage: '74.70'
-    grade: Tier12
-    award: null
-    date: '2026-12-26 05:24:17'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Baby Don't You Want Me
-    difficulty: Novice
-    type: single
-    percentage: '73.57'
-    grade: Tier12
-    award: null
-    date: '2026-12-16 01:19:20'
-    position: 2
-  - section: In The Groove
-    folder: In The Groove
-    song: Pandemonium
-    difficulty: Novice
-    type: single
-    percentage: '72.50'
-    grade: Tier12
-    award: null
-    date: '2026-12-16 01:35:56'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: While Tha Rekkid Spinz
-    difficulty: Novice
-    type: single
-    percentage: '70.73'
-    grade: Tier13
-    award: null
-    date: '2026-12-16 02:47:28'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Don't Promise Me
-    difficulty: Novice
-    type: single
-    percentage: '68.61'
-    grade: Tier13
-    award: null
-    date: '2026-12-26 05:58:45'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Zodiac
-    difficulty: Easy
-    type: single
-    percentage: '65.00'
-    grade: Tier14
-    award: null
-    date: '2026-12-16 03:00:19'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove 2
-    song: Energizer
-    difficulty: Novice
-    type: single
-    percentage: '63.42'
-    grade: Tier15
-    award: null
-    date: '2026-12-16 01:24:50'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Hardcore of the North
-    difficulty: Novice
-    type: single
-    percentage: '59.72'
-    grade: Tier16
-    award: null
-    date: '2026-12-26 06:10:50'
-    position: 2
-  - section: In The Groove
-    folder: In The Groove Rebirth
-    song: Banana Bay
-    difficulty: Novice
-    type: single
-    percentage: '45.41'
-    grade: Tier17
-    award: null
-    date: '2026-12-26 03:35:34'
-    position: 1
-  course_scores: []
 - player_name: Ennui
   initials:
   - ENUI
@@ -51638,83 +51808,6 @@
     date: '2011-03-26 23:42:04'
     position: 1
   course_scores: []
-- player_name: Nynaeve
-  initials:
-  - JENY
-  total_scores: 7
-  top_scores: 1
-  song_scores:
-  - section: In The Groove
-    folder: In The Groove
-    song: Torn
-    difficulty: Novice
-    type: single
-    percentage: '78.18'
-    grade: Tier11
-    award: FullComboW3
-    date: '2026-12-09 20:25:05'
-    position: 2
-  - section: In The Groove
-    folder: In The Groove
-    song: Flying High
-    difficulty: Novice
-    type: single
-    percentage: '74.09'
-    grade: Tier12
-    award: null
-    date: '2026-12-09 20:44:25'
-    position: 2
-  - section: In The Groove
-    folder: In The Groove
-    song: Let My Love Go Blind
-    difficulty: Novice
-    type: single
-    percentage: '73.88'
-    grade: Tier12
-    award: null
-    date: '2026-12-09 19:50:38'
-    position: 1
-  - section: In The Groove
-    folder: In The Groove
-    song: Walking on Fire
-    difficulty: Novice
-    type: single
-    percentage: '71.52'
-    grade: Tier13
-    award: null
-    date: '2026-12-09 20:47:35'
-    position: 2
-  - section: In The Groove
-    folder: In The Groove
-    song: Don't Promise Me
-    difficulty: Novice
-    type: single
-    percentage: '67.38'
-    grade: Tier14
-    award: null
-    date: '2026-12-09 20:41:45'
-    position: 2
-  - section: In The Groove
-    folder: In The Groove
-    song: The Beginning
-    difficulty: Novice
-    type: single
-    percentage: '65.48'
-    grade: Tier14
-    award: null
-    date: '2026-12-09 20:01:44'
-    position: 2
-  - section: Dance Dance Revolution
-    folder: Dance Dance Revolution 9th Mix
-    song: DOESN'T REALLY MATTER
-    difficulty: Easy
-    type: single
-    percentage: '34.32'
-    grade: Tier17
-    award: null
-    date: '2026-11-04 21:51:02'
-    position: 2
-  course_scores: []
 - player_name: NJC
   initials:
   - NJC
@@ -53200,6 +53293,83 @@
     award: null
     date: '2025-11-26 13:49:13'
     position: 3
+  course_scores: []
+- player_name: Nynaeve
+  initials:
+  - JENY
+  total_scores: 7
+  top_scores: 0
+  song_scores:
+  - section: In The Groove
+    folder: In The Groove
+    song: Torn
+    difficulty: Novice
+    type: single
+    percentage: '78.18'
+    grade: Tier11
+    award: FullComboW3
+    date: '2026-12-09 20:25:05'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove
+    song: Flying High
+    difficulty: Novice
+    type: single
+    percentage: '74.09'
+    grade: Tier12
+    award: null
+    date: '2026-12-09 20:44:25'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove
+    song: Let My Love Go Blind
+    difficulty: Novice
+    type: single
+    percentage: '73.88'
+    grade: Tier12
+    award: null
+    date: '2026-12-09 19:50:38'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove
+    song: Walking on Fire
+    difficulty: Novice
+    type: single
+    percentage: '71.52'
+    grade: Tier13
+    award: null
+    date: '2026-12-09 20:47:35'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove
+    song: Don't Promise Me
+    difficulty: Novice
+    type: single
+    percentage: '67.38'
+    grade: Tier14
+    award: null
+    date: '2026-12-09 20:41:45'
+    position: 2
+  - section: In The Groove
+    folder: In The Groove
+    song: The Beginning
+    difficulty: Novice
+    type: single
+    percentage: '65.48'
+    grade: Tier14
+    award: null
+    date: '2026-12-09 20:01:44'
+    position: 2
+  - section: Dance Dance Revolution
+    folder: Dance Dance Revolution 9th Mix
+    song: DOESN'T REALLY MATTER
+    difficulty: Easy
+    type: single
+    percentage: '34.32'
+    grade: Tier17
+    award: null
+    date: '2026-11-04 21:51:02'
+    position: 2
   course_scores: []
 - player_name: NM
   initials:

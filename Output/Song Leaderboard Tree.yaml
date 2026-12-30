@@ -22322,6 +22322,11 @@
         Easy (Single):
           type: single
           entries:
+          - player: FAE
+            percentage: '68.08'
+            grade: Tier13
+            award: null
+            date: '2026-12-28 23:37:47'
           - player: JILL
             percentage: '66.76'
             grade: Tier14
@@ -28872,10 +28877,10 @@
             award: FullComboW1
             date: '2026-10-25 18:05:13'
           - player: FAE
-            percentage: '59.72'
-            grade: Tier16
-            award: null
-            date: '2026-12-26 06:10:50'
+            percentage: '81.89'
+            grade: Tier10
+            award: FullComboW3
+            date: '2026-12-28 21:09:56'
         Easy (Single):
           type: single
           entries:
@@ -28935,11 +28940,20 @@
             date: '2011-01-30 22:30:07'
     - song_title: Hip Hop Jam
       difficulties_single:
+      - Novice
       - Medium
       - Hard
       - Expert
       difficulties_double: []
       leaderboards:
+        Novice (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '74.88'
+            grade: Tier12
+            award: null
+            date: '2026-12-28 21:12:29'
         Medium (Single):
           type: single
           entries:
@@ -28971,9 +28985,18 @@
             date: '2012-04-25 17:35:27'
     - song_title: Hybrid
       difficulties_single:
+      - Novice
       - Expert
       difficulties_double: []
       leaderboards:
+        Novice (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '77.35'
+            grade: Tier11
+            award: null
+            date: '2026-12-28 21:15:11'
         Expert (Single):
           type: single
           entries:
@@ -28984,12 +29007,21 @@
             date: '2012-02-15 22:24:32'
     - song_title: I Think I Like That Sound
       difficulties_single:
+      - Novice
       - Easy
       - Medium
       - Hard
       - Expert
       difficulties_double: []
       leaderboards:
+        Novice (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '86.88'
+            grade: Tier08
+            award: SingleDigitW3
+            date: '2026-12-28 21:17:26'
         Easy (Single):
           type: single
           entries:
@@ -29039,10 +29071,19 @@
             date: '2014-02-20 01:17:34'
     - song_title: I'll Get There Anyway
       difficulties_single:
+      - Novice
       - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Novice (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '82.50'
+            grade: Tier10
+            award: FullComboW3
+            date: '2026-12-28 21:19:47'
         Medium (Single):
           type: single
           entries:
@@ -29117,12 +29158,21 @@
             date: '2011-10-19 18:31:15'
     - song_title: July
       difficulties_single:
+      - Novice
       - Easy
       - Medium
       - Hard
       - Expert
       difficulties_double: []
       leaderboards:
+        Novice (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '88.20'
+            grade: Tier08
+            award: SingleDigitW3
+            date: '2026-12-28 21:23:30'
         Easy (Single):
           type: single
           entries:
@@ -29261,11 +29311,20 @@
             date: '2013-05-05 19:07:52'
     - song_title: Land of the Rising Sun
       difficulties_single:
+      - Novice
       - Easy
       - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Novice (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '82.05'
+            grade: Tier10
+            award: null
+            date: '2026-12-28 21:26:13'
         Easy (Single):
           type: single
           entries:
@@ -29355,10 +29414,10 @@
           type: single
           entries:
           - player: FAE
-            percentage: '83.28'
-            grade: Tier09
-            award: null
-            date: '2026-12-25 18:45:38'
+            percentage: '87.16'
+            grade: Tier08
+            award: SingleDigitW3
+            date: '2026-12-28 21:28:30'
           - player: NM
             percentage: '49.55'
             grade: Tier17
@@ -29474,9 +29533,18 @@
             date: '2011-01-23 01:15:47'
     - song_title: Let Me Be the One
       difficulties_single:
+      - Novice
       - Hard
       difficulties_double: []
       leaderboards:
+        Novice (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '94.09'
+            grade: Tier05
+            award: SingleDigitW3
+            date: '2026-12-28 21:32:31'
         Hard (Single):
           type: single
           entries:
@@ -29507,6 +29575,11 @@
         Novice (Single):
           type: single
           entries:
+          - player: FAE
+            percentage: '93.33'
+            grade: Tier06
+            award: SingleDigitW3
+            date: '2026-12-28 21:35:51'
           - player: Nynaeve
             percentage: '73.88'
             grade: Tier12
@@ -29546,11 +29619,20 @@
             date: '2011-06-15 18:14:59'
     - song_title: Mellow
       difficulties_single:
+      - Novice
       - Easy
       - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Novice (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '92.39'
+            grade: Tier06
+            award: SingleDigitW3
+            date: '2026-12-28 21:38:23'
         Easy (Single):
           type: single
           entries:
@@ -29617,10 +29699,19 @@
             date: '2011-07-28 00:14:26'
     - song_title: Mouth
       difficulties_single:
+      - Novice
       - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Novice (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '84.16'
+            grade: Tier09
+            award: null
+            date: '2026-12-28 21:41:03'
         Medium (Single):
           type: single
           entries:
@@ -29674,10 +29765,19 @@
             date: '2026-12-15 23:36:19'
     - song_title: My Favourite Game
       difficulties_single:
+      - Novice
       - Hard
       - Expert
       difficulties_double: []
       leaderboards:
+        Novice (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '85.51'
+            grade: Tier09
+            award: null
+            date: '2026-12-28 21:44:25'
         Hard (Single):
           type: single
           entries:
@@ -29706,12 +29806,21 @@
             date: '2011-01-08 20:21:01'
     - song_title: Mythology
       difficulties_single:
+      - Novice
       - Easy
       - Medium
       - Hard
       - Expert
       difficulties_double: []
       leaderboards:
+        Novice (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '93.33'
+            grade: Tier06
+            award: SingleDigitW3
+            date: '2026-12-28 21:47:23'
         Easy (Single):
           type: single
           entries:
@@ -29829,10 +29938,19 @@
             date: '2011-10-01 15:41:40'
     - song_title: Not Worth the Paper
       difficulties_single:
+      - Novice
       - Hard
       difficulties_double:
       - Hard
       leaderboards:
+        Novice (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '90.50'
+            grade: Tier07
+            award: SingleDigitW3
+            date: '2026-12-28 21:50:05'
         Hard (Single):
           type: single
           entries:
@@ -29856,11 +29974,20 @@
             date: '2011-02-02 21:10:30'
     - song_title: Oasis
       difficulties_single:
+      - Novice
       - Easy
       - Hard
       - Expert
       difficulties_double: []
       leaderboards:
+        Novice (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '93.22'
+            grade: Tier06
+            award: OneW3
+            date: '2026-12-28 21:52:31'
         Easy (Single):
           type: single
           entries:
@@ -29897,11 +30024,20 @@
             date: '2013-03-19 03:11:21'
     - song_title: On a Day Like Today
       difficulties_single:
+      - Novice
       - Medium
       - Hard
       - Expert
       difficulties_double: []
       leaderboards:
+        Novice (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '91.23'
+            grade: Tier07
+            award: SingleDigitW3
+            date: '2026-12-28 21:56:44'
         Medium (Single):
           type: single
           entries:
@@ -29948,10 +30084,19 @@
             date: '2012-04-18 20:08:28'
     - song_title: PA Theme
       difficulties_single:
+      - Novice
       - Medium
       - Hard
       difficulties_double: []
       leaderboards:
+        Novice (Single):
+          type: single
+          entries:
+          - player: FAE
+            percentage: '85.43'
+            grade: Tier09
+            award: null
+            date: '2026-12-28 22:01:51'
         Medium (Single):
           type: single
           entries:
@@ -30000,10 +30145,10 @@
           type: single
           entries:
           - player: FAE
-            percentage: '72.50'
-            grade: Tier12
+            percentage: '78.92'
+            grade: Tier11
             award: null
-            date: '2026-12-16 01:35:56'
+            date: '2026-12-28 22:19:39'
         Easy (Single):
           type: single
           entries:
@@ -39166,10 +39311,10 @@
           type: single
           entries:
           - player: FAE
-            percentage: '85.21'
-            grade: Tier09
-            award: FullComboW3
-            date: '2026-12-26 03:48:38'
+            percentage: '89.85'
+            grade: Tier07
+            award: SingleDigitW3
+            date: '2026-12-28 23:16:25'
         Medium (Single):
           type: single
           entries:
